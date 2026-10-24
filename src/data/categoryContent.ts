@@ -31,6 +31,13 @@ import { article as leg }        from "./articles/leg-mehndi-design";
 import { article as shoulder }   from "./articles/shoulder-mehndi-design";
 import { article as nail }       from "./articles/nail-mehndi-design";
 
+// ── Batch 3 (highest-demand categories that lacked a guide) ───────────────
+import { article as arabic }     from "./articles/arabic-mehndi-design";
+import { article as bridal }     from "./articles/bridal-mehndi-design";
+import { article as eid }        from "./articles/eid-mehndi-design";
+import { article as floral }     from "./articles/floral-mehndi-design";
+import { article as pakistani }  from "./articles/pakistani-mehndi-design";
+
 // Sibling-style relationships used by the RelatedCategories module.
 export const CATEGORY_RELATIONS: Record<string, string[]> = {
   // ── Batch 1 ──────────────────────────────────────────────────────────────
@@ -72,6 +79,19 @@ export const CATEGORY_RELATIONS: Record<string, string[]> = {
   "godh-bharai-mehndi-design":  ["bridal-mehndi-design", "floral-mehndi-design", "engagement-mehndi-design", "dulhan-mehndi-design"],
   "diwali-mehndi-design":       ["floral-mehndi-design", "arabic-mehndi-design", "easy-mehndi-design", "minimal-mehndi-design"],
   "wedding-guest-mehndi-design":["arabic-mehndi-design", "easy-mehndi-design", "floral-mehndi-design", "half-hand-mehndi-design"],
+  // ── Batch 3 ─────────────────────────────────────────────────────────────
+  "raksha-bandhan-mehndi-design": ["eid-mehndi-design", "teej-mehndi-design", "karwa-chauth-mehndi-design", "bhai-dooj-mehndi-design"],
+  "haldi-mehndi-design":          ["wedding-guest-mehndi-design", "bridal-mehndi-design", "sangeet-mehndi-design", "mehndi-night-mehndi-design"],
+  "sangeet-mehndi-design":        ["wedding-guest-mehndi-design", "mehndi-night-mehndi-design", "haldi-mehndi-design", "engagement-mehndi-design"],
+  "mehndi-night-mehndi-design":   ["bridal-mehndi-design", "dulhan-mehndi-design", "sangeet-mehndi-design", "haldi-mehndi-design"],
+  "anniversary-mehndi-design":    ["engagement-mehndi-design", "heart-mehndi-design", "bridal-mehndi-design", "rose-mehndi-design"],
+  "navratri-mehndi-design":       ["diwali-mehndi-design", "teej-mehndi-design", "karwa-chauth-mehndi-design", "floral-mehndi-design"],
+  "holi-mehndi-design":           ["diwali-mehndi-design", "eid-mehndi-design", "floral-mehndi-design", "easy-mehndi-design"],
+  "chand-raat-mehndi-design":     ["eid-mehndi-design", "karwa-chauth-mehndi-design", "arabic-mehndi-design", "floral-mehndi-design"],
+  "bhai-dooj-mehndi-design":      ["raksha-bandhan-mehndi-design", "teej-mehndi-design", "diwali-mehndi-design", "floral-mehndi-design"],
+  "full-arm-mehndi-design":       ["shoulder-mehndi-design", "full-hand-mehndi-design", "bridal-mehndi-design", "dulhan-mehndi-design"],
+  "butterfly-mehndi-design":      ["floral-mehndi-design", "peacock-mehndi-design", "minimal-mehndi-design", "vine-mehndi-design"],
+  "name-mehndi-design":           ["engagement-mehndi-design", "dulhan-mehndi-design", "bridal-mehndi-design", "heart-mehndi-design"],
 };
 
 const ALL: CategoryArticle[] = [
@@ -81,6 +101,8 @@ const ALL: CategoryArticle[] = [
   // Batch 2 (available)
   lotus, rose, vine, dotwork, mughal, sudani, kundan,
   indoArabic, leg, shoulder, nail,
+  // Batch 3
+  arabic, bridal, eid, floral, pakistani,
 ];
 
 export const categoryArticles: Record<string, CategoryArticle> = Object.fromEntries(

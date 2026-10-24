@@ -181,4 +181,77 @@ export const CATEGORY_FAQS: Record<string, { question: string; answer: string }[
     { question: "When do guests apply mehndi at a wedding?", answer: "Guests typically get their mehndi done at the mehndi ceremony itself, where artists set up for everyone. Arrive early in the event if you want a more detailed design before the queues grow." },
     { question: "What are quick guest designs that still look festive?", answer: "Arabic floral vines on the back hand, bracelet-and-finger chain designs, and a gol tikki palm with decorated fingers all look celebratory and take under twenty minutes." },
   ],
+  // ── Batch 3 — hand-written per category, not templated ──
+  "raksha-bandhan-mehndi-design": [
+    { question: "What mehndi designs are best for Raksha Bandhan?", answer: "Rakhi designs are usually light to medium: a back-hand floral, a mandala palm, or a rakhi-thread motif on the wrist. Sisters often match the design to their rakhi and outfit rather than going for full bridal coverage." },
+    { question: "When should Rakhi mehndi be applied?", answer: "Apply it one day before Raksha Bandhan, or on the morning of the festival for a fresh look. The colour deepens over 24–48 hours, so a day early gives the darkest result for the ceremony." },
+    { question: "Can brothers wear mehndi on Raksha Bandhan?", answer: "Yes — many brothers now get a small motif on the wrist or palm, often a rakhi-band design or a simple tikki, as part of the celebration." },
+    { question: "What motifs suit Rakhi mehndi?", answer: "Rakhi threads, small flowers, mandalas, peacocks and delicate vines are the classic choices. Avoid heavy bridal fill work — Rakhi designs are meant to look festive but light." },
+  ],
+  "haldi-mehndi-design": [
+    { question: "What mehndi is worn for a haldi ceremony?", answer: "Haldi mehndi is usually simple and cheerful: marigold flowers, small vines and light finger designs that survive the turmeric paste ritual. Heavy bridal work is saved for the wedding day, not the haldi." },
+    { question: "Should mehndi be applied before or after haldi paste?", answer: "Apply mehndi before the haldi ceremony if you want it visible during the event, but keep it light — turmeric paste and water can fade fresh henna. Many brides do a simple haldi design first and their full bridal mehndi afterwards." },
+    { question: "What colours and motifs suit haldi mehndi?", answer: "Marigolds, sunflowers, mango leaves and yellow-toned florals match the haldi theme. Simple, open patterns work best because the ceremony involves paste, water and a lot of movement." },
+    { question: "How long does haldi mehndi take?", answer: "Most haldi designs take fifteen to thirty minutes per hand. They are deliberately quick — the ceremony itself is the focus, and the bride still has the main bridal sitting ahead." },
+  ],
+  "sangeet-mehndi-design": [
+    { question: "What mehndi designs suit a sangeet night?", answer: "Sangeet designs are party-ready: bold Arabic florals, glitter accents, wrist cuffs and back-hand patterns that show up under stage lights and in dance photos. They are more glamorous than everyday mehndi but lighter than bridal work." },
+    { question: "Should sangeet mehndi match the dance outfit?", answer: "Yes — pick motifs and coverage that complement the outfit's sleeves and neckline. Sleeveless or short-sleeve outfits show off wrist and forearm designs, while long sleeves call for hand-focused patterns." },
+    { question: "How long do sangeet designs take to apply?", answer: "Most sangeet designs take twenty to forty-five minutes per hand. Brides and close family may go heavier, but guests usually keep it under half an hour so they can join the dancing." },
+    { question: "Can I add glitter to sangeet mehndi?", answer: "Yes — glitter gel applied over dried henna is very popular for sangeet. Apply it only after the henna paste is fully removed, and keep it off the stain while it is still developing." },
+  ],
+  "mehndi-night-mehndi-design": [
+    { question: "What happens at a mehndi night (Mehndi Raat)?", answer: "Mehndi Raat is the pre-wedding celebration where the bride — and often guests — get henna applied, with music, dancing and family gatherings. The bride's design is usually the most elaborate, while guests choose simpler patterns." },
+    { question: "How is mehndi night mehndi different from bridal mehndi?", answer: "Mehndi night covers the whole event's designs: the bride's full bridal piece plus the simpler guest, family and dance-party patterns done the same evening. Bridal mehndi is just the bride's own design." },
+    { question: "How early should mehndi night be scheduled?", answer: "One to two days before the wedding is ideal. That gives the bride's stain time to reach its darkest shade for the wedding day, and leaves a buffer if a design needs touching up." },
+    { question: "What should guests wear to a mehndi night?", answer: "Guests usually get light designs — a back-hand floral, finger bands or a wrist cuff — that take under twenty minutes, so the artists can serve everyone during the event." },
+  ],
+  "anniversary-mehndi-design": [
+    { question: "What mehndi designs suit an anniversary?", answer: "Anniversary designs are romantic rather than bridal: couple motifs, roses, hearts, interlocked initials and the wedding-date woven into a pattern. Coverage is usually medium — elegant, not full bridal." },
+    { question: "Can couples get matching anniversary mehndi?", answer: "Yes — matching or complementary designs are popular for anniversaries, such as the same rose-vine on both partners' hands, or initials of each partner on the other's palm." },
+    { question: "What is a good anniversary mehndi gift idea?", answer: "A couples' mehndi session with a professional artist, recreating elements of the couple's original wedding mehndi, is a popular anniversary gift — especially for milestone years like 10, 25 or 50." },
+    { question: "Which motifs symbolise anniversaries?", answer: "Roses for love, interlocked rings and hearts for commitment, and the couple's initials or wedding date hidden in the pattern are the classic anniversary motifs." },
+  ],
+  "navratri-mehndi-design": [
+    { question: "What mehndi designs are worn for Navratri?", answer: "Navratri designs pair with garba and dandiya outfits: bold back-hand florals, mandalas, peacock motifs and wrist bands that stay visible while dancing. Many women get fresh designs for each few nights of the festival." },
+    { question: "Do Navratri mehndi colours follow each day's colour?", answer: "Some women match their mehndi accents or outfit to the traditional colour of each Navratri day, but henna itself stains reddish-brown — the day's colour is expressed through clothing and accessories, not the henna." },
+    { question: "How long do Navratri designs last through dancing?", answer: "A well-applied design lasts one to two weeks, easily covering the nine nights. Keep the stain moisturised with oil and avoid excessive hand-washing to keep it dark through the festival." },
+    { question: "What motifs are traditional for Navratri?", answer: "Goddess-inspired motifs, lotus flowers, peacocks, mandalas and dandiya-stick patterns are the traditional Navratri choices, often arranged as bold back-hand compositions." },
+  ],
+  "holi-mehndi-design": [
+    { question: "Is mehndi worn for Holi?", answer: "Yes — many women apply mehndi before Holi so their hands look decorated during the colour celebrations. Designs are usually medium coverage, since colours and water will fade very fresh henna." },
+    { question: "Should Holi mehndi be applied before or after playing colours?", answer: "Apply it one to two days before Holi so the stain is fully developed before the colours and water. Fresh henna applied the same morning will wash out quickly during the celebrations." },
+    { question: "What designs work best for Holi?", answer: "Bold, simple patterns — florals, mandalas and vines with strong outlines — survive Holi colours better than fine, delicate line work, which fades faster with water and scrubbing." },
+    { question: "How do I protect Holi mehndi from colours?", answer: "Oil your hands well before playing Holi, avoid scrubbing colour off with harsh soaps, and rinse gently. The stain will lighten faster than usual, but a dark initial stain lasts through the day." },
+  ],
+  "chand-raat-mehndi-design": [
+    { question: "What is Chand Raat mehndi?", answer: "Chand Raat is the night before Eid when the moon is sighted, and applying mehndi that night is a beloved tradition in Pakistan and India. Families gather, artists set up stalls, and women get their Eid designs done." },
+    { question: "What designs are popular on Chand Raat?", answer: "Moon and star motifs, Arabic florals, mandala palms and back-hand vines are the Chand Raat favourites — festive, medium coverage, and quick enough to finish late at night." },
+    { question: "When should Chand Raat mehndi be applied?", answer: "On Chand Raat evening itself, after the moon sighting. Because the stain deepens over 24 hours, designs applied that night look their darkest on Eid morning." },
+    { question: "How long do Chand Raat designs take?", answer: "Most Chand Raat designs take twenty to forty minutes per hand. Artists are busy that night, so simpler designs are the norm — book early or expect a queue." },
+  ],
+  "bhai-dooj-mehndi-design": [
+    { question: "What mehndi is worn for Bhai Dooj?", answer: "Bhai Dooj mehndi is traditional and gentle: floral patterns, tikka motifs and light back-hand designs worn by sisters during the tika ceremony for their brothers." },
+    { question: "How is Bhai Dooj mehndi different from Rakhi mehndi?", answer: "Both celebrate siblings, but Bhai Dooj follows Diwali and centres on the tika ritual, so its designs lean traditional — florals, paisleys and tikka motifs — while Rakhi designs often feature rakhi-thread and wrist-band motifs." },
+    { question: "When should Bhai Dooj mehndi be applied?", answer: "One day before Bhai Dooj, so the colour is at its deepest for the ceremony. A simple back-hand or finger design can also be done the same morning." },
+    { question: "Do brothers get mehndi on Bhai Dooj?", answer: "Some brothers get a small motif on the wrist or palm, but the tradition centres on sisters wearing mehndi while performing the tika and aarti for their brothers." },
+  ],
+  "full-arm-mehndi-design": [
+    { question: "What is full arm mehndi?", answer: "Full arm mehndi covers the entire arm from shoulder to wrist in one continuous sleeve design — florals, vines, mandalas and jaal panels flowing together. It is a statement style, most often chosen for bridal and editorial looks." },
+    { question: "How long does a full arm mehndi take?", answer: "A full arm sleeve typically takes three to six hours per arm depending on density. Bridal full-arm work is usually done over two sittings or a full day session." },
+    { question: "Is full arm mehndi only for brides?", answer: "No — while brides are the most common choice, full arm sleeves are also popular for fashion shoots, festivals and anyone wanting a bold, tattoo-like henna statement." },
+    { question: "How do I plan a full arm design?", answer: "Plan the composition as one story: a focal motif near the shoulder or elbow, connecting vines down the forearm, and a matching hand design. Show your artist reference photos of the density you want before the sitting." },
+  ],
+  "butterfly-mehndi-design": [
+    { question: "What are butterfly mehndi designs?", answer: "Butterfly mehndi uses butterfly motifs — single butterflies, pairs, or butterflies among flowers and vines — as the centrepiece. They range from tiny minimal butterflies on a finger to large, detailed wings across the back hand." },
+    { question: "Where do butterfly mehndi designs look best?", answer: "Butterflies suit the back hand, wrist, shoulder and feet best, where the wing shape can spread naturally. A single butterfly on the wrist is the most popular minimal version." },
+    { question: "Are butterfly designs good for beginners?", answer: "Yes — a simple butterfly outline with a few wing details is one of the easiest recognisable motifs to learn, and it looks finished even with minimal filler around it." },
+    { question: "Can butterfly mehndi be bridal?", answer: "Yes — bridal butterfly designs pair large, detailed butterflies with florals, vines and dotwork across the full hand, often with the couple's initials hidden in the wing patterns." },
+  ],
+  "name-mehndi-design": [
+    { question: "What is name mehndi?", answer: "Name mehndi weaves a name or initials into the henna pattern — a partner's name, a child's name, or the couple's initials hidden among florals and vines. It is especially popular for engagements and weddings." },
+    { question: "How are names hidden in bridal mehndi?", answer: "The artist draws the name in stylised lettering inside a paisley, mandala or vine, so it reads as part of the pattern. Finding the hidden name is a traditional wedding-night game for the groom." },
+    { question: "Which scripts work for name mehndi?", answer: "Latin lettering is most common, but Urdu, Arabic and Devanagari calligraphy are also used for names, especially for wedding and engagement designs. Ask your artist which scripts they can letter cleanly." },
+    { question: "Where is name mehndi usually placed?", answer: "Names are usually placed on the palm, the back hand, or inside a mandala, where there is enough flat space for legible lettering. Finger initials are a smaller, subtler version." },
+  ],
 };

@@ -171,7 +171,7 @@ export default function DesignPage({ params }: Props) {
   // what differentiates one design page from its siblings.
   const PLACEMENT_TAGS = ["full hand", "back hand", "front hand", "half hand", "finger", "feet", "ankle", "wrist", "palm", "leg", "shoulder", "arm"];
   const placement = design.tags.find((t) => PLACEMENT_TAGS.includes(t.toLowerCase()));
-  const MOTIF_WORDS = ["peacock", "lotus", "rose", "mandala", "paisley", "vine", "jaal", "tikki", "floral", "flower", "geometric", "heart", "dotwork", "leaf", "feather", "moon", "diamond", "star"];
+  const MOTIF_WORDS = ["peacock", "lotus", "rose", "mandala", "paisley", "vine", "jaal", "tikki", "floral", "flower", "geometric", "heart", "dotwork", "leaf", "feather", "moon", "diamond", "star", "butterfly"];
   const titlePadded = ` ${design.title.toLowerCase()} `;
   const motifs = MOTIF_WORDS.filter((m) => titlePadded.includes(` ${m}`));
   const OCCASION_BY_TAG: Record<string, string> = {
@@ -180,6 +180,13 @@ export default function DesignPage({ params }: Props) {
     festive: "festive occasions", party: "parties",
     "karwa chauth": "Karwa Chauth", teej: "Teej", diwali: "Diwali",
     "godh bharai": "baby showers (Godh Bharai)", "baby shower": "baby showers (Godh Bharai)",
+    // Batch 3 occasions — none of these tags exist on older categories,
+    // so this changes no existing page's "Best for" line.
+    "raksha bandhan": "Raksha Bandhan", rakhi: "Raksha Bandhan",
+    haldi: "haldi ceremonies", sangeet: "sangeet nights",
+    "mehndi night": "mehndi nights", anniversary: "anniversaries",
+    navratri: "Navratri", holi: "Holi", "chand raat": "Chand Raat",
+    "bhai dooj": "Bhai Dooj",
   };
   const occasions = Array.from(new Set(
     design.tags.map((t) => OCCASION_BY_TAG[t.toLowerCase()]).filter(Boolean) as string[],
