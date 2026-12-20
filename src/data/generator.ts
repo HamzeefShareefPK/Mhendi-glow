@@ -317,6 +317,12 @@ const CATEGORY_START: Record<string, number> = {
   "ganesh-chaturthi-mehndi-design": 0,
   "walima-mehndi-design": 0,
   "reception-mehndi-design": 0,
+  "christmas-mehndi-design": 0,
+  "new-year-mehndi-design": 0,
+  "birthday-mehndi-design": 0,
+  "punjabi-mehndi-design": 0,
+  "bengali-mehndi-design": 0,
+  "south-indian-mehndi-design": 0,
 };
 
 // ── Titles per category (20 unique titles) ───────────────────────────────────
@@ -1088,6 +1094,78 @@ const CATEGORY_TITLES: Record<string, string[]> = {
     "Reception Chain Band Mehndi","Reception Festive Mehndi",
     "Reception Traditional Mehndi","Reception Modern Mehndi",
   ],
+  "christmas-mehndi-design": [
+    "Christmas Snowflake Mehndi","Christmas Star Back Hand Mehndi",
+    "Holly Leaf Christmas Mehndi","Christmas Tree Mehndi Design",
+    "Reindeer Christmas Mehndi","Christmas Front Hand Mehndi",
+    "Christmas Party Mehndi Design","Snowflake Finger Mehndi",
+    "Christmas Wrist Band Mehndi","Christmas Floral Mehndi",
+    "Christmas Eve Mehndi Design","Christmas Mandala Mehndi",
+    "Pine Branch Christmas Mehndi","Christmas Minimal Mehndi",
+    "Christmas Kids Mehndi Design","Christmas Half Hand Mehndi",
+    "Christmas Vine Mehndi","Christmas Dotwork Snow Mehndi",
+    "Christmas Bridal Guest Mehndi","Christmas Full Hand Mehndi",
+  ],
+  "new-year-mehndi-design": [
+    "New Year Party Mehndi","New Year Eve Back Hand Mehndi",
+    "Countdown Clock Mehndi Design","New Year Star Mehndi",
+    "New Year Glitter Mehndi","New Year Front Hand Mehndi",
+    "Midnight Sparkle Mehndi Design","New Year Finger Mehndi",
+    "New Year Wrist Mehndi","New Year Floral Mehndi",
+    "New Year Minimal Mehndi","New Year Mandala Mehndi",
+    "Fireworks New Year Mehndi","New Year Half Hand Mehndi",
+    "New Year Vine Mehndi","New Year Dotwork Mehndi",
+    "New Year Guest Mehndi Design","New Year Full Hand Mehndi",
+    "New Year Arabic Mehndi","New Year Celebration Mehndi",
+  ],
+  "birthday-mehndi-design": [
+    "Birthday Girl Mehndi Design","Birthday Name Mehndi",
+    "18th Birthday Mehndi Design","16th Birthday Mehndi",
+    "21st Birthday Mehndi Design","Birthday Back Hand Mehndi",
+    "Birthday Front Hand Mehndi","Birthday Cake Motif Mehndi",
+    "Birthday Balloon Mehndi Design","Birthday Finger Mehndi",
+    "Birthday Wrist Mehndi","Birthday Floral Mehndi",
+    "Birthday Minimal Mehndi","Birthday Mandala Mehndi",
+    "Birthday Half Hand Mehndi","Birthday Vine Mehndi",
+    "Kids Birthday Mehndi Design","Birthday Party Mehndi",
+    "Birthday Full Hand Mehndi","Milestone Birthday Mehndi",
+  ],
+  "punjabi-mehndi-design": [
+    "Punjabi Bridal Mehndi","Punjabi Full Hand Mehndi",
+    "Punjabi Back Hand Mehndi","Punjabi Front Hand Mehndi",
+    "Punjabi Peacock Mehndi","Punjabi Dulhan Mehndi",
+    "Punjabi Heavy Mehndi Design","Punjabi Jaal Mehndi",
+    "Punjabi Mandala Mehndi","Punjabi Floral Mehndi",
+    "Punjabi Feet Mehndi","Punjabi Half Hand Mehndi",
+    "Punjabi Vine Mehndi","Punjabi Tikki Mehndi Design",
+    "Punjabi Wedding Mehndi","Punjabi Guest Mehndi Design",
+    "Punjabi Finger Mehndi","Punjabi Wrist Mehndi",
+    "Punjabi Paisley Mehndi","Traditional Punjabi Mehndi",
+  ],
+  "bengali-mehndi-design": [
+    "Bengali Bridal Mehndi","Bengali Alpana Mehndi Design",
+    "Bengali Back Hand Mehndi","Bengali Front Hand Mehndi",
+    "Bengali Lotus Mehndi","Bengali Full Hand Mehndi",
+    "Bengali Floral Mehndi","Bengali Mandala Mehndi",
+    "Bengali Half Hand Mehndi","Bengali Vine Mehndi",
+    "Bengali Feet Mehndi","Bengali Tikki Mehndi Design",
+    "Bengali Wedding Mehndi","Bengali Guest Mehndi Design",
+    "Bengali Finger Mehndi","Bengali Wrist Mehndi",
+    "Bengali Conch Motif Mehndi","Bengali Fish Motif Mehndi",
+    "Bengali Minimal Mehndi","Traditional Bengali Mehndi",
+  ],
+  "south-indian-mehndi-design": [
+    "South Indian Bridal Mehndi","South Indian Full Hand Mehndi",
+    "South Indian Back Hand Mehndi","South Indian Front Hand Mehndi",
+    "South Indian Lotus Mehndi","South Indian Temple Mehndi Design",
+    "South Indian Parrot Mehndi","South Indian Kolam Mehndi",
+    "South Indian Feet Mehndi","South Indian Half Hand Mehndi",
+    "South Indian Floral Mehndi","South Indian Mandala Mehndi",
+    "South Indian Vine Mehndi","South Indian Tikki Mehndi Design",
+    "South Indian Wedding Mehndi","South Indian Guest Mehndi Design",
+    "South Indian Finger Mehndi","South Indian Wrist Mehndi",
+    "South Indian Paisley Mehndi","Traditional South Indian Mehndi",
+  ],
 };
 
 const TAGS: Record<string, string[]> = {
@@ -1170,6 +1248,12 @@ const TAGS: Record<string, string[]> = {
   "ganesh-chaturthi-mehndi-design": ["ganesh chaturthi", "festive", "ganpati", "traditional"],
   "walima-mehndi-design": ["walima", "bridal", "reception", "elegant"],
   "reception-mehndi-design": ["reception", "bridal", "glam", "modern"],
+  "christmas-mehndi-design": ["christmas", "festive", "snowflake", "party"],
+  "new-year-mehndi-design": ["new year", "party", "glam", "festive"],
+  "birthday-mehndi-design": ["birthday", "party", "name", "celebration"],
+  "punjabi-mehndi-design": ["punjabi", "bridal", "traditional", "heavy"],
+  "bengali-mehndi-design": ["bengali", "alpana", "durga puja", "lotus"],
+  "south-indian-mehndi-design": ["south indian", "marudhani", "temple", "lotus"],
 };
 
 // ── Human-readable category display names ────────────────────────────────────
@@ -1236,6 +1320,12 @@ const CATEGORY_DISPLAY: Record<string, string> = {
   "ganesh-chaturthi-mehndi-design": "Ganesh Chaturthi",
   "walima-mehndi-design": "Walima",
   "reception-mehndi-design": "Reception",
+  "christmas-mehndi-design": "Christmas",
+  "new-year-mehndi-design": "New Year",
+  "birthday-mehndi-design": "Birthday",
+  "punjabi-mehndi-design": "Punjabi",
+  "bengali-mehndi-design": "Bengali",
+  "south-indian-mehndi-design": "South Indian",
 };
 
 // ── Phrase banks for UNIQUE descriptions ─────────────────────────────────────
@@ -1404,6 +1494,12 @@ const COMMONS_CATEGORIES = [
   "ganesh-chaturthi-mehndi-design",
   "walima-mehndi-design",
   "reception-mehndi-design",
+  "christmas-mehndi-design",
+  "new-year-mehndi-design",
+  "birthday-mehndi-design",
+  "punjabi-mehndi-design",
+  "bengali-mehndi-design",
+  "south-indian-mehndi-design",
 ];
 const COMMONS_CREDITS = commonsCredits as { file: string; author: string; license: string; licenseUrl: string; sourceUrl: string }[];
 

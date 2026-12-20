@@ -226,8 +226,11 @@ async function main() {
   // are added — never lower the design count to satisfy it.
   // Ceiling raised 1400 -> 1600 on 2026-12-20 for Batch 3 expansion
   // (12 new categories x 20 designs with unique licensed Commons photos).
-  check("design page count is the deduplicated set (<= 1600)",
-    designRows.length <= 1600, `${designRows.length} design pages in sitemap`);
+  // Ceiling raised 1600 -> 1750 on 2026-12-20 for the first daily batch
+  // (6 new categories x 20 designs, unique licensed Commons photos;
+  // honest total 12 + 83*20 = 1672).
+  check("design page count is the deduplicated set (<= 1750)",
+    designRows.length <= 1750, `${designRows.length} design pages in sitemap`);
 
   const numberedTitles = designRows.filter((r) => {
     const base = r.title.replace(/ — Free Download.*$/, "").replace(/ \([^)]*\)$/, "");

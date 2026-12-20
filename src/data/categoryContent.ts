@@ -91,6 +91,14 @@ import { article as ganeshChaturthi } from "./articles/ganesh-chaturthi-mehndi-d
 import { article as walima } from "./articles/walima-mehndi-design";
 import { article as reception } from "./articles/reception-mehndi-design";
 
+// ── Daily batch (6 new categories, 2026-12-20) ─────────────────────────────
+import { article as christmas } from "./articles/christmas-mehndi-design";
+import { article as newYear } from "./articles/new-year-mehndi-design";
+import { article as birthday } from "./articles/birthday-mehndi-design";
+import { article as punjabi } from "./articles/punjabi-mehndi-design";
+import { article as bengali } from "./articles/bengali-mehndi-design";
+import { article as southIndian } from "./articles/south-indian-mehndi-design";
+
 // Sibling-style relationships used by the RelatedCategories module.
 export const CATEGORY_RELATIONS: Record<string, string[]> = {
   // ── Batch 1 ──────────────────────────────────────────────────────────────
@@ -157,6 +165,12 @@ export const CATEGORY_RELATIONS: Record<string, string[]> = {
   "ganesh-chaturthi-mehndi-design": ["diwali-mehndi-design", "elephant-mehndi-design", "lotus-mehndi-design", "floral-mehndi-design"],
   "walima-mehndi-design": ["reception-mehndi-design", "bridal-mehndi-design", "engagement-mehndi-design", "dulhan-mehndi-design"],
   "reception-mehndi-design": ["walima-mehndi-design", "sangeet-mehndi-design", "wedding-guest-mehndi-design", "bridal-mehndi-design"],
+  "christmas-mehndi-design": ["new-year-mehndi-design", "glitter-mehndi-design", "stylish-mehndi-design", "kids-mehndi-design"],
+  "new-year-mehndi-design": ["christmas-mehndi-design", "glitter-mehndi-design", "stylish-mehndi-design", "wedding-guest-mehndi-design"],
+  "birthday-mehndi-design": ["name-mehndi-design", "kids-mehndi-design", "stylish-mehndi-design", "glitter-mehndi-design"],
+  "punjabi-mehndi-design": ["bridal-mehndi-design", "dulhan-mehndi-design", "pakistani-mehndi-design", "mehndi-night-mehndi-design"],
+  "bengali-mehndi-design": ["durga-puja-mehndi-design", "lotus-mehndi-design", "haldi-mehndi-design", "south-indian-mehndi-design"],
+  "south-indian-mehndi-design": ["indian-mehndi-design", "lotus-mehndi-design", "haldi-mehndi-design", "bengali-mehndi-design"],
 };
 
 const ALL: CategoryArticle[] = [
@@ -176,6 +190,8 @@ const ALL: CategoryArticle[] = [
   navratri, holi, chandRaat, bhaiDooj, fullArm, butterfly, name,
   // Batch 5
   geometric, simple, ankle, portrait, elephant, sunflower, moon, ramadan, durgaPuja, ganeshChaturthi, walima, reception,
+  // Daily batch 2026-12-20
+  christmas, newYear, birthday, punjabi, bengali, southIndian,
 ];
 
 export const categoryArticles: Record<string, CategoryArticle> = Object.fromEntries(

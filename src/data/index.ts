@@ -107,6 +107,14 @@ export const categories: Category[] = [
   { slug: "walima-mehndi-design", name: "Walima", description: "Elegant walima mehndi for the bride's reception look after nikah", image: "/images/commons/mehndi-200-201.jpg", count: 20, keyword: "walima mehndi designs", updatedAt: "2026-12-20" },
   { slug: "reception-mehndi-design", name: "Reception", description: "Glamorous reception mehndi with modern, stage-ready patterns", image: "/images/commons/mixing-cultures-henna-designs-on-tourists-hands-6906798890-221.jpg", count: 20, keyword: "reception mehndi designs", updatedAt: "2026-12-20" },
 
+  // ── Daily batch 2026-12-20 — 6 new categories, unique Commons imagery ──
+  { slug: "christmas-mehndi-design", name: "Christmas", description: "Festive Christmas mehndi with snowflake, star, holly and pine motifs for holiday celebrations", image: "/images/commons/a-henna-or-mehndi-applier-rishikesh-241.jpg", count: 20, keyword: "christmas mehndi designs", updatedAt: "2026-12-20" },
+  { slug: "new-year-mehndi-design", name: "New Year", description: "Glamorous New Year mehndi for New Year's Eve parties — stars, sparkle and countdown motifs", image: "/images/commons/bridal-details-261.jpg", count: 20, keyword: "new year mehndi designs", updatedAt: "2026-12-20" },
+  { slug: "birthday-mehndi-design", name: "Birthday", description: "Birthday mehndi designs for girls and milestone celebrations — names, ages and party motifs", image: "/images/commons/henna-kenya-20-281.jpg", count: 20, keyword: "birthday mehndi designs", updatedAt: "2026-12-20" },
+  { slug: "punjabi-mehndi-design", name: "Punjabi", description: "Traditional Punjabi mehndi with bold bridal patterns, peacock motifs and chooda-ready detailing", image: "/images/commons/henna-kenya-34-301.jpg", count: 20, keyword: "punjabi mehndi designs", updatedAt: "2026-12-20" },
+  { slug: "bengali-mehndi-design", name: "Bengali", description: "Bengali mehndi inspired by alpana art, lotus and conch motifs for Puja and wedding celebrations", image: "/images/commons/henna-54-321.jpg", count: 20, keyword: "bengali mehndi designs", updatedAt: "2026-12-20" },
+  { slug: "south-indian-mehndi-design", name: "South Indian", description: "South Indian marudhani mehndi with temple, lotus, parrot and kolam-inspired patterns", image: "/images/commons/henna-117-341.jpg", count: 20, keyword: "south indian mehndi designs", updatedAt: "2026-12-20" },
+
 ];
 
 export const designs: Design[] = [

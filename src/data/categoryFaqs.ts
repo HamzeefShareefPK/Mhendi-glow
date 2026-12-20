@@ -326,4 +326,40 @@ export const CATEGORY_FAQS: Record<string, { question: string; answer: string }[
     { question: "Can I touch up faded mehndi for the reception?", answer: "Yes \u2014 artists can re-line key motifs or add glitter/white-henna accents over the developed stain. Never use black henna for touch-ups." },
     { question: "What do reception guests choose?", answer: "Guests pick stylish Arabic, jewellery-style or minimal designs that photograph well and do not outshine the bride." },
   ],
+  "christmas-mehndi-design": [
+    { question: "Is mehndi worn at Christmas?", answer: "Yes — many Christian families in South Asia and the diaspora wear mehndi for Christmas parties and family gatherings, often with snowflake, star, holly and pine motifs in place of traditional florals." },
+    { question: "When should Christmas mehndi be applied?", answer: "Apply on December 23 or 24 so the stain reaches its deepest shade by Christmas Day; natural henna peaks 24-48 hours after application." },
+    { question: "What motifs suit Christmas mehndi?", answer: "Snowflakes, stars, holly leaves, pine branches, small Christmas trees and reindeer silhouettes all translate well into henna line work, especially on the back hand and wrist." },
+    { question: "Does cold weather affect the stain?", answer: "Cold, dry skin takes stain more slowly. Keep hands warm while the paste is on, moisturise well in the days before, and leave the paste on longer than usual." },
+  ],
+  "new-year-mehndi-design": [
+    { question: "When should New Year mehndi be applied?", answer: "Apply on December 29 or 30 so the colour peaks on New Year's Eve; a same-day application will still be developing at midnight." },
+    { question: "What designs suit a New Year party?", answer: "Stars, sparkle and dotwork trails, bold Arabic florals and jewellery-style bands photograph well under party lighting; glitter accents can be added over the developed stain." },
+    { question: "How long does New Year mehndi last into January?", answer: "Natural henna lasts one to three weeks depending on placement and aftercare, so a New Year design usually carries through the first half of January." },
+    { question: "Quick New Year mehndi ideas?", answer: "Finger bands, a wrist cuff, or a single star-and-vine trail on the back hand take five to fifteen minutes and still read as festive." },
+  ],
+  "birthday-mehndi-design": [
+    { question: "Is birthday mehndi a thing?", answer: "Yes — birthday mehndi is popular for girls' and milestone birthdays, often weaving the birthday girl's name, age or birth date into floral patterns." },
+    { question: "When should birthday mehndi be applied?", answer: "One to two days before the party, so the stain is at its darkest for photos; for kids, a shorter sitting the day before works best." },
+    { question: "What motifs suit birthday mehndi?", answer: "Names and initials, age numbers, stars, balloons, cake motifs and flowers are favourites, scaled to the age and formality of the celebration." },
+    { question: "Is mehndi safe for a child's birthday?", answer: "Natural henna is generally safe with a patch test first; never use black henna, which can contain PPD and cause serious reactions." },
+  ],
+  "punjabi-mehndi-design": [
+    { question: "What is Punjabi mehndi style?", answer: "Punjabi mehndi is bold and celebratory, with dense bridal coverage, peacock and paisley motifs, and designs planned around the chooda bangles and kaleere worn at Punjabi weddings." },
+    { question: "How is Punjabi mehndi different from Rajasthani?", answer: "Both are dense and traditional; Punjabi work tends toward bolder outlines and festive motifs, while Rajasthani work is famous for fine figurative scenes like dulha-dulhan and baraat processions." },
+    { question: "What happens at a Punjabi mehndi ceremony?", answer: "The bride's hands and feet are decorated amid singing, dholki and dancing, usually a day or two before the wedding, with family and friends getting simpler designs." },
+    { question: "How long does Punjabi bridal mehndi take?", answer: "Full bridal sets commonly take three to five hours depending on arm coverage; guests' designs take fifteen to forty-five minutes." },
+  ],
+  "bengali-mehndi-design": [
+    { question: "Is mehndi traditional in Bengal?", answer: "Alta, a red dye, is the classical Bengali adornment; mehndi has joined it in recent decades, especially for Durga Puja, Pohela Boishakh and weddings, often in alpana-inspired patterns." },
+    { question: "What motifs suit Bengali mehndi?", answer: "Alpana geometry, lotus, conch, fish and floral vines echo Bengali art and the red-white styling of Puja and bridal sarees." },
+    { question: "When is Bengali mehndi applied for a wedding?", answer: "Usually during or just after gaye holud, one to two days before the wedding, so the stain peaks on the wedding day." },
+    { question: "Bengali vs North Indian bridal mehndi?", answer: "Bengali bridal mehndi is often lighter and more alpana-like, while North Indian bridal work is denser with figurative scenes; many modern brides blend both." },
+  ],
+  "south-indian-mehndi-design": [
+    { question: "What is mehndi called in South India?", answer: "Henna is marudhani in Tamil, mylanchi in Malayalam, gorintaku in Telugu and mehndi in Kannada-speaking regions; applying it is part of haldi and wedding customs across the south." },
+    { question: "What motifs suit South Indian mehndi?", answer: "Lotus, mango (paisley), parrot, temple-border and kolam-inspired geometric patterns reflect South Indian art and saree borders." },
+    { question: "When is South Indian bridal mehndi applied?", answer: "Typically during the haldi/manjal ceremony one to two days before the wedding, alongside turmeric rituals, so the stain deepens by the wedding morning." },
+    { question: "Do South Indian brides wear alta too?", answer: "Many do — alta on the feet with mehndi on the hands is a classic combination, especially in Tamil and Kerala traditions." },
+  ],
 };
