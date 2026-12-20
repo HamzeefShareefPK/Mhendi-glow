@@ -2,6 +2,7 @@ import { Design } from "@/types";
 // Per-category real Unsplash photos (populated by `npm run fetch-unsplash`).
 // Empty by default; when populated, each category uses its own distinct photos.
 import unsplashPhotos from "./unsplashPhotos.json";
+import commonsCredits from "./commonsCredits.json";
 
 const UNSPLASH_BY_CATEGORY = unsplashPhotos as Record<string, string[]>;
 
@@ -304,6 +305,18 @@ const CATEGORY_START: Record<string, number> = {
   "full-arm-mehndi-design":       18,
   "butterfly-mehndi-design":      25,
   "name-mehndi-design":           10,
+  "geometric-mehndi-design": 0,
+  "simple-mehndi-design": 0,
+  "ankle-mehndi-design": 0,
+  "portrait-mehndi-design": 0,
+  "elephant-mehndi-design": 0,
+  "sunflower-mehndi-design": 0,
+  "moon-mehndi-design": 0,
+  "ramadan-mehndi-design": 0,
+  "durga-puja-mehndi-design": 0,
+  "ganesh-chaturthi-mehndi-design": 0,
+  "walima-mehndi-design": 0,
+  "reception-mehndi-design": 0,
 };
 
 // ── Titles per category (20 unique titles) ───────────────────────────────────
@@ -931,6 +944,150 @@ const CATEGORY_TITLES: Record<string, string[]> = {
     "Name Peacock Mehndi","Name Tikki Design",
     "Name Half Hand Mehndi","Hidden Name Bridal Mehndi",
   ],
+  "geometric-mehndi-design": [
+    "Geometric Back Hand Mehndi","Geometric Front Hand Mehndi",
+    "Geometric Floral Mehndi","Geometric Mandala Mehndi",
+    "Geometric Vine Mehndi","Geometric Arabic Mehndi",
+    "Geometric Bridal Mehndi","Geometric Minimal Mehndi",
+    "Geometric Full Hand Mehndi","Geometric Wrist Mehndi",
+    "Geometric Finger Mehndi","Geometric Tikki Mehndi Design",
+    "Geometric Dotwork Mehndi","Geometric Paisley Mehndi",
+    "Geometric Lotus Mehndi","Geometric Rose Mehndi",
+    "Geometric Chain Band Mehndi","Geometric Festive Mehndi",
+    "Geometric Traditional Mehndi","Geometric Modern Mehndi",
+  ],
+  "simple-mehndi-design": [
+    "Simple Back Hand Mehndi","Simple Front Hand Mehndi",
+    "Simple Floral Mehndi","Simple Mandala Mehndi",
+    "Simple Vine Mehndi","Simple Arabic Mehndi",
+    "Simple Bridal Mehndi","Simple Minimal Mehndi",
+    "Simple Full Hand Mehndi","Simple Wrist Mehndi",
+    "Simple Finger Mehndi","Simple Tikki Mehndi Design",
+    "Simple Dotwork Mehndi","Simple Paisley Mehndi",
+    "Simple Lotus Mehndi","Simple Rose Mehndi",
+    "Simple Chain Band Mehndi","Simple Festive Mehndi",
+    "Simple Traditional Mehndi","Simple Modern Mehndi",
+  ],
+  "ankle-mehndi-design": [
+    "Ankle Back Hand Mehndi","Ankle Front Hand Mehndi",
+    "Ankle Floral Mehndi","Ankle Mandala Mehndi",
+    "Ankle Vine Mehndi","Ankle Arabic Mehndi",
+    "Ankle Bridal Mehndi","Ankle Minimal Mehndi",
+    "Ankle Full Hand Mehndi","Ankle Wrist Mehndi",
+    "Ankle Finger Mehndi","Ankle Tikki Mehndi Design",
+    "Ankle Dotwork Mehndi","Ankle Paisley Mehndi",
+    "Ankle Lotus Mehndi","Ankle Rose Mehndi",
+    "Ankle Chain Band Mehndi","Ankle Festive Mehndi",
+    "Ankle Traditional Mehndi","Ankle Modern Mehndi",
+  ],
+  "portrait-mehndi-design": [
+    "Portrait Back Hand Mehndi","Portrait Front Hand Mehndi",
+    "Portrait Floral Mehndi","Portrait Mandala Mehndi",
+    "Portrait Vine Mehndi","Portrait Arabic Mehndi",
+    "Portrait Bridal Mehndi","Portrait Minimal Mehndi",
+    "Portrait Full Hand Mehndi","Portrait Wrist Mehndi",
+    "Portrait Finger Mehndi","Portrait Tikki Mehndi Design",
+    "Portrait Dotwork Mehndi","Portrait Paisley Mehndi",
+    "Portrait Lotus Mehndi","Portrait Rose Mehndi",
+    "Portrait Chain Band Mehndi","Portrait Festive Mehndi",
+    "Portrait Traditional Mehndi","Portrait Modern Mehndi",
+  ],
+  "elephant-mehndi-design": [
+    "Elephant Back Hand Mehndi","Elephant Front Hand Mehndi",
+    "Elephant Floral Mehndi","Elephant Mandala Mehndi",
+    "Elephant Vine Mehndi","Elephant Arabic Mehndi",
+    "Elephant Bridal Mehndi","Elephant Minimal Mehndi",
+    "Elephant Full Hand Mehndi","Elephant Wrist Mehndi",
+    "Elephant Finger Mehndi","Elephant Tikki Mehndi Design",
+    "Elephant Dotwork Mehndi","Elephant Paisley Mehndi",
+    "Elephant Lotus Mehndi","Elephant Rose Mehndi",
+    "Elephant Chain Band Mehndi","Elephant Festive Mehndi",
+    "Elephant Traditional Mehndi","Elephant Modern Mehndi",
+  ],
+  "sunflower-mehndi-design": [
+    "Sunflower Back Hand Mehndi","Sunflower Front Hand Mehndi",
+    "Sunflower Floral Mehndi","Sunflower Mandala Mehndi",
+    "Sunflower Vine Mehndi","Sunflower Arabic Mehndi",
+    "Sunflower Bridal Mehndi","Sunflower Minimal Mehndi",
+    "Sunflower Full Hand Mehndi","Sunflower Wrist Mehndi",
+    "Sunflower Finger Mehndi","Sunflower Tikki Mehndi Design",
+    "Sunflower Dotwork Mehndi","Sunflower Paisley Mehndi",
+    "Sunflower Lotus Mehndi","Sunflower Rose Mehndi",
+    "Sunflower Chain Band Mehndi","Sunflower Festive Mehndi",
+    "Sunflower Traditional Mehndi","Sunflower Modern Mehndi",
+  ],
+  "moon-mehndi-design": [
+    "Moon Back Hand Mehndi","Moon Front Hand Mehndi",
+    "Moon Floral Mehndi","Moon Mandala Mehndi",
+    "Moon Vine Mehndi","Moon Arabic Mehndi",
+    "Moon Bridal Mehndi","Moon Minimal Mehndi",
+    "Moon Full Hand Mehndi","Moon Wrist Mehndi",
+    "Moon Finger Mehndi","Moon Tikki Mehndi Design",
+    "Moon Dotwork Mehndi","Moon Paisley Mehndi",
+    "Moon Lotus Mehndi","Moon Rose Mehndi",
+    "Moon Chain Band Mehndi","Moon Festive Mehndi",
+    "Moon Traditional Mehndi","Moon Modern Mehndi",
+  ],
+  "ramadan-mehndi-design": [
+    "Ramadan Back Hand Mehndi","Ramadan Front Hand Mehndi",
+    "Ramadan Floral Mehndi","Ramadan Mandala Mehndi",
+    "Ramadan Vine Mehndi","Ramadan Arabic Mehndi",
+    "Ramadan Bridal Mehndi","Ramadan Minimal Mehndi",
+    "Ramadan Full Hand Mehndi","Ramadan Wrist Mehndi",
+    "Ramadan Finger Mehndi","Ramadan Tikki Mehndi Design",
+    "Ramadan Dotwork Mehndi","Ramadan Paisley Mehndi",
+    "Ramadan Lotus Mehndi","Ramadan Rose Mehndi",
+    "Ramadan Chain Band Mehndi","Ramadan Festive Mehndi",
+    "Ramadan Traditional Mehndi","Ramadan Modern Mehndi",
+  ],
+  "durga-puja-mehndi-design": [
+    "Durga Puja Back Hand Mehndi","Durga Puja Front Hand Mehndi",
+    "Durga Puja Floral Mehndi","Durga Puja Mandala Mehndi",
+    "Durga Puja Vine Mehndi","Durga Puja Arabic Mehndi",
+    "Durga Puja Bridal Mehndi","Durga Puja Minimal Mehndi",
+    "Durga Puja Full Hand Mehndi","Durga Puja Wrist Mehndi",
+    "Durga Puja Finger Mehndi","Durga Puja Tikki Mehndi Design",
+    "Durga Puja Dotwork Mehndi","Durga Puja Paisley Mehndi",
+    "Durga Puja Lotus Mehndi","Durga Puja Rose Mehndi",
+    "Durga Puja Chain Band Mehndi","Durga Puja Festive Mehndi",
+    "Durga Puja Traditional Mehndi","Durga Puja Modern Mehndi",
+  ],
+  "ganesh-chaturthi-mehndi-design": [
+    "Ganesh Chaturthi Back Hand Mehndi","Ganesh Chaturthi Front Hand Mehndi",
+    "Ganesh Chaturthi Floral Mehndi","Ganesh Chaturthi Mandala Mehndi",
+    "Ganesh Chaturthi Vine Mehndi","Ganesh Chaturthi Arabic Mehndi",
+    "Ganesh Chaturthi Bridal Mehndi","Ganesh Chaturthi Minimal Mehndi",
+    "Ganesh Chaturthi Full Hand Mehndi","Ganesh Chaturthi Wrist Mehndi",
+    "Ganesh Chaturthi Finger Mehndi","Ganesh Chaturthi Tikki Mehndi Design",
+    "Ganesh Chaturthi Dotwork Mehndi","Ganesh Chaturthi Paisley Mehndi",
+    "Ganesh Chaturthi Lotus Mehndi","Ganesh Chaturthi Rose Mehndi",
+    "Ganesh Chaturthi Chain Band Mehndi","Ganesh Chaturthi Festive Mehndi",
+    "Ganesh Chaturthi Traditional Mehndi","Ganesh Chaturthi Modern Mehndi",
+  ],
+  "walima-mehndi-design": [
+    "Walima Back Hand Mehndi","Walima Front Hand Mehndi",
+    "Walima Floral Mehndi","Walima Mandala Mehndi",
+    "Walima Vine Mehndi","Walima Arabic Mehndi",
+    "Walima Bridal Mehndi","Walima Minimal Mehndi",
+    "Walima Full Hand Mehndi","Walima Wrist Mehndi",
+    "Walima Finger Mehndi","Walima Tikki Mehndi Design",
+    "Walima Dotwork Mehndi","Walima Paisley Mehndi",
+    "Walima Lotus Mehndi","Walima Rose Mehndi",
+    "Walima Chain Band Mehndi","Walima Festive Mehndi",
+    "Walima Traditional Mehndi","Walima Modern Mehndi",
+  ],
+  "reception-mehndi-design": [
+    "Reception Back Hand Mehndi","Reception Front Hand Mehndi",
+    "Reception Floral Mehndi","Reception Mandala Mehndi",
+    "Reception Vine Mehndi","Reception Arabic Mehndi",
+    "Reception Bridal Mehndi","Reception Minimal Mehndi",
+    "Reception Full Hand Mehndi","Reception Wrist Mehndi",
+    "Reception Finger Mehndi","Reception Tikki Mehndi Design",
+    "Reception Dotwork Mehndi","Reception Paisley Mehndi",
+    "Reception Lotus Mehndi","Reception Rose Mehndi",
+    "Reception Chain Band Mehndi","Reception Festive Mehndi",
+    "Reception Traditional Mehndi","Reception Modern Mehndi",
+  ],
 };
 
 const TAGS: Record<string, string[]> = {
@@ -1001,6 +1158,18 @@ const TAGS: Record<string, string[]> = {
   "full-arm-mehndi-design":       ["full arm","arm","sleeve","bridal"],
   "butterfly-mehndi-design":      ["butterfly","motif","back hand","delicate"],
   "name-mehndi-design":           ["name","initials","palm","couple"],
+  "geometric-mehndi-design": ["geometric", "modern", "symmetry", "bands"],
+  "simple-mehndi-design": ["simple", "minimal", "back hand", "easy"],
+  "ankle-mehndi-design": ["ankle", "feet", "payal", "band"],
+  "portrait-mehndi-design": ["portrait", "bridal", "figures", "dulhan"],
+  "elephant-mehndi-design": ["elephant", "royal", "bridal", "motif"],
+  "sunflower-mehndi-design": ["sunflower", "floral", "haldi", "summer"],
+  "moon-mehndi-design": ["moon", "chand", "eid", "stars"],
+  "ramadan-mehndi-design": ["ramadan", "eid", "simple", "festive"],
+  "durga-puja-mehndi-design": ["durga puja", "festive", "alpana", "bengali"],
+  "ganesh-chaturthi-mehndi-design": ["ganesh chaturthi", "festive", "ganpati", "traditional"],
+  "walima-mehndi-design": ["walima", "bridal", "reception", "elegant"],
+  "reception-mehndi-design": ["reception", "bridal", "glam", "modern"],
 };
 
 // ── Human-readable category display names ────────────────────────────────────
@@ -1055,6 +1224,18 @@ const CATEGORY_DISPLAY: Record<string, string> = {
   "full-arm-mehndi-design": "full arm",
   "butterfly-mehndi-design": "butterfly",
   "name-mehndi-design": "name",
+  "geometric-mehndi-design": "Geometric",
+  "simple-mehndi-design": "Simple",
+  "ankle-mehndi-design": "Ankle",
+  "portrait-mehndi-design": "Portrait",
+  "elephant-mehndi-design": "Elephant",
+  "sunflower-mehndi-design": "Sunflower",
+  "moon-mehndi-design": "Moon",
+  "ramadan-mehndi-design": "Ramadan",
+  "durga-puja-mehndi-design": "Durga Puja",
+  "ganesh-chaturthi-mehndi-design": "Ganesh Chaturthi",
+  "walima-mehndi-design": "Walima",
+  "reception-mehndi-design": "Reception",
 };
 
 // ── Phrase banks for UNIQUE descriptions ─────────────────────────────────────
@@ -1210,6 +1391,22 @@ function categoryWindow(offset: number, size = 24): string[] {
   DEDICATED_POOLS[slug] = categoryWindow(i);
 });
 
+const COMMONS_CATEGORIES = [
+  "geometric-mehndi-design",
+  "simple-mehndi-design",
+  "ankle-mehndi-design",
+  "portrait-mehndi-design",
+  "elephant-mehndi-design",
+  "sunflower-mehndi-design",
+  "moon-mehndi-design",
+  "ramadan-mehndi-design",
+  "durga-puja-mehndi-design",
+  "ganesh-chaturthi-mehndi-design",
+  "walima-mehndi-design",
+  "reception-mehndi-design",
+];
+const COMMONS_CREDITS = commonsCredits as { file: string; author: string; license: string; licenseUrl: string; sourceUrl: string }[];
+
 // ── Main generator ────────────────────────────────────────────────────────────
 // For new categories: 25 dedicated photos × 40 URL variants = 1000 unique URLs.
 // For other categories: 33 shared photos with category-specific start offset.
@@ -1234,10 +1431,17 @@ export function generateCategoryDesigns(category: string, count = 500): Design[]
     const cycle       = Math.floor(i / total);
     const urlVariant  = URL_VARIANTS[cycle % URL_VARIANTS.length];
 
-    // Real fetched photo for this category (distinct per design) when available.
-    const image = apiPhotos.length > 0
-      ? apiPhotos[i % apiPhotos.length]
-      : `https://images.unsplash.com/photo-${photoId}?${urlVariant}`;
+    // Batch 3 categories use genuinely unique Wikimedia Commons photos
+    // (licensed, credited in commonsCredits.json), 20 distinct per category.
+    const commonsIndex = COMMONS_CATEGORIES.indexOf(category);
+    const credit = commonsIndex >= 0
+      ? COMMONS_CREDITS[commonsIndex * 20 + (i % 20)]
+      : undefined;
+    const image = credit
+      ? credit.file
+      : apiPhotos.length > 0
+        ? apiPhotos[i % apiPhotos.length]
+        : `https://images.unsplash.com/photo-${photoId}?${urlVariant}`;
 
     // Title cycles through 20 unique titles, numbering on repeat
     const titleIndex  = i % titles.length;
@@ -1259,6 +1463,7 @@ export function generateCategoryDesigns(category: string, count = 500): Design[]
       featured:    i < 6,
       trending:    i % 5 === 0,
       createdAt:   "2026-01-01",
+      ...(credit ? { imageCredit: { author: credit.author, license: credit.license, licenseUrl: credit.licenseUrl, sourceUrl: credit.sourceUrl } } : {}),
     });
   }
 

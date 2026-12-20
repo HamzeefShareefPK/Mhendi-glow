@@ -83,7 +83,7 @@ export default function Footer() {
               Design Categories
             </h3>
             <ul className="grid grid-cols-2 gap-x-4 gap-y-2 sm:gap-y-2.5">
-              {categories.map((c) => (
+              {categories.slice(0, 16).map((c) => (
                 <li key={c.slug}>
                   <Link
                     href={`/${c.slug}`}
@@ -94,6 +94,9 @@ export default function Footer() {
                 </li>
               ))}
             </ul>
+            <Link href="/categories" className="inline-block mt-3 text-xs sm:text-sm font-medium text-henna-500 hover:text-henna-300 transition-colors">
+              View all {categories.length} categories →
+            </Link>
           </div>
 
           {/* Quick Links */}

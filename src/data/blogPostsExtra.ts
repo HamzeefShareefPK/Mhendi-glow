@@ -12,5 +12,15 @@ import { post as p7 } from "./posts/arabic-vs-indian-vs-pakistani-mehndi";
 import { post as p8 } from "./posts/how-long-does-mehndi-last";
 import { post as p9 } from "./posts/mehndi-aftercare-guide";
 import { post as p10 } from "./posts/eid-mehndi-guide-2026";
+import { post as p11 } from "./posts/henna-allergy-patch-test-guide";
+import { post as p12 } from "./posts/mehndi-stain-colour-stages";
+import { post as p13 } from "./posts/how-to-remove-mehndi-safely";
+import { post as p14 } from "./posts/mehndi-for-dark-skin-tones";
+import { post as p15 } from "./posts/henna-cone-storage-and-freshness";
+import { post as p16 } from "./posts/booking-bridal-mehndi-artist-checklist";
+import { post as p17 } from "./posts/office-friendly-mehndi-designs";
+import { post as p18 } from "./posts/henna-vs-jagua-vs-white-henna";
+import { post as p19 } from "./posts/mehndi-photography-tips";
+import { post as p20 } from "./posts/mehndi-designs-for-men-guide";
 
-export const extraBlogPosts: BlogPost[] = [p1, p2, p3, p4, p5, p6, p7, p8, p9, p10];
+export const extraBlogPosts: BlogPost[] = [p1, p2, p3, p4, p5, p6, p7, p8, p9, p10, p11, p12, p13, p14, p15, p16, p17, p18, p19, p20];

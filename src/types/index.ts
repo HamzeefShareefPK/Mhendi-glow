@@ -11,6 +11,7 @@ export interface Design {
   featured: boolean;
   trending: boolean;
   createdAt: string;
+  imageCredit?: { author: string; license: string; licenseUrl: string; sourceUrl: string };
 }
 
 // Blog post type

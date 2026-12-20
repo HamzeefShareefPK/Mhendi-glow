@@ -224,8 +224,10 @@ async function main() {
   // at 53 categories (12 + 1060 = 1072); Batch 3 added 12 categories, so the
   // honest total is 12 + 65*20 = 1312. Move this ceiling when categories
   // are added — never lower the design count to satisfy it.
-  check("design page count is the deduplicated set (<= 1400)",
-    designRows.length <= 1400, `${designRows.length} design pages in sitemap`);
+  // Ceiling raised 1400 -> 1600 on 2026-12-20 for Batch 3 expansion
+  // (12 new categories x 20 designs with unique licensed Commons photos).
+  check("design page count is the deduplicated set (<= 1600)",
+    designRows.length <= 1600, `${designRows.length} design pages in sitemap`);
 
   const numberedTitles = designRows.filter((r) => {
     const base = r.title.replace(/ — Free Download.*$/, "").replace(/ \([^)]*\)$/, "");

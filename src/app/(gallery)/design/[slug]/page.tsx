@@ -308,6 +308,20 @@ export default function DesignPage({ params }: Props) {
               {" "}Download it for free and recreate it at home, or show it to your mehndi artist as a reference.
             </p>
 
+            {design.imageCredit && (
+              <p className="text-xs text-henna-500 dark:text-henna-400 mb-6">
+                Photo: {design.imageCredit.author} via{" "}
+                <a href={design.imageCredit.sourceUrl} target="_blank" rel="noopener noreferrer" className="underline decoration-dotted underline-offset-2">
+                  Wikimedia Commons
+                </a>
+                , licensed under{" "}
+                <a href={design.imageCredit.licenseUrl} target="_blank" rel="noopener noreferrer" className="underline decoration-dotted underline-offset-2">
+                  {design.imageCredit.license}
+                </a>
+                .
+              </p>
+            )}
+
             {/* Design details — the facts of this design, from its own data */}
             <div className="mb-6 rounded-xl border border-henna-200 dark:border-henna-800 bg-henna-50 dark:bg-henna-900/40 p-4">
               <h2 className="text-sm font-semibold text-henna-900 dark:text-henna-100 mb-3">Design details</h2>
