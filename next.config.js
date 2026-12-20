@@ -69,7 +69,14 @@ const nextConfig = {
   // ── Redirects for SEO ─────────────────────────────────
   async redirects() {
     return [
-      // Redirect www → non-www
+      // Redirect www → non-www (root first: /:path* alone leaves a
+      // literal ":path*" in the destination for the homepage)
+      {
+        source: "/",
+        has: [{ type: "host", value: "www.mehndidesignpics.com" }],
+        destination: "https://mehndidesignpics.com/",
+        permanent: true,
+      },
       {
         source: "/:path*",
         has: [{ type: "host", value: "www.mehndidesignpics.com" }],
