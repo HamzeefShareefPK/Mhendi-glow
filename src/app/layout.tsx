@@ -110,6 +110,13 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <link rel="shortcut icon"    href="/favicon.svg" type="image/svg+xml" />
         <link rel="apple-touch-icon" href="/apple-icon.svg" />
         <link rel="manifest"         href="/manifest.json" />
+
+        {/* Google AdSense auto ads (site listed in AdSense, requires review) */}
+        <script
+          async
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9330974005409298"
+          crossOrigin="anonymous"
+        />
       </head>
       <body>
         {/* Google Analytics */}

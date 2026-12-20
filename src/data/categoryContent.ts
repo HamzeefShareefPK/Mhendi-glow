@@ -38,6 +38,45 @@ import { article as eid }        from "./articles/eid-mehndi-design";
 import { article as floral }     from "./articles/floral-mehndi-design";
 import { article as pakistani }  from "./articles/pakistani-mehndi-design";
 
+// ── Batch 4 (remaining 37 categories, 2026-12-20) ──────────────────────────
+import { article as finger } from "./articles/finger-mehndi-design";
+import { article as feet } from "./articles/feet-mehndi-design";
+import { article as minimal } from "./articles/minimal-mehndi-design";
+import { article as kids } from "./articles/kids-mehndi-design";
+import { article as backHand } from "./articles/back-hand-mehndi-design";
+import { article as indian } from "./articles/indian-mehndi-design";
+import { article as stylish } from "./articles/stylish-mehndi-design";
+import { article as frontHand } from "./articles/front-hand-mehndi-design";
+import { article as mehndiTattoo } from "./articles/mehndi-tattoo-design";
+import { article as circle } from "./articles/circle-mehndi-design";
+import { article as golTikki } from "./articles/gol-tikki-mehndi-design";
+import { article as easy } from "./articles/easy-mehndi-design";
+import { article as white } from "./articles/white-mehndi-design";
+import { article as glitter } from "./articles/glitter-mehndi-design";
+import { article as paisley } from "./articles/paisley-mehndi-design";
+import { article as heart } from "./articles/heart-mehndi-design";
+import { article as groom } from "./articles/groom-mehndi-design";
+import { article as karwaChauth } from "./articles/karwa-chauth-mehndi-design";
+import { article as teej } from "./articles/teej-mehndi-design";
+import { article as palm } from "./articles/palm-mehndi-design";
+import { article as heavy } from "./articles/heavy-mehndi-design";
+import { article as fullHand } from "./articles/full-hand-mehndi-design";
+import { article as godhBharai } from "./articles/godh-bharai-mehndi-design";
+import { article as diwali } from "./articles/diwali-mehndi-design";
+import { article as weddingGuest } from "./articles/wedding-guest-mehndi-design";
+import { article as rakshaBandhan } from "./articles/raksha-bandhan-mehndi-design";
+import { article as haldi } from "./articles/haldi-mehndi-design";
+import { article as sangeet } from "./articles/sangeet-mehndi-design";
+import { article as mehndiNight } from "./articles/mehndi-night-mehndi-design";
+import { article as anniversary } from "./articles/anniversary-mehndi-design";
+import { article as navratri } from "./articles/navratri-mehndi-design";
+import { article as holi } from "./articles/holi-mehndi-design";
+import { article as chandRaat } from "./articles/chand-raat-mehndi-design";
+import { article as bhaiDooj } from "./articles/bhai-dooj-mehndi-design";
+import { article as fullArm } from "./articles/full-arm-mehndi-design";
+import { article as butterfly } from "./articles/butterfly-mehndi-design";
+import { article as name } from "./articles/name-mehndi-design";
+
 // Sibling-style relationships used by the RelatedCategories module.
 export const CATEGORY_RELATIONS: Record<string, string[]> = {
   // ── Batch 1 ──────────────────────────────────────────────────────────────
@@ -103,6 +142,12 @@ const ALL: CategoryArticle[] = [
   indoArabic, leg, shoulder, nail,
   // Batch 3
   arabic, bridal, eid, floral, pakistani,
+  // Batch 4
+  finger, feet, minimal, kids, backHand, indian, stylish, frontHand,
+  mehndiTattoo, circle, golTikki, easy, white, glitter, paisley, heart,
+  groom, karwaChauth, teej, palm, heavy, fullHand, godhBharai, diwali,
+  weddingGuest, rakshaBandhan, haldi, sangeet, mehndiNight, anniversary,
+  navratri, holi, chandRaat, bhaiDooj, fullArm, butterfly, name,
 ];
 
 export const categoryArticles: Record<string, CategoryArticle> = Object.fromEntries(
