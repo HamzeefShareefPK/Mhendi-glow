@@ -1,0 +1,26 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"main": ".open-next/worker.js",
+	"name": "mhendi-glow",
+	"compatibility_date": "2026-12-20",
+	"compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+	"assets": {
+		"directory": ".open-next/assets",
+		"binding": "ASSETS"
+	},
+	"services": [
+		{
+			// Self-reference service binding, the service name must match the worker name
+			// see https://opennext.js.org/cloudflare/caching
+			"binding": "WORKER_SELF_REFERENCE",
+			"service": "mhendi-glow"
+		}
+	],
+	"images": {
+		// Enable image optimization via the Cloudflare Images binding
+		// see https://opennext.js.org/cloudflare/howtos/image
+		// If the Images binding is unavailable on the account, the adapter
+		// returns the original image instead (no breakage).
+		"binding": "IMAGES"
+	}
+}
