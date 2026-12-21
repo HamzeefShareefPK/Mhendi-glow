@@ -135,13 +135,13 @@ export default function AiGeneratorClient() {
       <div className="max-w-3xl mx-auto px-4 sm:px-6 pt-10 sm:pt-14 pb-8 sm:pb-10 text-center">
         <div className="inline-flex items-center gap-1.5 px-3 sm:px-4 py-1.5 rounded-full bg-henna-400/10 border border-henna-400/30 text-henna-500 text-xs sm:text-sm font-medium mb-4 sm:mb-6">
           <Sparkles size={13} />
-          AI Powered
+          Style Matcher
         </div>
         <h1 className="font-serif text-2xl sm:text-4xl lg:text-5xl font-semibold text-henna-900 dark:text-henna-100 mb-3 sm:mb-4 leading-tight">
-          AI Mehndi Design<br />Generator
+          Mehndi Design<br />Finder
         </h1>
         <p className="text-henna-600 dark:text-henna-300 text-sm sm:text-base max-w-xl mx-auto mb-6 sm:mb-10 leading-relaxed">
-          Apni pasand describe karo — bridal, Arabic, Pakistani, minimal — aur instant mehndi design inspiration pao.
+          Describe your style — bridal, Arabic, Pakistani, minimal — and we match keywords to existing designs in our gallery. No images are AI-generated.
         </p>
 
         {/* Input box */}
@@ -165,7 +165,7 @@ export default function AiGeneratorClient() {
             ) : (
               <Sparkles size={14} />
             )}
-            {loading ? "Generating..." : "Generate"}
+            {loading ? "Matching..." : "Find designs"}
           </button>
         </div>
 
@@ -189,7 +189,7 @@ export default function AiGeneratorClient() {
           <div className="flex items-center justify-between mb-6">
             <div>
               <h2 className="font-serif text-xl font-semibold text-henna-900 dark:text-henna-100">
-                Generated Designs
+                Matching Designs
               </h2>
               <p className="text-sm text-henna-500 mt-0.5">
                 &ldquo;{prompt}&rdquo; ke liye {results.length} designs
@@ -200,7 +200,7 @@ export default function AiGeneratorClient() {
               className="flex items-center gap-1.5 text-sm px-4 py-2 rounded-xl border border-henna-300 dark:border-henna-700 text-henna-600 dark:text-henna-300 hover:bg-henna-100 dark:hover:bg-henna-800 transition-all"
             >
               <RefreshCw size={14} />
-              Regenerate
+              Show more matches
             </button>
           </div>
 
@@ -290,7 +290,7 @@ export default function AiGeneratorClient() {
               </div>
             ))}
           </div>
-          <p className="text-henna-400 text-sm">Upar apni pasand likho aur Generate dabao ✨</p>
+          <p className="text-henna-400 text-sm">Describe your style above and tap Find designs ✨</p>
         </div>
       )}
     </div>

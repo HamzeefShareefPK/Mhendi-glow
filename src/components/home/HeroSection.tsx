@@ -6,8 +6,8 @@ import { motion } from "framer-motion";
 import { Sparkles, ChevronRight, Star, ArrowDown } from "lucide-react";
 
 const STATS = [
-  { value: "1,600+", label: "Designs" },
-  { value: "80+",   label: "Categories" },
+  { value: "1,900+", label: "Designs" },
+  { value: "90+",   label: "Categories" },
   { value: "Free",  label: "Download" },
 ];
 
@@ -30,7 +30,6 @@ export default function HeroSection() {
         alt="Beautiful bridal mehndi design — MehndiDesignPics"
         fill
         priority
-        unoptimized
         className="object-cover object-center opacity-35"
         sizes="100vw"
       />
@@ -67,7 +66,7 @@ export default function HeroSection() {
             >
               <Sparkles size={11} className="text-henna-400" />
               <span className="text-henna-300 text-[10px] sm:text-[11px] font-bold tracking-[0.12em] uppercase">
-                1,600+ Designs · Updated 2026
+                1,900+ Designs · Updated 2026
               </span>
             </motion.div>
 

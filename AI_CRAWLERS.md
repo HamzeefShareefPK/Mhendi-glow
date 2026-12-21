@@ -31,14 +31,14 @@ covered by the general rules.
 ## Blocked for everyone
 
 - `/api/` — functional endpoints (IndexNow admin, image proxies), not content.
-- `/_next/`, `/admin/`, `/private/` — framework internals / non-existent
-  private areas (general rule only).
+- `/admin/`, `/private/` — non-existent private areas (general rule only).
+  `/_next/` stays crawlable so rendering resources load for crawlers.
 
 ## Deliberate non-goals
 
-- No `llms.txt` or AI-specific content files: they are not a substitute for
-  crawlable HTML, correct canonicals and structured data, which this site
-  already maintains.
+- `/llms.txt` is generated from the same catalogue as the sitemap as a
+  plain-text map for assistants that look for one. It is a complement,
+  never a substitute for crawlable HTML, canonicals and structured data.
 - FAQ answers are rendered in server HTML (see
   `src/components/seo/FAQSection.tsx`) so answer engines can read every
   Q&A without executing click interactions.

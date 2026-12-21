@@ -16,11 +16,15 @@ interface SEOProps {
   description: string;
   keywords?: string[];
   image?: string;
+  imageAlt?: string;
+  imageWidth?: number;
+  imageHeight?: number;
   url?: string;
   type?: "website" | "article";
   publishedAt?: string;
   modifiedAt?: string;
   author?: string;
+  section?: string;
   noIndex?: boolean;
 }
 
@@ -29,19 +33,25 @@ export function buildMetadata({
   description,
   keywords = [],
   image,
+  imageAlt,
+  imageWidth,
+  imageHeight,
   url = "/",
   type = "website",
   publishedAt,
   modifiedAt,
   author = SITE_NAME,
+  section,
   noIndex = false,
 }: SEOProps): Metadata {
   const fullTitle = title.includes(SITE_NAME) ? title : `${title} | ${SITE_NAME}`;
-  const ogImage = image || DEFAULT_IMAGE;
+  const ogImage = absUrl(image || DEFAULT_IMAGE);
   const canonical = `${BASE_URL}${url}`;
 
   return {
-    title: fullTitle,
+    // Absolute: fullTitle already carries the brand, so the layout title
+    // template must not append it a second time.
+    title: { absolute: fullTitle },
     description,
     keywords: keywords.slice(0, 8),
     authors: [{ name: author }],
@@ -53,8 +63,8 @@ export function buildMetadata({
 
     // Robots
     robots: noIndex
-      ? { index: false, follow: false }
-      : { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large" } },
+      ? { index: false, follow: true }
+      : { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 } },
 
     // Open Graph
     openGraph: {
@@ -64,10 +74,11 @@ export function buildMetadata({
       siteName: SITE_NAME,
       locale: "en_US",
       type,
-      images: [{ url: ogImage, width: 1200, height: 630, alt: title }],
+      images: [{ url: ogImage, ...(imageWidth && imageHeight ? { width: imageWidth, height: imageHeight } : {}), alt: imageAlt || title }],
       ...(publishedAt && { publishedTime: publishedAt }),
       ...(modifiedAt  && { modifiedTime: modifiedAt }),
       ...(type === "article" && { authors: [author] }),
+      ...(section && { section }),
     },
 
     // Twitter Card
@@ -89,15 +100,16 @@ export function websiteSchema() {
   return {
     "@context": "https://schema.org",
     "@type": "WebSite",
+    "@id": `${BASE_URL}/#website`,
     name: SITE_NAME,
     url: BASE_URL,
-    description: "Discover 1,600+ beautiful mehndi designs — bridal, Arabic, Pakistani, Eid and more. Free download.",
+    description: "Discover 1,900+ beautiful mehndi designs — bridal, Arabic, Pakistani, Eid and more. Free download.",
     potentialAction: {
       "@type": "SearchAction",
       target: { "@type": "EntryPoint", urlTemplate: `${BASE_URL}/search?q={search_term_string}` },
       "query-input": "required name=search_term_string",
     },
-    publisher: organizationSchema(),
+    publisher: { "@id": `${BASE_URL}/#organization` },
   };
 }
 
@@ -106,9 +118,10 @@ export function organizationSchema() {
   return {
     "@context": "https://schema.org",
     "@type": "Organization",
+    "@id": `${BASE_URL}/#organization`,
     name: SITE_NAME,
     url: BASE_URL,
-    logo: { "@type": "ImageObject", url: `${BASE_URL}/images/og-image.jpg`, width: 1200, height: 630 },
+    logo: { "@type": "ImageObject", url: `${BASE_URL}/images/logo.png`, width: 1536, height: 1024 },
     // Only profiles that actually exist (Instagram/Facebook/X/TikTok
     // signups were blocked 2026-12-20; do not claim them here).
     sameAs: ["https://www.pinterest.com/mehndidesignpics/"],
@@ -129,7 +142,7 @@ export function breadcrumbSchema(items: { name: string; url: string }[]) {
       "@type": "ListItem",
       position: i + 1,
       name: item.name,
-      item: `${BASE_URL}${item.url}`,
+      item: item.url === "/" ? BASE_URL : `${BASE_URL}${item.url}`,
     })),
   };
 }
@@ -162,7 +175,7 @@ export function imageObjectSchema({
           creditText: credit.author,
         }
       : {}),
-    publisher: organizationSchema(),
+    publisher: { "@id": `${BASE_URL}/#organization` },
     // Only assert dates we actually know. Generated gallery designs have no
     // truthful per-design date; a uniform batch date asserted site-wide is
     // a false freshness signal, so it is omitted for them.
@@ -182,12 +195,12 @@ export function articleSchema({
     "@type": "Article",
     headline: title,
     description,
-    image: [imageUrl],
+    image: [absUrl(imageUrl)],
     url: `${BASE_URL}/blog/${slug}`,
     datePublished: publishedAt,
     dateModified: modifiedAt,
     author: { "@type": "Organization", name: author, url: `${BASE_URL}/about` },
-    publisher: organizationSchema(),
+    publisher: { "@id": `${BASE_URL}/#organization` },
     keywords: keywords.join(", "),
     mainEntityOfPage: { "@type": "WebPage", "@id": `${BASE_URL}/blog/${slug}` },
     inLanguage: "en-US",
@@ -197,21 +210,34 @@ export function articleSchema({
 
 /** CollectionPage schema — for category pages */
 export function collectionPageSchema({
-  name, description, url, imageUrl, count,
+  name, description, url, imageUrl, count, items = [],
 }: {
   name: string; description: string; url: string; imageUrl: string; count: number;
+  items?: { name: string; url: string }[];
 }) {
   return {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
-    name: `${name} Mehndi Designs 2026`,
+    name: name.includes("Mehndi") ? name : `${name} Mehndi Designs 2026`,
     description,
     url: `${BASE_URL}${url}`,
     image: absUrl(imageUrl),
     numberOfItems: count,
-    publisher: organizationSchema(),
+    ...(items.length ? {
+      mainEntity: {
+        "@type": "ItemList",
+        numberOfItems: items.length,
+        itemListElement: items.map((item, i) => ({
+          "@type": "ListItem",
+          position: i + 1,
+          name: item.name,
+          url: `${BASE_URL}${item.url}`,
+        })),
+      },
+    } : {}),
+    publisher: { "@id": `${BASE_URL}/#organization` },
     inLanguage: "en-US",
-    isPartOf: { "@type": "WebSite", name: SITE_NAME, url: BASE_URL },
+    isPartOf: { "@id": `${BASE_URL}/#website` },
   };
 }
 
@@ -242,7 +268,7 @@ export function howToSchema({
     "@type": "HowTo",
     name,
     description,
-    image: imageUrl,
+    image: absUrl(imageUrl),
     ...(totalTime && { totalTime }),
     step: steps.map((s, i) => ({
       "@type": "HowToStep",
@@ -250,6 +276,6 @@ export function howToSchema({
       name: s.name,
       text: s.text,
     })),
-    publisher: organizationSchema(),
+    publisher: { "@id": `${BASE_URL}/#organization` },
   };
 }

@@ -1,37 +1,14 @@
 import type { Metadata } from "next";
+import { buildMetadata } from "@/lib/seo";
 import Link from "next/link";
 import { Tag, TrendingUp, Search, Sparkles } from "lucide-react";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Mehndi Design Keywords — 50 Popular Mehndi Searches",
-  description:
-    "Explore 50 most popular mehndi design keywords — bridal mehndi, arabic mehndi, eid mehndi, pakistani mehndi, finger mehndi, feet mehndi and more. Find your perfect henna design.",
-  keywords: [
-    "mehndi design keywords","popular mehndi searches","mehndi tags",
-    "mehndi design topics","henna keywords","mehndi design categories",
-    "bridal mehndi designs","arabic mehndi designs","eid mehndi designs",
-    "pakistani mehndi","simple mehndi designs","mehndi designs for hands",
-    "henna designs","new mehndi designs","beautiful mehndi designs",
-    "latest mehndi designs","mehndi for wedding","mehndi design download",
-    "front hand mehndi","back hand mehndi","full hand mehndi",
-    "minimal mehndi designs","mehndi design for girls","indian mehndi designs",
-    "bridal henna designs","traditional mehndi","mehndi patterns",
-    "flower mehndi design","finger mehndi designs","feet mehndi designs",
-    "easy mehndi designs","stylish mehndi designs","heavy mehndi designs",
-    "mehndi art","henna art","mehndi ka design","dulhan mehndi",
-    "eid special mehndi","mehndi for kids","modern mehndi designs",
-    "mehndi design pics","mehndi design photo","best mehndi designs",
-    "trending mehndi designs","free mehndi designs","mehndi design download free",
-    "henna mehndi designs","mehndi for bride","arabic henna",
-    "mehndi design ideas","mehndidesignpics",
-  ],
-  alternates: { canonical: "https://mehndidesignpics.com/keywords" },
-  openGraph: {
-    title: "50 Popular Mehndi Design Keywords | MehndiDesignPics",
-    description: "Explore 50 most popular mehndi design searches — find bridal, arabic, eid, minimal and more.",
-    type: "website",
-  },
-};
+  description: "Explore 50 most popular mehndi design keywords — bridal mehndi, arabic mehndi, eid mehndi, pakistani mehndi, finger mehndi, feet mehndi and more. Find your perfect henna design.",
+  keywords: ["mehndi design keywords", "popular mehndi searches", "mehndi tags", "mehndi design topics", "henna keywords", "mehndi design categories", "bridal mehndi designs", "arabic mehndi designs"],
+  url: "/keywords",
+});
 
 // 50 keywords with display label, link, and category color
 const KEYWORDS = [
@@ -100,7 +77,7 @@ const KEYWORDS = [
   { label: "Black Mehndi Tattoo",         href: "/mehndi-tattoo-design",      color: "bg-gray-100 text-gray-700 border-gray-200 hover:bg-gray-200",         group: "Tattoo" },
   { label: "Temporary Henna Tattoo",      href: "/mehndi-tattoo-design",      color: "bg-gray-100 text-gray-700 border-gray-200 hover:bg-gray-200",         group: "Tattoo" },
   // AI
-  { label: "AI Mehndi Generator",         href: "/ai-generator",       color: "bg-violet-100 text-violet-700 border-violet-200 hover:bg-violet-200", group: "Tools" },
+  { label: "Mehndi Design Finder",         href: "/ai-generator",       color: "bg-violet-100 text-violet-700 border-violet-200 hover:bg-violet-200", group: "Tools" },
   { label: "Mehndi Design Generator",     href: "/ai-generator",       color: "bg-violet-100 text-violet-700 border-violet-200 hover:bg-violet-200", group: "Tools" },
 ];
 
@@ -148,8 +125,8 @@ export default function KeywordsPage() {
           <div className="flex flex-wrap justify-center gap-4 sm:gap-8 mt-6">
             {[
               { icon: <TrendingUp size={15} />, label: "50 Keywords" },
-              { icon: <Search size={15} />,    label: "25+ Categories" },
-              { icon: <Sparkles size={15} />,  label: "1000+ Designs" },
+              { icon: <Search size={15} />,    label: "90+ Categories" },
+              { icon: <Sparkles size={15} />,  label: "1,900+ Designs" },
             ].map((s) => (
               <div key={s.label} className="flex items-center gap-1.5 text-sm text-henna-500">
                 {s.icon}
@@ -224,7 +201,7 @@ export default function KeywordsPage() {
             Can&apos;t Find What You&apos;re Looking For?
           </h2>
           <p className="text-henna-600 dark:text-henna-400 text-sm mb-5">
-            Use our AI Generator to describe your exact mehndi style and get instant design inspiration.
+            Use our Design Finder to describe your exact mehndi style and get instant design inspiration.
           </p>
           <div className="flex flex-wrap justify-center gap-3">
             <Link
@@ -232,7 +209,7 @@ export default function KeywordsPage() {
               className="btn-primary"
             >
               <Sparkles size={15} />
-              Try AI Generator
+              Try Design Finder
             </Link>
             <Link
               href="/categories"

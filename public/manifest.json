@@ -1,18 +1,25 @@
 {
-  "name": "MehndiDesignPics — Mehndi Designs",
+  "name": "MehndiDesignPics \u2014 Mehndi Designs",
   "short_name": "MehndiDesignPics",
-  "description": "Discover 1,600+ beautiful mehndi designs — bridal, Arabic, Eid, and more.",
+  "description": "Discover 1,900+ beautiful mehndi designs \u2014 bridal, Arabic, Eid, and more.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#FDF8F2",
   "theme_color": "#C8946A",
   "orientation": "portrait",
   "icons": [
-    { "src": "/favicon.svg", "sizes": "any",     "type": "image/svg+xml", "purpose": "any maskable" },
-    { "src": "/favicon.svg", "sizes": "192x192", "type": "image/svg+xml", "purpose": "maskable" },
-    { "src": "/favicon.svg", "sizes": "512x512", "type": "image/svg+xml", "purpose": "any" }
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
   ],
-  "categories": ["lifestyle", "beauty", "art"],
+  "categories": [
+    "lifestyle",
+    "beauty",
+    "art"
+  ],
   "lang": "en-US",
   "dir": "ltr"
 }

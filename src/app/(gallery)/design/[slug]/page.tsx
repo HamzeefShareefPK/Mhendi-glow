@@ -7,7 +7,7 @@ import ShareButton from "@/components/gallery/ShareButton";
 import DesignCard      from "@/components/gallery/DesignCard";
 import Breadcrumb      from "@/components/seo/Breadcrumb";
 import JsonLd          from "@/components/seo/JsonLd";
-import { imageObjectSchema } from "@/lib/seo";
+import { buildMetadata, imageObjectSchema } from "@/lib/seo";
 import { designs, categories } from "@/data";
 import { getAllDesigns } from "@/data/generator";
 import RelatedCategories from "@/components/seo/RelatedCategories";
@@ -105,6 +105,8 @@ interface Props {
 // Pre-render EVERY design at build time. Static (prerendered) pages are
 // crawled and indexed far more reliably than on-demand server-rendered pages,
 // so with the reduced per-category count we statically generate all of them.
+export const dynamicParams = false;
+
 export async function generateStaticParams() {
   const slugs = new Set<string>();
   [...designs, ...allDesigns].forEach((d) => slugs.add(d.slug));
@@ -119,7 +121,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     ? `${d.description.slice(0, 147).replace(/\s+\S*$/, "")}…`
     : d.description;
   const pageTitle = displayTitleBySlug.get(d.slug) ?? `${d.title} — Free Download`;
-  return {
+  return buildMetadata({
     title: pageTitle,
     description: `${metaDesc} Free ${catDisplay} mehndi design download.`,
     keywords: [
@@ -129,38 +131,33 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       `${d.title.toLowerCase()} download`,
       `${d.title.toLowerCase()} image`,
     ],
-    alternates: { canonical: `https://mehndidesignpics.com/design/${d.slug}` },
-    openGraph: {
-      title: d.title,
-      description: metaDesc,
-      url: `https://mehndidesignpics.com/design/${d.slug}`,
-      siteName: "MehndiDesignPics",
-      locale: "en_US",
-      images: [{ url: d.image, alt: d.alt }],
-      type: "article",
-    },
-    twitter: {
-      card: "summary_large_image",
-      title: d.title,
-      description: metaDesc,
-      images: [d.image],
-    },
-  };
+    image: d.image,
+    imageAlt: d.alt,
+    url: `/design/${d.slug}`,
+  });
 }
 
 export default function DesignPage({ params }: Props) {
   const design = allDesigns.find((d) => d.slug === params.slug);
   if (!design) notFound();
 
-  // Related: same category, different design
-  const related = allDesigns
-    .filter((d) => d.category === design.category && d.id !== design.id)
-    .slice(0, 4);
-
-  // More from same tags
-  const moreLike = allDesigns
-    .filter((d) => d.id !== design.id && d.tags.some((t) => design.tags.includes(t)))
-    .slice(0, 4);
+  // Related links rotate deterministically by slug so internal-link equity
+  // spreads across the collection instead of always pointing at its head.
+  const rotate = <T,>(arr: T[], seed: string): T[] => {
+    if (arr.length < 2) return arr;
+    let h = 0;
+    for (const ch of seed) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
+    const k = h % arr.length;
+    return [...arr.slice(k), ...arr.slice(0, k)];
+  };
+  const related = rotate(
+    allDesigns.filter((d) => d.category === design.category && d.id !== design.id),
+    design.slug,
+  ).slice(0, 4);
+  const moreLike = rotate(
+    allDesigns.filter((d) => d.id !== design.id && d.tags.some((t) => design.tags.includes(t))),
+    `${design.slug}-tags`,
+  ).slice(0, 4);
 
   const catName = categories.find((c) => c.slug === design.category)?.name ?? design.category.replace(/-mehndi-design$/, "").replace(/-/g, " ");
 
@@ -239,19 +236,16 @@ export default function DesignPage({ params }: Props) {
               sizes="(max-width: 1024px) 100vw, 600px"
               className="w-full h-auto object-cover"
               priority
-              itemProp="image"
             />
           </figure>
 
           {/* Info — semantic article */}
           <article
-            itemScope
-            itemType="https://schema.org/ImageObject"
             className="flex flex-col"
           >
             {/* Category badge */}
             <div className="flex items-center gap-2 mb-3">
-              <span className="cat-badge capitalize" itemProp="about">{catName} Mehndi</span>
+              <span className="cat-badge capitalize">{catName} Mehndi</span>
               {design.trending && (
                 <span className="text-xs px-2 py-0.5 rounded-full bg-henna-400 text-white">Trending</span>
               )}
@@ -263,16 +257,15 @@ export default function DesignPage({ params }: Props) {
             {/* H1 — Primary keyword */}
             <h1
               className="font-serif text-2xl sm:text-3xl font-semibold text-henna-900 dark:text-henna-100 mb-3 leading-tight"
-              itemProp="name"
             >
-              {design.title}
+              {displayTitleBySlug.get(design.slug)?.replace(/ — Free Download$/, "") ?? design.title}
             </h1>
 
             {/* Date — only for curated designs, whose dates are real */}
             {isCurated && (
               <div className="flex items-center gap-2 text-xs text-henna-500 mb-4">
                 <Calendar size={12} />
-                <time dateTime={design.createdAt} itemProp="datePublished">
+                <time dateTime={design.createdAt}>
                   {new Date(design.createdAt).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" })}
                 </time>
               </div>
@@ -281,7 +274,6 @@ export default function DesignPage({ params }: Props) {
             {/* Description — semantic SEO paragraph */}
             <p
               className="text-henna-600 dark:text-henna-400 mb-4 leading-relaxed text-sm"
-              itemProp="description"
             >
               {design.description}
             </p>
@@ -370,7 +362,6 @@ export default function DesignPage({ params }: Props) {
                   href={tagHref(tag)}
                   className="tag-pill text-xs capitalize"
                   rel="tag"
-                  itemProp="keywords"
                 >
                   {tag}
                 </Link>
@@ -397,7 +388,7 @@ export default function DesignPage({ params }: Props) {
             <div className="p-4 bg-henna-100 dark:bg-henna-800 rounded-xl border-l-4 border-henna-400 text-sm">
               <p className="text-henna-700 dark:text-henna-300">
                 <strong className="text-henna-400">📌 Pro Tip:</strong>{" "}
-                Save this design on Pinterest to find it later easily. Share on WhatsApp with your mehndi artist!
+                Save this design on Pinterest to find it later easily, and share it with your mehndi artist. Use natural henna, patch-test first, and avoid “black henna” products that may contain PPD.
               </p>
             </div>
 

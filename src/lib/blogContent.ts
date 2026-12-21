@@ -72,3 +72,10 @@ export function howToStepsFromContent(
     .map((s) => ({ name: s.heading, text: firstSentences(s.text, 320) }))
     .filter((s) => s.name.length > 0 && s.text.length >= 40);
 }
+
+/** Reading time computed from the article's own words (~200 wpm), so the
+ *  number shown always matches the content instead of a hardcoded guess. */
+export function readingTimeMinutes(html: string): number {
+  const words = stripHtml(html || "").split(/\s+/).filter(Boolean).length;
+  return Math.max(1, Math.round(words / 200));
+}

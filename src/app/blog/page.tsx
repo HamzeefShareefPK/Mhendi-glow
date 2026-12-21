@@ -1,28 +1,29 @@
 import type { Metadata } from "next";
+import { buildMetadata } from "@/lib/seo";
 import Link from "next/link";
 import BlogCard from "@/components/blog/BlogCard";
 import { blogPosts } from "@/data";
+import JsonLd from "@/components/seo/JsonLd";
+import { collectionPageSchema } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Mehndi Design Blog — Tips, Tutorials & Trends",
-  description:
-    "Read the latest mehndi design articles — bridal tips, arabic tutorials, eid ideas, and expert mehndi advice.",
-  alternates: { canonical: "https://mehndidesignpics.com/blog" },
-  openGraph: {
-    title: "Mehndi Blog — Tips, Guides & Design Ideas 2026",
-    description: "Mehndi tips, aftercare guides, festival ideas and design inspiration from MehndiDesignPics.",
-    url: "https://mehndidesignpics.com/blog",
-    siteName: "MehndiDesignPics",
-    locale: "en_US",
-    type: "website",
-    images: [{ url: "/images/og-image.jpg", width: 1200, height: 630, alt: "MehndiDesignPics" }],
-  },
-  keywords: ["mehndi blog","mehndi tips","henna tutorial","bridal mehndi tips","arabic mehndi tutorial","mehndi aftercare","dark mehndi tips","mehndi for beginners"],
-};
+  description: "Read the latest mehndi design articles — bridal tips, arabic tutorials, eid ideas, and expert mehndi advice.",
+  keywords: ["mehndi blog", "mehndi tips", "henna tutorial", "bridal mehndi tips", "arabic mehndi tutorial", "mehndi aftercare", "dark mehndi tips", "mehndi for beginners"],
+  url: "/blog",
+});
 
 export default function BlogPage() {
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 py-12">
+      <JsonLd data={collectionPageSchema({
+        name: "Mehndi Design Blog",
+        description: "Mehndi tips, tutorials, trends and design guides from MehndiDesignPics.",
+        url: "/blog",
+        imageUrl: "/images/og-image.jpg",
+        count: blogPosts.length,
+        items: blogPosts.map((post) => ({ name: post.title, url: `/blog/${post.slug}` })),
+      })} />
 
       {/* Header */}
       <div className="text-center mb-10">

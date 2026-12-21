@@ -2,19 +2,21 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Image from "next/image";
 import Link from "next/link";
-import { Clock, Eye, ArrowLeft, Calendar, User } from "lucide-react";
+import { Clock, ArrowLeft, Calendar, User } from "lucide-react";
 import BlogCard from "@/components/blog/BlogCard";
 import Breadcrumb from "@/components/seo/Breadcrumb";
 import JsonLd from "@/components/seo/JsonLd";
 import FAQSection from "@/components/seo/FAQSection";
 import RelatedCategories from "@/components/seo/RelatedCategories";
-import { articleSchema, howToSchema } from "@/lib/seo";
+import { articleSchema, buildMetadata, howToSchema } from "@/lib/seo";
 import { blogPosts, categories } from "@/data";
 import { blogFaqs } from "@/data/blogFaqs";
-import { howToStepsFromContent } from "@/lib/blogContent";
+import { howToStepsFromContent, readingTimeMinutes } from "@/lib/blogContent";
 import { getRelatedPosts } from "@/lib/related";
 
 interface Props { params: { slug: string } }
+
+export const dynamicParams = false;
 
 export async function generateStaticParams() {
   return blogPosts.map((p) => ({ slug: p.slug }));
@@ -23,7 +25,7 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const post = blogPosts.find((p) => p.slug === params.slug);
   if (!post) return {};
-  return {
+  return buildMetadata({
     title: post.title,
     description: post.excerpt,
     keywords: [
@@ -34,21 +36,15 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       "mehndi designs 2026",
       "henna designs",
     ],
-    alternates: { canonical: `https://mehndidesignpics.com/blog/${post.slug}` },
-    openGraph: {
-      title: post.title,
-      description: post.excerpt,
-      images: [{ url: post.coverImage, alt: post.alt }],
-      type: "article",
-      publishedTime: post.publishedAt,
-    },
-    twitter: {
-      card: "summary_large_image",
-      title: post.title,
-      description: post.excerpt,
-      images: [post.coverImage],
-    },
-  };
+    image: post.coverImage,
+    imageAlt: post.alt,
+    url: `/blog/${post.slug}`,
+    type: "article",
+    publishedAt: post.publishedAt,
+    modifiedAt: post.publishedAt,
+    author: post.author,
+    section: post.category,
+  });
 }
 
 // HowTo schema is emitted ONLY for genuine step-by-step tutorials, with the
@@ -100,8 +96,6 @@ export default function BlogPostPage({ params }: Props) {
 
       <article
         className="max-w-3xl mx-auto px-4 sm:px-6 py-10"
-        itemScope
-        itemType="https://schema.org/Article"
       >
         {/* Breadcrumb */}
         <Breadcrumb items={[
@@ -111,29 +105,25 @@ export default function BlogPostPage({ params }: Props) {
 
         {/* Category + meta */}
         <div className="flex flex-wrap items-center gap-3 mb-4">
-          <span className="cat-badge" itemProp="articleSection">{post.category}</span>
+          <span className="cat-badge">{post.category}</span>
           <span className="flex items-center gap-1 text-xs text-henna-500">
             <Calendar size={11} />
-            <time dateTime={post.publishedAt} itemProp="datePublished">
+            <time dateTime={post.publishedAt}>
               {new Date(post.publishedAt).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" })}
             </time>
           </span>
           <span className="flex items-center gap-1 text-xs text-henna-500">
             <User size={11} />
-            <span itemProp="author">{post.author}</span>
+            <span>{post.author}</span>
           </span>
           <span className="flex items-center gap-1 text-xs text-henna-500">
-            <Clock size={11} /> {post.readTime} min read
-          </span>
-          <span className="flex items-center gap-1 text-xs text-henna-500">
-            <Eye size={11} /> {post.views.toLocaleString()} views
+            <Clock size={11} /> {readingTimeMinutes(post.content)} min read
           </span>
         </div>
 
         {/* H1 — Primary keyword */}
         <h1
           className="font-serif text-3xl sm:text-4xl font-semibold text-henna-900 dark:text-henna-100 leading-tight mb-6"
-          itemProp="headline"
         >
           {post.title}
         </h1>
@@ -144,9 +134,9 @@ export default function BlogPostPage({ params }: Props) {
             src={post.coverImage}
             alt={post.alt}
             fill
+            sizes="(max-width: 768px) 100vw, 768px"
             className="object-cover"
             priority
-            itemProp="image"
           />
           <figcaption className="sr-only">{post.alt}</figcaption>
         </figure>
@@ -164,7 +154,6 @@ export default function BlogPostPage({ params }: Props) {
             [&_blockquote]:my-8 [&_blockquote]:p-5 [&_blockquote]:bg-henna-100 [&_blockquote]:dark:bg-henna-800 [&_blockquote]:rounded-2xl [&_blockquote]:border-l-4 [&_blockquote]:border-henna-400
             [&_blockquote_p]:text-henna-800 [&_blockquote_p]:dark:text-henna-200 [&_blockquote_p]:font-medium [&_blockquote_p]:italic [&_blockquote_p]:mb-0
             [&_a]:text-henna-400 [&_a]:hover:underline"
-          itemProp="articleBody"
           dangerouslySetInnerHTML={{ __html: post.content || `<p>${post.excerpt}</p>` }}
         />
 
@@ -173,7 +162,7 @@ export default function BlogPostPage({ params }: Props) {
           {["mehndi", "henna", post.category.toLowerCase(), "mehndi designs 2026", "mehndi tips"].map((tag) => (
             <Link
               key={tag}
-              href={`/search?q=${encodeURIComponent(tag)}`}
+              href={mappedCategorySlug ? `/${mappedCategorySlug}` : "/blog"}
               className="tag-pill text-xs"
               rel="tag"
             >

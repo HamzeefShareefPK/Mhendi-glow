@@ -10,29 +10,20 @@ import Newsletter      from "@/components/home/Newsletter";
 import HomeContent     from "@/components/home/HomeContent";
 import FAQSection      from "@/components/seo/FAQSection";
 import JsonLd          from "@/components/seo/JsonLd";
-import { websiteSchema, organizationSchema } from "@/lib/seo";
+import { buildMetadata, websiteSchema, organizationSchema } from "@/lib/seo";
 import { generateCategoryDesigns } from "@/data/generator";
 import { categories } from "@/data";
 
-export const metadata: Metadata = {
-  title: { absolute: "MehndiDesignPics — Discover 1,600+ Beautiful Mehndi Designs 2026" },
-  description:
-    "Explore the most beautiful mehndi designs — bridal, Arabic, Pakistani, Eid, minimal and more. Free download. Updated daily. Your #1 mehndi inspiration source.",
-  keywords: [
-    "mehndi designs 2026","bridal mehndi designs","arabic mehndi designs",
-    "eid mehndi designs","pakistani mehndi","simple mehndi designs",
-    "mehndi designs for hands","henna designs","beautiful mehndi designs",
-    "latest mehndi designs","mehndi design download","minimal mehndi designs",
-    "indian mehndi designs","mehndi design pics","mehndidesignpics",
-  ],
-  alternates: { canonical: "https://mehndidesignpics.com" },
-  openGraph: {
-    title: "MehndiDesignPics — 1,600+ Beautiful Mehndi Designs",
-    description: "Discover 1,600+ bridal, arabic, eid, minimal mehndi designs. Free download.",
-    images: [{ url: "https://mehndidesignpics.com/images/og-image.jpg", width: 1200, height: 630 }],
-    type: "website",
-  },
-};
+export const metadata: Metadata = buildMetadata({
+  title: "MehndiDesignPics — Discover 1,900+ Beautiful Mehndi Designs 2026",
+  description: "Explore beautiful mehndi designs — bridal, Arabic, Pakistani, Eid, minimal and more. Free download for personal use, with new categories added regularly.",
+  keywords: ["mehndi designs 2026", "bridal mehndi designs", "arabic mehndi designs", "eid mehndi designs", "pakistani mehndi", "simple mehndi designs", "henna designs", "minimal mehndi designs"],
+  image: "/images/og-image.jpg",
+  imageAlt: "MehndiDesignPics — Beautiful Mehndi Designs",
+  imageWidth: 1200,
+  imageHeight: 630,
+  url: "/",
+});
 
 // Homepage FAQs — targets "People Also Ask" on Google
 const HOME_FAQS = [
@@ -58,13 +49,13 @@ const HOME_FAQS = [
   },
   {
     question: "Is MehndiDesignPics free to use?",
-    answer: "Yes! MehndiDesignPics is completely free. You can browse, download, and share all mehndi designs for personal use at no cost. We have 1,600+ designs across 80+ mehndi categories updated regularly.",
+    answer: "Yes! MehndiDesignPics is completely free. You can browse, download, and share all mehndi designs for personal use at no cost. We have 1,900+ designs across 90+ mehndi categories updated regularly.",
   },
 ];
 
 // Generate a mixed set of mehndi designs from ALL categories for the
 // homepage gallery (derived from data so new style pages are automatically
-// represented). 60 keeps the serialized gallery payload lean — the previous
+// represented). 48 keeps the serialized gallery payload lean — the previous
 // 200-design payload was a major contributor to the homepage's 684 KB HTML.
 const CATEGORIES = categories.map((c) => c.slug);
 
@@ -84,7 +75,7 @@ function getMixedDesigns(total: number) {
   return mixed.slice(0, total);
 }
 
-const HOME_GALLERY = getMixedDesigns(60);
+const HOME_GALLERY = getMixedDesigns(48);
 
 export default function HomePage() {
   return (
@@ -108,7 +99,7 @@ export default function HomePage() {
         {/* Categories — nav landmark */}
         <CategoryGrid />
 
-        {/* Gallery — 60 mixed designs from all categories */}
+        {/* Gallery — 48 mixed designs from all categories */}
         <MasonryGallery
           designs={HOME_GALLERY}
           title="✦ Latest Mehndi Designs"

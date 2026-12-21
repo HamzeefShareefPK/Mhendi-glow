@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
+import { buildMetadata } from "@/lib/seo";
 import Link from "next/link";
 import { categories, blogPosts, designs } from "@/data";
+import { readingTimeMinutes } from "@/lib/blogContent";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Sitemap",
   description: "Browse all pages, categories, designs, and blog posts on MehndiDesignPics.",
-  robots: { index: true, follow: true },
-  alternates: { canonical: "https://mehndidesignpics.com/sitemap-page" },
-};
+  url: "/sitemap-page",
+});
 
 interface SitemapGroup {
   title: string;
@@ -43,7 +44,7 @@ export default function SitemapPage() {
       links: blogPosts.map((p) => ({
         label: p.title,
         url:   `/blog/${p.slug}`,
-        desc:  `${p.readTime} min read`,
+        desc:  `${readingTimeMinutes(p.content)} min read`,
       })),
     },
     {
@@ -155,10 +156,10 @@ export default function SitemapPage() {
         </h2>
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
           {[
-            { label: "Total Designs",    value: designs.length.toString() + "+" },
+            { label: "Total Designs",    value: (designs.length + categories.length * 20).toLocaleString("en-US") },
             { label: "Categories",       value: categories.length.toString() },
-            { label: "Blog Articles",    value: blogPosts.length.toString() + "+" },
-            { label: "Sitemap Entries",  value: (designs.length + blogPosts.length + categories.length + 10).toString() + "+" },
+            { label: "Blog Articles",    value: blogPosts.length.toString() },
+            { label: "Sitemap Entries",  value: (12 + designs.length + categories.length * 20 + categories.length + blogPosts.length).toLocaleString("en-US") },
           ].map((stat) => (
             <div key={stat.label} className="text-center">
               <div className="font-serif text-2xl font-semibold text-henna-400">{stat.value}</div>

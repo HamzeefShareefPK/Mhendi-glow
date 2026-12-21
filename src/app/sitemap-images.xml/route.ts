@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { designs, categories } from "@/data";
+import { blogPosts, designs, categories } from "@/data";
 import { getAllDesigns } from "@/data/generator";
 
 // Escape characters that are illegal in XML text/attribute content.
@@ -13,6 +13,8 @@ function xml(s: string): string {
     .replace(/"/g, "&quot;")
     .replace(/'/g, "&apos;");
 }
+
+export const dynamic = "force-static";
 
 export async function GET() {
   const base = "https://mehndidesignpics.com";
@@ -64,12 +66,27 @@ export async function GET() {
     )
     .join("\n");
 
+  const blogUrls = blogPosts
+    .map(
+      (post) => `
+  <url>
+    <loc>${xml(`${base}/blog/${post.slug}`)}</loc>
+    <image:image>
+      <image:loc>${xml(abs(post.coverImage))}</image:loc>
+      <image:title>${xml(post.title)}</image:title>
+      <image:caption>${xml(post.alt)}</image:caption>
+    </image:image>
+  </url>`,
+    )
+    .join("\n");
+
   const body = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset
   xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 ${designEntries.join("\n")}
 ${categoryUrls}
+${blogUrls}
 </urlset>`;
 
   return new NextResponse(body, {

@@ -1,5 +1,3 @@
-"use client";
-
 import Link from "next/link";
 import Image from "next/image";
 import { Mail, Heart, ArrowRight } from "lucide-react";
@@ -7,7 +5,7 @@ import { categories } from "@/data/catalog";
 
 const QUICK_LINKS = [
   { href: "/blog",           label: "Blog" },
-  { href: "/ai-generator",   label: "AI Generator" },
+  { href: "/ai-generator",   label: "Design Finder" },
   { href: "/keywords",       label: "Mehndi Keywords" },
   { href: "/about",          label: "About Us" },
   { href: "/contact",        label: "Contact" },
@@ -45,7 +43,7 @@ export default function Footer() {
             </Link>
 
             <p className="text-xs sm:text-sm text-henna-500 mb-4 sm:mb-6 leading-relaxed max-w-[240px]">
-              Your daily dose of mehndi inspiration. 1,600+ beautiful designs for every occasion — completely free.
+              Your daily dose of mehndi inspiration. 1,900+ beautiful designs for every occasion — completely free.
             </p>
 
             {/* Social icons */}
@@ -123,25 +121,18 @@ export default function Footer() {
               Stay Inspired
             </h3>
             <p className="text-xs sm:text-sm text-henna-500/80 mb-3 sm:mb-4 leading-relaxed">
-              Weekly mehndi inspiration — free in your inbox.
+              New design ideas on our Pinterest boards.
             </p>
-            <form className="space-y-2 sm:space-y-2.5" onSubmit={(e) => e.preventDefault()}>
-              <input
-                type="email"
-                placeholder="your@email.com"
-                aria-label="Email address for newsletter"
-                className="w-full px-4 py-2.5 rounded-xl text-xs sm:text-sm bg-henna-900 border border-henna-800/80 text-henna-200 placeholder:text-henna-700 focus:outline-none focus-visible:ring-2 focus-visible:ring-henna-500 focus:border-henna-600/80 focus:bg-henna-900/80 transition-all"
-              />
-              <button
-                type="submit"
-                className="w-full flex items-center justify-center gap-1.5 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all duration-200 hover:opacity-90 hover:-translate-y-px"
-                style={{ background: "linear-gradient(135deg, #C8946A, #9A6838)", color: "#FDF8F2" }}
-              >
-                Subscribe Free
-                <ArrowRight size={13} />
-              </button>
-            </form>
-            <p className="text-[9px] sm:text-[10px] text-henna-700 mt-2.5">No spam. Unsubscribe anytime.</p>
+            <a
+              href="https://www.pinterest.com/mehndidesignpics/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="w-full flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all duration-200 hover:opacity-90 hover:-translate-y-px"
+              style={{ background: "linear-gradient(135deg, #C8946A, #9A6838)", color: "#FDF8F2" }}
+            >
+              Follow on Pinterest
+              <ArrowRight size={13} />
+            </a>
           </div>
         </div>
 

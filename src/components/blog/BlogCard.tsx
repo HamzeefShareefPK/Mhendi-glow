@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Clock, ArrowUpRight } from "lucide-react";
 import { BlogPost } from "@/types";
+import { readingTimeMinutes } from "@/lib/blogContent";
 
 interface Props {
   post: BlogPost;
@@ -47,7 +48,7 @@ export default function BlogCard({ post }: Props) {
           <div className="flex items-center justify-between pt-3 border-t border-henna-100/80 dark:border-henna-800/60">
             <div className="flex items-center gap-1.5 text-xs text-henna-400 dark:text-henna-500">
               <Clock size={10} />
-              <span>{post.readTime} min read</span>
+              <span>{readingTimeMinutes(post.content)} min read</span>
             </div>
             <span className="text-xs font-semibold text-henna-500 group-hover:text-henna-600 flex items-center gap-1 transition-all group-hover:gap-1.5">
               Read more <ArrowUpRight size={11} />

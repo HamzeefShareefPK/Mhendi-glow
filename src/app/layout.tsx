@@ -39,7 +39,7 @@ export const metadata: Metadata = {
     template: "%s | MehndiDesignPics",
   },
   description:
-    "Explore 1,600+ mehndi designs — bridal, Arabic, Pakistani, Eid, minimal and more. Your daily dose of mehndi inspiration.",
+    "Explore 1,900+ mehndi designs — bridal, Arabic, Pakistani, Eid, minimal and more. Your daily dose of mehndi inspiration.",
   keywords: [
     "mehndi designs", "bridal mehndi", "arabic mehndi", "eid mehndi 2026",
     "pakistani mehndi", "simple mehndi", "mehndi designs 2026",
@@ -56,7 +56,7 @@ export const metadata: Metadata = {
     url:         "https://mehndidesignpics.com",
     siteName:    "MehndiDesignPics",
     title:       "MehndiDesignPics — Beautiful Mehndi Designs",
-    description: "Explore 1,600+ mehndi designs for every occasion — free download.",
+    description: "Explore 1,900+ mehndi designs for every occasion — free download.",
     images:      [{ url: "/images/og-image.jpg", width: 1200, height: 630, alt: "MehndiDesignPics — Mehndi Designs" }],
   },
 
@@ -64,7 +64,7 @@ export const metadata: Metadata = {
   twitter: {
     card:        "summary_large_image",
     title:       "MehndiDesignPics — Beautiful Mehndi Designs",
-    description: "Explore 1,600+ mehndi designs for every occasion — free download.",
+    description: "Explore 1,900+ mehndi designs for every occasion — free download.",
   },
 
   // ── Robots ───────────────────────────────────────────
@@ -104,15 +104,14 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
 
         {/* Favicon set */}
         <link rel="icon"             href="/favicon.svg" type="image/svg+xml" sizes="any" />
-        <link rel="icon"             href="/favicon.svg" type="image/svg+xml" />
-        <link rel="shortcut icon"    href="/favicon.svg" type="image/svg+xml" />
         <link rel="apple-touch-icon" href="/apple-icon.svg" />
         <link rel="manifest"         href="/manifest.json" />
 
-        {/* Google AdSense auto ads (site listed in AdSense, requires review) */}
-        <script
-          async
+        {/* Google AdSense auto ads — lazyOnload keeps the snippet identical
+            for AdSense verification while keeping it off the LCP path. */}
+        <Script
           src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9330974005409298"
+          strategy="lazyOnload"
           crossOrigin="anonymous"
         />
       </head>

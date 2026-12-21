@@ -5,7 +5,7 @@ import MasonryGallery  from "@/components/gallery/MasonryGallery";
 import FAQSection      from "@/components/seo/FAQSection";
 import Breadcrumb      from "@/components/seo/Breadcrumb";
 import JsonLd          from "@/components/seo/JsonLd";
-import { collectionPageSchema } from "@/lib/seo";
+import { buildMetadata, collectionPageSchema } from "@/lib/seo";
 import { categories } from "@/data";
 import { generateCategoryDesigns } from "@/data/generator";
 import { getCategoryArticle } from "@/data/categoryContent";
@@ -18,6 +18,8 @@ interface Props {
   params: { category: string };
 }
 
+export const dynamicParams = false;
+
 export async function generateStaticParams() {
   return categories.map((c) => ({ category: c.slug }));
 }
@@ -25,7 +27,8 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const cat = categories.find((c) => c.slug === params.category);
   if (!cat) return {};
-  return {
+  const ogImage = cat.image.replace("w=400", "w=1200");
+  return buildMetadata({
     title: `${cat.name} Mehndi Designs 2026 — Beautiful Patterns`,
     description: `Discover ${cat.count}+ beautiful ${cat.name} mehndi designs for 2026. ${cat.description}. Free download available.`,
     keywords: [
@@ -38,19 +41,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       `${cat.name.toLowerCase()} mehndi images`,
       "mehndi designs 2026",
     ],
-    alternates: { canonical: `https://mehndidesignpics.com/${params.category}` },
-    openGraph: {
-      title: `${cat.name} Mehndi Designs 2026`,
-      description: cat.description,
-      images: [{ url: cat.image }],
-    },
-    twitter: {
-      card: "summary_large_image",
-      title: `${cat.name} Mehndi Designs 2026`,
-      description: cat.description,
-      images: [cat.image],
-    },
-  };
+    image: ogImage,
+    imageAlt: `${cat.name} mehndi designs 2026 collection`,
+    url: `/${params.category}`,
+  });
 }
 
 export default function CategoryPage({ params }: Props) {
@@ -80,7 +74,8 @@ export default function CategoryPage({ params }: Props) {
           description: cat.description,
           url: `/${params.category}`,
           imageUrl: cat.image,
-          count: cat.count,
+          count: catDesigns.length,
+          items: catDesigns.map((d) => ({ name: d.title, url: `/design/${d.slug}` })),
         }),
       ]} />
 
@@ -88,7 +83,7 @@ export default function CategoryPage({ params }: Props) {
         {/* Category Hero */}
         <div className="relative h-52 sm:h-72 overflow-hidden">
           <Image
-            src={cat.image}
+            src={cat.image.replace("w=400", "w=1200")}
             alt={`${cat.name} mehndi designs 2026 collection`}
             fill
             sizes="100vw"

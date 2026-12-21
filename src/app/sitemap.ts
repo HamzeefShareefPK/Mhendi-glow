@@ -13,6 +13,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const latestPostDate = new Date(
     Math.max(...blogPosts.map((p) => new Date(p.publishedAt).getTime())),
   );
+  const latestCategoryDate = new Date(
+    Math.max(...categories.map((c) => new Date(c.updatedAt ?? "2026-12-20").getTime())),
+  );
 
   // ── 1. Static pages ────────────────────────────────
   // NOTE: /search is intentionally NOT listed here — search results are
@@ -20,9 +23,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // submitted in a sitemap. Legal/utility pages use the stable date: they do
   // not change on every deploy, so a fresh lastmod would be a false signal.
   const staticPages: MetadataRoute.Sitemap = [
-    { url: base,                        lastModified: new Date("2026-12-21"), changeFrequency: "daily",   priority: 1.0 },
+    { url: base,                        lastModified: latestCategoryDate, changeFrequency: "daily",   priority: 1.0 },
     { url: `${base}/blog`,              lastModified: latestPostDate, changeFrequency: "daily",   priority: 0.9 },
-    { url: `${base}/categories`,        lastModified: new Date("2026-12-21"), changeFrequency: "weekly",  priority: 0.85 },
+    { url: `${base}/categories`,        lastModified: latestCategoryDate, changeFrequency: "weekly",  priority: 0.85 },
     { url: `${base}/ai-generator`,      lastModified: stable, changeFrequency: "weekly",  priority: 0.8 },
     { url: `${base}/keywords`,          lastModified: stable, changeFrequency: "monthly", priority: 0.65 },
     { url: `${base}/sitemap-page`,      lastModified: stable, changeFrequency: "weekly",  priority: 0.4 },

@@ -225,14 +225,14 @@ export default function Header() {
             {/* ── Right actions ── */}
             <div className="flex items-center gap-0.5 sm:gap-1">
 
-              {/* AI Generator — hidden on mobile */}
+              {/* Design Finder — hidden on mobile */}
               <Link
                 href="/ai-generator"
                 className="hidden md:flex items-center gap-1.5 px-3 lg:px-4 py-2 rounded-full text-xs lg:text-sm font-semibold transition-all duration-200 shadow-sm hover:shadow-md hover:-translate-y-px whitespace-nowrap"
                 style={{ background: "linear-gradient(135deg, #C8946A, #9A6838)", color: "#FDF8F2" }}
               >
                 <Sparkles size={11} />
-                AI Generator
+                Design Finder
               </Link>
 
               {/* Search */}
@@ -391,7 +391,7 @@ export default function Header() {
         {/* Drawer body — scrollable */}
         <div className="flex-1 overflow-y-auto px-3 py-4 space-y-1">
 
-          {/* AI Generator CTA */}
+          {/* Design Finder CTA */}
           <Link
             href="/ai-generator"
             onClick={() => setMenuOpen(false)}
@@ -399,7 +399,7 @@ export default function Header() {
             style={{ background: "linear-gradient(135deg, #C8946A, #9A6838)", color: "#FDF8F2" }}
           >
             <Sparkles size={14} />
-            AI Mehndi Generator
+            Mehndi Design Finder
             <span className="ml-auto text-[10px] bg-white/20 px-2 py-0.5 rounded-full">New</span>
           </Link>
 

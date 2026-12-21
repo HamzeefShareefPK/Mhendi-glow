@@ -1,29 +1,12 @@
 ﻿import type { Metadata } from "next";
+import { buildMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "About MehndiDesignPics — Your Mehndi Inspiration Hub",
   description: "Learn about MehndiDesignPics — your go-to destination for beautiful mehndi designs, tutorials and trends.",
-  alternates: { canonical: "https://mehndidesignpics.com/about" },
-  keywords: [
-    "about mehndidesignpics","mehndi design website","henna design website",
-    "mehndi inspiration site","mehndi design platform","free mehndi designs",
-    "mehndi design collection","who made mehndidesignpics","mehndi website 2026",
-    "best mehndi website","top mehndi designs","mehndi design hub",
-    "henna design hub","mehndi art website","mehndi photo gallery",
-    "bridal mehndi website","arabic mehndi site","mehndi community",
-    "mehndi design resource","mehndi design source","mehndi art platform",
-    "mehndi design blog","about henna website","free henna designs online",
-    "mehndi design download free","mehndi design inspiration","mehndi designers",
-    "mehndi enthusiasts","henna enthusiasts","mehndi trends 2026",
-    "best henna designs 2026","beautiful mehndi designs","mehndi wallpaper",
-    "mehndi design images free","mehndi design pictures","mehndi photo download",
-    "mehndi design info","mehndi history","henna history",
-    "mehndi design guide","mehndi artist resources","professional mehndi",
-    "mehndi for wedding","mehndi for eid","mehndi for bridal",
-    "mehndi for girls","mehndi for women","mehndi for kids",
-    "mehndi design portal","mehndidesignpics about",
-  ],
-};
+  keywords: ["about mehndidesignpics", "mehndi design website", "henna design website", "mehndi inspiration site", "mehndi design platform", "free mehndi designs", "mehndi design collection", "who made mehndidesignpics"],
+  url: "/about",
+});
 
 export default function AboutPage() {
   return (
@@ -42,7 +25,7 @@ export default function AboutPage() {
         </p>
         <h2 className="font-serif text-xl font-semibold text-henna-900 dark:text-henna-100 mt-8">What We Offer</h2>
         <ul className="list-disc pl-5 space-y-2">
-          <li>1000+ curated mehndi designs across 50+ categories</li>
+          <li>1,900+ curated mehndi designs across 90+ categories</li>
           <li>Bridal, Arabic, Pakistani, Eid, Minimal, and more</li>
           <li>SEO-friendly image names and alt text for easy discovery</li>
           <li>Step-by-step mehndi tutorials for beginners</li>
