@@ -232,8 +232,11 @@ async function main() {
   // Ceiling raised 1750 -> 1900 on 2026-12-21 for the second daily batch
   // (6 new categories x 20 designs, unique licensed Commons photos;
   // honest total 12 + 89*20 = 1792).
-  check("design page count is the deduplicated set (<= 1900)",
-    designRows.length <= 1900, `${designRows.length} design pages in sitemap`);
+  // Ceiling raised 1900 -> 2050 on 2026-12-21 for the third daily batch
+  // (6 new categories x 20 designs, unique licensed Commons photos;
+  // honest total 12 + 95*20 = 1912).
+  check("design page count is the deduplicated set (<= 2050)",
+    designRows.length <= 2050, `${designRows.length} design pages in sitemap`);
 
   const numberedTitles = designRows.filter((r) => {
     const base = r.title.replace(/ — Free Download.*$/, "").replace(/ \([^)]*\)$/, "");

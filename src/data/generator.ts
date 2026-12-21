@@ -329,6 +329,12 @@ const CATEGORY_START: Record<string, number> = {
   "turkish-mehndi-design": 0,
   "yemeni-mehndi-design": 0,
   "malaysian-mehndi-design": 0,
+  "hyderabadi-mehndi-design": 0,
+  "assamese-mehndi-design": 0,
+  "odia-mehndi-design": 0,
+  "nepali-mehndi-design": 0,
+  "indonesian-mehndi-design": 0,
+  "egyptian-mehndi-design": 0,
 };
 
 // ── Titles per category (20 unique titles) ───────────────────────────────────
@@ -1244,6 +1250,78 @@ const CATEGORY_TITLES: Record<string, string[]> = {
     "Malaysian Eid Mehndi","Malaysian Songket Mehndi Design",
     "Malaysian Traditional Inai","Malay Berinai Mehndi Design",
   ],
+  "hyderabadi-mehndi-design": [
+    "Hyderabadi Bridal Mehndi","Hyderabadi Back Hand Mehndi",
+    "Hyderabadi Front Hand Mehndi","Hyderabadi Full Hand Mehndi",
+    "Hyderabadi Jaal Mehndi Design","Hyderabadi Peacock Mehndi",
+    "Hyderabadi Mango Paisley Mehndi","Hyderabadi Nikah Mehndi",
+    "Hyderabadi Walima Mehndi Design","Hyderabadi Floral Mehndi",
+    "Hyderabadi Arabic Mehndi","Hyderabadi Finger Mehndi",
+    "Hyderabadi Wrist Mehndi","Hyderabadi Feet Mehndi",
+    "Hyderabadi Half Hand Mehndi","Hyderabadi Mandala Mehndi",
+    "Hyderabadi Guest Mehndi Design","Hyderabadi Eid Mehndi",
+    "Hyderabadi Vine Mehndi","Traditional Hyderabadi Mehndi",
+  ],
+  "assamese-mehndi-design": [
+    "Assamese Bridal Mehndi","Assamese Jetuka Mehndi Design",
+    "Assamese Back Hand Mehndi","Assamese Front Hand Mehndi",
+    "Assamese Bihu Mehndi Design","Assamese Kopou Orchid Mehndi",
+    "Assamese Floral Mehndi","Assamese Full Hand Mehndi",
+    "Assamese Half Hand Mehndi","Assamese Finger Mehndi",
+    "Assamese Wrist Mehndi","Assamese Feet Mehndi",
+    "Assamese Vine Mehndi","Assamese Mandala Mehndi",
+    "Assamese Wedding Mehndi","Assamese Guest Mehndi Design",
+    "Assamese Simple Mehndi","Assamese Gamusa Border Mehndi",
+    "Assamese Lotus Mehndi","Traditional Assamese Mehndi",
+  ],
+  "odia-mehndi-design": [
+    "Odia Bridal Mehndi","Odia Back Hand Mehndi",
+    "Odia Front Hand Mehndi","Odia Pattachitra Mehndi Design",
+    "Odia Lotus Mehndi","Odia Conch Mehndi Design",
+    "Odia Fish Motif Mehndi","Odia Full Hand Mehndi",
+    "Odia Half Hand Mehndi","Odia Finger Mehndi",
+    "Odia Wrist Mehndi","Odia Feet Mehndi",
+    "Odia Floral Mehndi","Odia Mandala Mehndi",
+    "Odia Raja Parba Mehndi","Odia Wedding Mehndi",
+    "Odia Guest Mehndi Design","Odia Vine Mehndi",
+    "Odia Temple Border Mehndi","Traditional Odia Mehndi",
+  ],
+  "nepali-mehndi-design": [
+    "Nepali Bridal Mehndi","Nepali Back Hand Mehndi",
+    "Nepali Front Hand Mehndi","Nepali Shrawan Mehndi Design",
+    "Nepali Teej Mehndi","Nepali Rhododendron Mehndi",
+    "Nepali Floral Mehndi","Nepali Full Hand Mehndi",
+    "Nepali Half Hand Mehndi","Nepali Finger Mehndi",
+    "Nepali Wrist Mehndi","Nepali Feet Mehndi",
+    "Nepali Vine Mehndi","Nepali Mandala Mehndi",
+    "Nepali Wedding Mehndi","Nepali Guest Mehndi Design",
+    "Nepali Simple Mehndi","Nepali Arabic Mehndi",
+    "Nepali Lotus Mehndi","Traditional Nepali Mehndi",
+  ],
+  "indonesian-mehndi-design": [
+    "Indonesian Bridal Inai Design","Indonesian Back Hand Mehndi",
+    "Indonesian Front Hand Mehndi","Indonesian Batik Mehndi Design",
+    "Indonesian Kawung Mehndi","Indonesian Mega Mendung Mehndi",
+    "Indonesian Floral Mehndi","Indonesian Full Hand Mehndi",
+    "Indonesian Half Hand Mehndi","Indonesian Finger Mehndi",
+    "Indonesian Wrist Mehndi","Indonesian Feet Mehndi",
+    "Indonesian Vine Mehndi","Indonesian Mandala Mehndi",
+    "Indonesian Wedding Mehndi","Indonesian Guest Mehndi Design",
+    "Indonesian Eid Mehndi","Indonesian White Henna Design",
+    "Indonesian Lotus Mehndi","Traditional Indonesian Inai",
+  ],
+  "egyptian-mehndi-design": [
+    "Egyptian Bridal Henna Design","Egyptian Back Hand Mehndi",
+    "Egyptian Front Hand Mehndi","Egyptian Henna Night Mehndi",
+    "Egyptian Nubian Henna Design","Egyptian Lotus Mehndi",
+    "Egyptian Papyrus Mehndi Design","Egyptian Full Hand Mehndi",
+    "Egyptian Half Hand Mehndi","Egyptian Finger Mehndi",
+    "Egyptian Wrist Mehndi","Egyptian Feet Mehndi",
+    "Egyptian Floral Mehndi","Egyptian Geometric Mehndi",
+    "Egyptian Wedding Mehndi","Egyptian Guest Mehndi Design",
+    "Egyptian Eid Mehndi","Egyptian Vine Mehndi",
+    "Egyptian Mandala Mehndi","Traditional Egyptian Henna",
+  ],
 };
 
 const TAGS: Record<string, string[]> = {
@@ -1338,6 +1416,12 @@ const TAGS: Record<string, string[]> = {
   "turkish-mehndi-design": ["turkish", "kina", "tulip", "henna night"],
   "yemeni-mehndi-design": ["yemeni", "naqsh", "geometric", "bridal"],
   "malaysian-mehndi-design": ["malaysian", "inai", "berinai", "floral"],
+  "hyderabadi-mehndi-design": ["hyderabadi", "deccani", "nikah", "bridal"],
+  "assamese-mehndi-design": ["assamese", "jetuka", "bihu", "floral"],
+  "odia-mehndi-design": ["odia", "pattachitra", "lotus", "raja parba"],
+  "nepali-mehndi-design": ["nepali", "shrawan", "teej", "bridal"],
+  "indonesian-mehndi-design": ["indonesian", "inai", "batik", "berinai"],
+  "egyptian-mehndi-design": ["egyptian", "henna night", "nubian", "lotus"],
 };
 
 // ── Human-readable category display names ────────────────────────────────────
@@ -1416,6 +1500,12 @@ const CATEGORY_DISPLAY: Record<string, string> = {
   "turkish-mehndi-design": "Turkish",
   "yemeni-mehndi-design": "Yemeni",
   "malaysian-mehndi-design": "Malaysian",
+  "hyderabadi-mehndi-design": "Hyderabadi",
+  "assamese-mehndi-design": "Assamese",
+  "odia-mehndi-design": "Odia",
+  "nepali-mehndi-design": "Nepali",
+  "indonesian-mehndi-design": "Indonesian",
+  "egyptian-mehndi-design": "Egyptian",
 };
 
 // ── Phrase banks for UNIQUE descriptions ─────────────────────────────────────
@@ -1596,6 +1686,12 @@ const COMMONS_CATEGORIES = [
   "turkish-mehndi-design",
   "yemeni-mehndi-design",
   "malaysian-mehndi-design",
+  "hyderabadi-mehndi-design",
+  "assamese-mehndi-design",
+  "odia-mehndi-design",
+  "nepali-mehndi-design",
+  "indonesian-mehndi-design",
+  "egyptian-mehndi-design",
 ];
 const COMMONS_CREDITS = commonsCredits as { file: string; author: string; license: string; licenseUrl: string; sourceUrl: string }[];
 

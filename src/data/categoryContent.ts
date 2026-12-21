@@ -107,6 +107,14 @@ import { article as turkish } from "./articles/turkish-mehndi-design";
 import { article as yemeni } from "./articles/yemeni-mehndi-design";
 import { article as malaysian } from "./articles/malaysian-mehndi-design";
 
+// ── Daily batch (6 new categories, 2026-12-21 second batch) ────────────────
+import { article as hyderabadi } from "./articles/hyderabadi-mehndi-design";
+import { article as assamese } from "./articles/assamese-mehndi-design";
+import { article as odia } from "./articles/odia-mehndi-design";
+import { article as nepali } from "./articles/nepali-mehndi-design";
+import { article as indonesian } from "./articles/indonesian-mehndi-design";
+import { article as egyptian } from "./articles/egyptian-mehndi-design";
+
 // Sibling-style relationships used by the RelatedCategories module.
 export const CATEGORY_RELATIONS: Record<string, string[]> = {
   // ── Batch 1 ──────────────────────────────────────────────────────────────
@@ -185,6 +193,12 @@ export const CATEGORY_RELATIONS: Record<string, string[]> = {
   "turkish-mehndi-design": ["arabic-mehndi-design", "floral-mehndi-design", "eid-mehndi-design", "vine-mehndi-design"],
   "yemeni-mehndi-design": ["arabic-mehndi-design", "geometric-mehndi-design", "sudani-mehndi-design", "dotwork-mehndi-design"],
   "malaysian-mehndi-design": ["vine-mehndi-design", "finger-mehndi-design", "eid-mehndi-design", "bridal-mehndi-design"],
+  "hyderabadi-mehndi-design": ["bridal-mehndi-design", "walima-mehndi-design", "arabic-mehndi-design", "jaal-mehndi-design"],
+  "assamese-mehndi-design": ["floral-mehndi-design", "bridal-mehndi-design", "vine-mehndi-design", "bengali-mehndi-design"],
+  "odia-mehndi-design": ["lotus-mehndi-design", "bengali-mehndi-design", "bridal-mehndi-design", "south-indian-mehndi-design"],
+  "nepali-mehndi-design": ["teej-mehndi-design", "bridal-mehndi-design", "floral-mehndi-design", "simple-mehndi-design"],
+  "indonesian-mehndi-design": ["malaysian-mehndi-design", "bridal-mehndi-design", "vine-mehndi-design", "eid-mehndi-design"],
+  "egyptian-mehndi-design": ["arabic-mehndi-design", "bridal-mehndi-design", "geometric-mehndi-design", "eid-mehndi-design"],
 };
 
 const ALL: CategoryArticle[] = [
@@ -208,6 +222,8 @@ const ALL: CategoryArticle[] = [
   christmas, newYear, birthday, punjabi, bengali, southIndian,
   // Daily batch 2026-12-21
   gujarati, marwari, kashmiri, turkish, yemeni, malaysian,
+  // Daily batch 2026-12-21 (second batch)
+  hyderabadi, assamese, odia, nepali, indonesian, egyptian,
 ];
 
 export const categoryArticles: Record<string, CategoryArticle> = Object.fromEntries(

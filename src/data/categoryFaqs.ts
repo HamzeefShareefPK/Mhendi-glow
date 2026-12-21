@@ -398,4 +398,40 @@ export const CATEGORY_FAQS: Record<string, { question: string; answer: string }[
     { question: "When else is inai worn in Malaysia?", answer: "Before Hari Raya Aidilfitri and Aidiladha, especially by girls and young women, and at Deepavali in Indian Malaysian families." },
     { question: "How does tropical heat affect inai?", answer: "Warm skin stains fast but sweat can blur fine lines. Apply in the evening in a cool room, keep hands still, wrap to deepen colour, and avoid water for the first day." },
   ],
+  "hyderabadi-mehndi-design": [
+    { question: "What is Hyderabadi mehndi known for?", answer: "Deccani fine-line work: jaal netting, peacocks, mango paisleys and floral vines in dense bridal coverage, shaped by Hyderabad's Nizami court culture and its blend of Arabic and Indian styles." },
+    { question: "When is mehndi applied in a Hyderabadi wedding?", answer: "Usually at the manjh\u0101 haldi ceremony a day or two before the Nikah, so the stain peaks for the wedding and Walima reception." },
+    { question: "How is Hyderabadi mehndi different from Arabic mehndi?", answer: "Arabic designs favour bold floral trails and open space; Hyderabadi bridal work is denser, with fine jaal netting and figurative motifs filling the hand." },
+    { question: "How long does a Hyderabadi bridal set take?", answer: "Three to five hours for full hands and feet. Guest designs take twenty to forty minutes." },
+  ],
+  "assamese-mehndi-design": [
+    { question: "What is jetuka?", answer: "Jetuka is the Assamese word for henna, applied for weddings and festivals such as Rongali Bihu, traditionally from fresh ground leaves." },
+    { question: "What motifs suit Assamese mehndi?", answer: "Kopou orchid sprays, floral vines, lotus, and red-white gamusa border patterns echoing mekhela chador weaving." },
+    { question: "Is mehndi worn at Bihu?", answer: "Yes, especially at Rongali Bihu in spring, where floral jetuka designs complement festive dress and dance." },
+    { question: "How dense is Assamese bridal mehndi?", answer: "Usually lighter and more floral than north Indian bridal coverage, though modern brides often choose fuller hands." },
+  ],
+  "odia-mehndi-design": [
+    { question: "What motifs define Odia mehndi?", answer: "Pattachitra-inspired lotus, conch, fish and peacock motifs with temple-style borders, echoing Odisha's painting and jhoti floor art." },
+    { question: "When is mehndi worn in Odisha?", answer: "At weddings, Raja Parba, Kumar Purnima and other festivals, alongside alta on the feet in many families." },
+    { question: "How is Odia mehndi different from Bengali mehndi?", answer: "Both share alpana and lotus influences; Odia designs lean more on Pattachitra linework, conch and fish motifs." },
+    { question: "How long does an Odia bridal set take?", answer: "Two to four hours for hands and feet depending on density; festival designs take fifteen to thirty minutes." },
+  ],
+  "nepali-mehndi-design": [
+    { question: "Why is mehndi popular in Shrawan in Nepal?", answer: "Women wear green bangles, clothes and henna through the holy month of Shrawan, especially on Mondays, for blessings and marital happiness." },
+    { question: "Is mehndi worn at Teej in Nepal?", answer: "Yes. Teej is one of the biggest henna occasions for Nepali women, with floral and vine designs worn with red saris." },
+    { question: "Do styles differ across Nepal?", answer: "Terai and Madhesh bridal mehndi is dense like north Indian work; hill styles are often simpler and more floral." },
+    { question: "What flower motif suits Nepali mehndi?", answer: "Rhododendron, Nepal's national flower, works beautifully as a bold floral centrepiece with vine trails." },
+  ],
+  "indonesian-mehndi-design": [
+    { question: "What is inai in Indonesia?", answer: "Inai (also pacar) is henna, applied at malam berinai henna nights in Malay, Minangkabau and Acehnese wedding traditions." },
+    { question: "What batik motifs work in Indonesian mehndi?", answer: "Kawung circles, mega mendung clouds, parang diagonals and floral sprays translate naturally into henna linework." },
+    { question: "Is white henna real henna?", answer: "No. White henna is cosmetic body paint that sits on the skin for a day; natural inai stains red-brown for one to two weeks." },
+    { question: "When else is inai worn in Indonesia?", answer: "Before Eid al-Fitr and Eid al-Adha, and at weddings across Sumatra, Kalimantan and other regions with Malay heritage." },
+  ],
+  "egyptian-mehndi-design": [
+    { question: "What is an Egyptian henna night?", answer: "Laylat al-henna is the celebration one or two nights before the wedding, when the bride's hands and feet are decorated amid music, dancing and family." },
+    { question: "What is Nubian henna?", answer: "In Egypt's Nubian south, henna is dense, dark and geometric, with bold bands and motifs covering hands and feet for weddings." },
+    { question: "What motifs suit Egyptian mehndi?", answer: "Lotus and papyrus flowers, geometric bands, dots and floral vines, from pharaonic art to modern Cairo bridal fashion." },
+    { question: "How long does Egyptian bridal henna take?", answer: "Two to four hours for a full bridal set; guest designs at the henna night take fifteen to thirty minutes." },
+  ],
 };
