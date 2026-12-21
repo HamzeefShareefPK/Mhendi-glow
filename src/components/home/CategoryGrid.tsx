@@ -3,7 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, LayoutGrid } from "lucide-react";
-import { categories } from "@/data";
+import { categories } from "@/data/catalog";
 
 export default function CategoryGrid() {
   return (
@@ -31,10 +31,10 @@ export default function CategoryGrid() {
         </Link>
       </div>
 
-      {/* Grid — capped at 48 cards so the homepage stays lean as daily
+      {/* Grid — capped at 24 cards so the homepage stays lean as daily
           batches add categories; the full list lives on /categories. */}
       <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-2.5 sm:gap-3 md:gap-4 lg:gap-4">
-        {categories.slice(0, 48).map((cat) => (
+        {categories.slice(0, 24).map((cat) => (
           <Link key={cat.slug} href={`/${cat.slug}`} className="group block">
             <div className="relative aspect-square rounded-2xl overflow-hidden border border-henna-200/50 dark:border-henna-800/50 shadow-sm group-hover:shadow-lg group-hover:shadow-henna-400/12 transition-all duration-300 group-hover:-translate-y-1.5 bg-henna-100 dark:bg-henna-800">
 

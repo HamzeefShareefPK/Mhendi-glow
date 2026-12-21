@@ -1,7 +1,7 @@
 {
-  "name": "MehndiGlow — Mehndi Designs",
-  "short_name": "MehndiGlow",
-  "description": "Discover 1000+ beautiful mehndi designs — bridal, Arabic, Eid, and more.",
+  "name": "MehndiDesignPics — Mehndi Designs",
+  "short_name": "MehndiDesignPics",
+  "description": "Discover 1,600+ beautiful mehndi designs — bridal, Arabic, Eid, and more.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#FDF8F2",

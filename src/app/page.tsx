@@ -1,4 +1,4 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import HeroSection     from "@/components/home/HeroSection";
 import SearchBar       from "@/components/home/SearchBar";
 import TrendingSection from "@/components/home/TrendingSection";
@@ -15,7 +15,7 @@ import { generateCategoryDesigns } from "@/data/generator";
 import { categories } from "@/data";
 
 export const metadata: Metadata = {
-  title: { absolute: "MehndiDesignPics — Discover 1000+ Beautiful Mehndi Designs 2026" },
+  title: { absolute: "MehndiDesignPics — Discover 1,600+ Beautiful Mehndi Designs 2026" },
   description:
     "Explore the most beautiful mehndi designs — bridal, Arabic, Pakistani, Eid, minimal and more. Free download. Updated daily. Your #1 mehndi inspiration source.",
   keywords: [
@@ -27,8 +27,8 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: "https://mehndidesignpics.com" },
   openGraph: {
-    title: "MehndiDesignPics — 1000+ Beautiful Mehndi Designs",
-    description: "Discover 1000+ bridal, arabic, eid, minimal mehndi designs. Free download.",
+    title: "MehndiDesignPics — 1,600+ Beautiful Mehndi Designs",
+    description: "Discover 1,600+ bridal, arabic, eid, minimal mehndi designs. Free download.",
     images: [{ url: "https://mehndidesignpics.com/images/og-image.jpg", width: 1200, height: 630 }],
     type: "website",
   },
@@ -58,7 +58,7 @@ const HOME_FAQS = [
   },
   {
     question: "Is MehndiDesignPics free to use?",
-    answer: "Yes! MehndiDesignPics is completely free. You can browse, download, and share all mehndi designs for personal use at no cost. We have 1000+ designs across 50+ mehndi categories updated regularly.",
+    answer: "Yes! MehndiDesignPics is completely free. You can browse, download, and share all mehndi designs for personal use at no cost. We have 1,600+ designs across 80+ mehndi categories updated regularly.",
   },
 ];
 

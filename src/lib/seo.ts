@@ -1,8 +1,14 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 
 const BASE_URL = "https://mehndidesignpics.com";
 const SITE_NAME = "MehndiDesignPics";
 const DEFAULT_IMAGE = `${BASE_URL}/images/og-image.jpg`;
+
+/** Schema/sitemap image URLs must be absolute; Commons images are stored
+ *  as site-relative paths. */
+export function absUrl(u: string): string {
+  return u.startsWith("/") ? `${BASE_URL}${u}` : u;
+}
 
 // ─── Core SEO builder ───────────────────────────────────────────────────────
 interface SEOProps {
@@ -37,7 +43,7 @@ export function buildMetadata({
   return {
     title: fullTitle,
     description,
-    keywords: [...keywords, "mehndi designs", "henna designs", "mehndi 2026"],
+    keywords: keywords.slice(0, 8),
     authors: [{ name: author }],
     creator: SITE_NAME,
     publisher: SITE_NAME,
@@ -67,8 +73,6 @@ export function buildMetadata({
     // Twitter Card
     twitter: {
       card: "summary_large_image",
-      site: "@MehndiDesignPics",
-      creator: "@MehndiDesignPics",
       title: fullTitle,
       description,
       images: [ogImage],
@@ -87,7 +91,7 @@ export function websiteSchema() {
     "@type": "WebSite",
     name: SITE_NAME,
     url: BASE_URL,
-    description: "Discover 1000+ beautiful mehndi designs — bridal, Arabic, Pakistani, Eid and more. Free download.",
+    description: "Discover 1,600+ beautiful mehndi designs — bridal, Arabic, Pakistani, Eid and more. Free download.",
     potentialAction: {
       "@type": "SearchAction",
       target: { "@type": "EntryPoint", urlTemplate: `${BASE_URL}/search?q={search_term_string}` },
@@ -104,12 +108,10 @@ export function organizationSchema() {
     "@type": "Organization",
     name: SITE_NAME,
     url: BASE_URL,
-    logo: { "@type": "ImageObject", url: `${BASE_URL}/images/logo.svg`, width: 480, height: 100 },
-    sameAs: [
-      "https://pinterest.com/mehndidesignpics",
-      "https://instagram.com/mehndidesignpics",
-      "https://facebook.com/mehndidesignpics",
-    ],
+    logo: { "@type": "ImageObject", url: `${BASE_URL}/images/og-image.jpg`, width: 1200, height: 630 },
+    // Only profiles that actually exist (Instagram/Facebook/X/TikTok
+    // signups were blocked 2026-12-20; do not claim them here).
+    sameAs: ["https://www.pinterest.com/mehndidesignpics/"],
     contactPoint: {
       "@type": "ContactPoint",
       email: "hello@mehndidesignpics.com",
@@ -134,30 +136,37 @@ export function breadcrumbSchema(items: { name: string; url: string }[]) {
 
 /** ImageObject schema — for design pages */
 export function imageObjectSchema({
-  name, description, imageUrl, slug, category, tags, publishedAt,
+  name, description, imageUrl, slug, category, tags, publishedAt, credit,
 }: {
   name: string; description: string; imageUrl: string;
   slug: string; category: string; tags: string[]; publishedAt?: string;
+  credit?: { author: string; license: string; licenseUrl: string; sourceUrl: string };
 }) {
   return {
     "@context": "https://schema.org",
     "@type": "ImageObject",
     name,
     description,
-    contentUrl: imageUrl,
-    thumbnailUrl: imageUrl,
+    contentUrl: absUrl(imageUrl),
+    thumbnailUrl: absUrl(imageUrl),
     url: `${BASE_URL}/design/${slug}`,
     keywords: tags.join(", "),
     about: { "@type": "Thing", name: category.replace(/-/g, " ") },
-    author: organizationSchema(),
+    // Truthful rights: Commons photos credit their real author/license;
+    // stock photos claim no license or authorship we do not hold.
+    ...(credit
+      ? {
+          author: { "@type": "Person", name: credit.author },
+          license: credit.licenseUrl,
+          acquireLicensePage: credit.sourceUrl,
+          creditText: credit.author,
+        }
+      : {}),
     publisher: organizationSchema(),
     // Only assert dates we actually know. Generated gallery designs have no
     // truthful per-design date; a uniform batch date asserted site-wide is
     // a false freshness signal, so it is omitted for them.
     ...(publishedAt ? { datePublished: publishedAt, dateModified: publishedAt } : {}),
-    license: `${BASE_URL}/terms`,
-    acquireLicensePage: `${BASE_URL}/contact`,
-    copyrightNotice: `© ${new Date().getFullYear()} ${SITE_NAME}`,
   };
 }
 
@@ -177,7 +186,7 @@ export function articleSchema({
     url: `${BASE_URL}/blog/${slug}`,
     datePublished: publishedAt,
     dateModified: modifiedAt,
-    author: { "@type": "Person", name: author, url: `${BASE_URL}/about` },
+    author: { "@type": "Organization", name: author, url: `${BASE_URL}/about` },
     publisher: organizationSchema(),
     keywords: keywords.join(", "),
     mainEntityOfPage: { "@type": "WebPage", "@id": `${BASE_URL}/blog/${slug}` },
@@ -192,16 +201,14 @@ export function collectionPageSchema({
 }: {
   name: string; description: string; url: string; imageUrl: string; count: number;
 }) {
-  const today = new Date().toISOString().split("T")[0];
   return {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
     name: `${name} Mehndi Designs 2026`,
     description,
     url: `${BASE_URL}${url}`,
-    image: imageUrl,
+    image: absUrl(imageUrl),
     numberOfItems: count,
-    dateModified: today,
     publisher: organizationSchema(),
     inLanguage: "en-US",
     isPartOf: { "@type": "WebSite", name: SITE_NAME, url: BASE_URL },

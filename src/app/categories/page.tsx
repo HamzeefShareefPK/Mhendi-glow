@@ -8,24 +8,16 @@ export const metadata: Metadata = {
   title: "All Mehndi Design Categories",
   description: "Browse all mehndi categories — bridal, arabic, pakistani, eid, finger, feet, minimal and more.",
   alternates: { canonical: "https://mehndidesignpics.com/categories" },
-  keywords: [
-    "mehndi design categories","bridal mehndi","arabic mehndi",
-    "pakistani mehndi","eid mehndi","finger mehndi","feet mehndi",
-    "minimal mehndi","kids mehndi","back hand mehndi","indian mehndi",
-    "stylish mehndi","front hand mehndi","all mehndi designs",
-    "mehndi types","henna categories","mehndi collection",
-    "mehndi designs list","types of mehndi","mehndi styles",
-    "bridal henna category","arabic henna styles","traditional mehndi types",
-    "modern mehndi styles","mehndi design gallery","mehndi photo gallery",
-    "free mehndi designs","mehndi design images","mehndi wallpapers",
-    "mehndi design download","henna design gallery","mehndi art styles",
-    "henna art types","mehndi patterns collection","best mehndi categories",
-    "mehndi 2026 categories","new mehndi styles","mehndi design finder",
-    "mehndi design search","mehndi for wedding","mehndi for eid",
-    "mehndi for kids","simple mehndi types","heavy mehndi styles",
-    "light mehndi designs","cute mehndi designs","mehndi design variety",
-    "mehndi for beginners","easy henna styles","mehndidesignpics categories",
-  ],
+  openGraph: {
+    title: "All Mehndi Design Categories 2026",
+    description: "Browse 80+ mehndi design categories — bridal, arabic, eid, simple, feet and more, with 1,600+ free designs.",
+    url: "https://mehndidesignpics.com/categories",
+    siteName: "MehndiDesignPics",
+    locale: "en_US",
+    type: "website",
+    images: [{ url: "/images/og-image.jpg", width: 1200, height: 630, alt: "MehndiDesignPics" }],
+  },
+  keywords: ["mehndi design categories","bridal mehndi","arabic mehndi","eid mehndi","types of mehndi","mehndi styles","henna categories","all mehndi designs"],
 };
 
 export default function CategoriesPage() {
@@ -37,10 +29,11 @@ export default function CategoriesPage() {
           All Mehndi Categories
         </h1>
         <p className="text-henna-600 dark:text-henna-400 max-w-xl mx-auto">
-          Explore {categories.length} categories with 1000+ beautiful mehndi designs
+          Explore {categories.length} categories with 1,600+ beautiful mehndi designs
         </p>
       </div>
 
+      <h2 className="sr-only">Browse mehndi categories</h2>
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
         {categories.map((cat) => (
           <Link key={cat.slug} href={`/${cat.slug}`} className="group block">
@@ -55,9 +48,9 @@ export default function CategoriesPage() {
               />
               <div className="absolute inset-0 bg-gradient-to-t from-henna-900/80 via-henna-900/20 to-transparent" />
               <div className="absolute bottom-0 inset-x-0 p-5">
-                <h2 className="font-serif text-xl font-semibold text-white mb-0.5">
+                <p className="font-serif text-xl font-semibold text-white mb-0.5">
                   {cat.name} Mehndi
-                </h2>
+                </p>
                 <p className="text-henna-300 text-sm line-clamp-1">{cat.description}</p>
                 <div className="flex items-center justify-between mt-2">
                   <span className="text-henna-400 text-xs font-medium">{cat.count}+ designs</span>

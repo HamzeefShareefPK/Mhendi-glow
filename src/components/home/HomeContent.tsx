@@ -18,7 +18,7 @@ function Section({ children, className = "" }: { children: React.ReactNode; clas
   return (
     <motion.div
       variants={fadeUp}
-      initial="hidden"
+      initial={false}
       whileInView="show"
       viewport={{ once: true, margin: "-60px" }}
       className={className}
@@ -735,7 +735,7 @@ export default function HomeContent() {
             {
               icon: <BookOpen size={18} className="text-blue-500" />,
               title: "Reference Designs",
-              text: "Good design references are essential for quality mehndi. MehndiDesignPics offers 1000+ high-resolution designs across 50+ categories, all free to browse. Print your chosen design or keep it on your phone screen for reference while applying. Professional artists build a design library over years of practice.",
+              text: "Good design references are essential for quality mehndi. MehndiDesignPics offers 1,600+ high-resolution designs across 80+ categories, all free to browse. Print your chosen design or keep it on your phone screen for reference while applying. Professional artists build a design library over years of practice.",
             },
             {
               icon: <Droplets size={18} className="text-teal-500" />,
@@ -929,7 +929,7 @@ export default function HomeContent() {
             </p>
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 mb-8">
               {[
-                { value: "1000+", label: "Curated Designs" },
+                { value: "1,600+", label: "Curated Designs" },
                 { value: "50+",   label: "Design Categories" },
                 { value: "100%",  label: "Free to Download" },
                 { value: "Daily", label: "New Additions" },

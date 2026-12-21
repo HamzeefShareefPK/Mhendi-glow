@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import BlogCard from "@/components/blog/BlogCard";
 import { blogPosts } from "@/data";
 
@@ -7,24 +8,16 @@ export const metadata: Metadata = {
   description:
     "Read the latest mehndi design articles — bridal tips, arabic tutorials, eid ideas, and expert mehndi advice.",
   alternates: { canonical: "https://mehndidesignpics.com/blog" },
-  keywords: [
-    "mehndi blog","mehndi tips","henna tips","mehndi tutorials",
-    "how to apply mehndi","mehndi design tips","bridal mehndi tips",
-    "arabic mehndi tutorial","eid mehndi ideas","mehndi aftercare",
-    "mehndi color tips","dark mehndi tips","mehndi for beginners",
-    "mehndi paste recipe","how to make mehndi","mehndi cone tips",
-    "mehndi removal tips","mehndi care guide","henna tutorial",
-    "mehndi design guide","mehndi step by step","mehndi diy",
-    "mehndi at home","mehndi artist tips","professional mehndi",
-    "mehndi design blog 2026","mehndi trends 2026","latest mehndi trends",
-    "best mehndi tips","henna art blog","mehndi news","mehndi ideas",
-    "mehndi patterns blog","bridal henna tips","wedding mehndi guide",
-    "mehndi inspiration","mehndi design articles","mehndi how to",
-    "natural henna tips","henna powder guide","mehndi powder tips",
-    "mehndi application guide","mehndi design help","mehndi questions",
-    "henna how to","mehndi technique","mehndi color dark tips",
-    "mehndi stain tips","mehndi blog 2026","henna blog","mehndi info",
-  ],
+  openGraph: {
+    title: "Mehndi Blog — Tips, Guides & Design Ideas 2026",
+    description: "Mehndi tips, aftercare guides, festival ideas and design inspiration from MehndiDesignPics.",
+    url: "https://mehndidesignpics.com/blog",
+    siteName: "MehndiDesignPics",
+    locale: "en_US",
+    type: "website",
+    images: [{ url: "/images/og-image.jpg", width: 1200, height: 630, alt: "MehndiDesignPics" }],
+  },
+  keywords: ["mehndi blog","mehndi tips","henna tutorial","bridal mehndi tips","arabic mehndi tutorial","mehndi aftercare","dark mehndi tips","mehndi for beginners"],
 };
 
 export default function BlogPage() {
@@ -41,12 +34,27 @@ export default function BlogPage() {
         </p>
       </div>
 
-      {/* Blog grid */}
+      {/* Latest articles as cards; full archive as compact links below.
+          Rendering all 111 cards made this page ~976 KB of HTML. */}
+      <h2 className="sr-only">Latest mehndi articles</h2>
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-        {blogPosts.map((post) => (
+        {blogPosts.slice(0, 24).map((post) => (
           <BlogCard key={post.id} post={post} />
         ))}
       </div>
+
+      <h2 className="font-serif text-2xl font-semibold text-henna-900 dark:text-henna-100 mt-14 mb-4">
+        All Mehndi Articles
+      </h2>
+      <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-2">
+        {blogPosts.map((post) => (
+          <li key={post.id}>
+            <Link href={`/blog/${post.slug}`} className="text-sm text-henna-700 dark:text-henna-300 hover:text-henna-500 hover:underline">
+              {post.title}
+            </Link>
+          </li>
+        ))}
+      </ul>
     </div>
   );
 }

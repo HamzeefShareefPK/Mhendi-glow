@@ -69,6 +69,7 @@ export default function DesignCard({ design }: Props) {
           alt={design.alt}
           width={400}
           height={520}
+          sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 300px"
           className="w-full h-auto object-cover transition-transform duration-500 group-hover:scale-[1.04]"
           loading="lazy"
         />

@@ -4,7 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { motion } from "framer-motion";
 import { TrendingUp, ArrowRight, Flame } from "lucide-react";
-import { designs } from "@/data";
+import { designs } from "@/data/catalog";
 
 export default function TrendingSection() {
   const trending = designs.filter((d) => d.trending).slice(0, 10);

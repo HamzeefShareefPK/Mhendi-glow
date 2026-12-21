@@ -22,11 +22,16 @@ export async function GET() {
   const seen = new Set<string>();
   const designEntries: string[] = [];
 
+  // Image URLs must be absolute for Google; Commons images are stored
+  // site-relative. License is only asserted where we actually hold the
+  // credit record (Wikimedia Commons), never blanket-claimed.
+  const abs = (u: string) => (u.startsWith("/") ? `${base}${u}` : u);
   const pushDesign = (
     slug: string,
     image: string,
     title: string,
     caption: string,
+    licenseUrl?: string,
   ) => {
     if (seen.has(slug)) return;
     seen.add(slug);
@@ -34,16 +39,16 @@ export async function GET() {
   <url>
     <loc>${xml(`${base}/design/${slug}`)}</loc>
     <image:image>
-      <image:loc>${xml(image)}</image:loc>
+      <image:loc>${xml(abs(image))}</image:loc>
       <image:title>${xml(title)}</image:title>
-      <image:caption>${xml(caption)}</image:caption>
-      <image:license>${xml(`${base}/terms`)}</image:license>
+      <image:caption>${xml(caption)}</image:caption>${licenseUrl ? `
+      <image:license>${xml(licenseUrl)}</image:license>` : ""}
     </image:image>
   </url>`);
   };
 
-  designs.forEach((d) => pushDesign(d.slug, d.image, d.title, d.description));
-  getAllDesigns(20).forEach((d) => pushDesign(d.slug, d.image, d.title, d.description));
+  designs.forEach((d) => pushDesign(d.slug, d.image, d.title, d.alt, d.imageCredit?.licenseUrl));
+  getAllDesigns(20).forEach((d) => pushDesign(d.slug, d.image, d.title, d.alt, d.imageCredit?.licenseUrl));
 
   const categoryUrls = categories
     .map(
@@ -51,7 +56,7 @@ export async function GET() {
   <url>
     <loc>${xml(`${base}/${c.slug}`)}</loc>
     <image:image>
-      <image:loc>${xml(c.image)}</image:loc>
+      <image:loc>${xml(c.image.startsWith("/") ? `${base}${c.image}` : c.image)}</image:loc>
       <image:title>${xml(`${c.name} Mehndi Designs 2026`)}</image:title>
       <image:caption>${xml(c.description)}</image:caption>
     </image:image>

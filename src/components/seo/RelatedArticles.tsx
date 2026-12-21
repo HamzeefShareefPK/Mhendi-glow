@@ -22,12 +22,12 @@ export default function RelatedArticles({
   if (post) {
     picks = getRelatedPosts(post, blogPosts, limit);
   } else if (category) {
-    const cat = category.toLowerCase();
+    const stem = category.toLowerCase().replace(/-mehndi-design$/, "").replace(/-/g, " ");
     const matches = blogPosts.filter(
       (p) =>
-        p.category.toLowerCase().includes(cat) ||
-        cat.includes(p.category.toLowerCase()) ||
-        (p.tags ?? []).some((t) => cat.includes(t.toLowerCase())),
+        p.category.toLowerCase().includes(stem) ||
+        stem.includes(p.category.toLowerCase()) ||
+        (p.tags ?? []).some((t) => t.toLowerCase().includes(stem) || stem.includes(t.toLowerCase())),
     );
     picks = (matches.length ? matches : blogPosts).slice(0, limit);
   } else {

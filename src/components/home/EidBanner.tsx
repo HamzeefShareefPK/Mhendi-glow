@@ -4,7 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { motion } from "framer-motion";
 import { ArrowRight, Sparkles } from "lucide-react";
-import { designs } from "@/data";
+import { designs } from "@/data/catalog";
 
 export default function EidBanner() {
   const eidDesigns = designs.filter((d) => d.category === "eid-mehndi-design").slice(0, 6);

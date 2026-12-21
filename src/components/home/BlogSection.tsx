@@ -1,7 +1,4 @@
-"use client";
-
 import Link from "next/link";
-import { motion } from "framer-motion";
 import { ArrowRight, BookOpen } from "lucide-react";
 import BlogCard from "@/components/blog/BlogCard";
 import { blogPosts } from "@/data";
@@ -36,17 +33,10 @@ export default function BlogSection() {
 
       {/* Grid */}
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
-        {latest.map((post, i) => (
-          <motion.div
-            key={post.id}
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: "-40px" }}
-            transition={{ delay: i * 0.1, duration: 0.45 }}
-            className="flex flex-col"
-          >
+        {latest.map((post) => (
+          <div key={post.id} className="flex flex-col">
             <BlogCard post={post} />
-          </motion.div>
+          </div>
         ))}
       </div>
 

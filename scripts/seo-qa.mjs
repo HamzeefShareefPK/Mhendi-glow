@@ -229,8 +229,11 @@ async function main() {
   // Ceiling raised 1600 -> 1750 on 2026-12-20 for the first daily batch
   // (6 new categories x 20 designs, unique licensed Commons photos;
   // honest total 12 + 83*20 = 1672).
-  check("design page count is the deduplicated set (<= 1750)",
-    designRows.length <= 1750, `${designRows.length} design pages in sitemap`);
+  // Ceiling raised 1750 -> 1900 on 2026-12-21 for the second daily batch
+  // (6 new categories x 20 designs, unique licensed Commons photos;
+  // honest total 12 + 89*20 = 1792).
+  check("design page count is the deduplicated set (<= 1900)",
+    designRows.length <= 1900, `${designRows.length} design pages in sitemap`);
 
   const numberedTitles = designRows.filter((r) => {
     const base = r.title.replace(/ — Free Download.*$/, "").replace(/ \([^)]*\)$/, "");
@@ -245,9 +248,13 @@ async function main() {
     thinDesigns.slice(0, 5).map((r) => `${r.path}:${r.visibleWords}w`).join(", ") ||
       (designRows.length ? `min ${Math.min(...designRows.map((r) => r.visibleWords))}w` : "no design rows"));
 
-  const designsNoFaq = designRows.filter((r) => !r.hasFaqSchema);
-  check("every design page renders its category FAQ schema",
-    designsNoFaq.length === 0, designsNoFaq.slice(0, 5).map((r) => r.path).join(", "));
+  // 2026-12-21: design pages intentionally do NOT emit FAQPage schema —
+  // the same category FAQs repeated across ~20 design pages was duplicate
+  // schema bloat (1,672 pages). Visible FAQs remain; category pages keep
+  // the FAQPage schema. Guard both sides of that decision.
+  const designsWithFaq = designRows.filter((r) => r.hasFaqSchema);
+  check("no design page duplicates category FAQ schema",
+    designsWithFaq.length === 0, designsWithFaq.slice(0, 5).map((r) => r.path).join(", "));
 
   const batchDated = designRows.filter((r) => r.hasBatchDate);
   check("no design page asserts the generated batch date (2026-01-01)",

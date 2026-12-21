@@ -1,4 +1,4 @@
-﻿import type { Metadata, Viewport } from "next";
+import type { Metadata, Viewport } from "next";
 import Script from "next/script";
 import { Cormorant_Garamond, Lato } from "next/font/google";
 import { ThemeProvider } from "next-themes";
@@ -12,7 +12,7 @@ import WebVitals from "@/components/seo/WebVitals";
 // @import and serves font files from our own origin (faster LCP, no FOUT).
 const cormorant = Cormorant_Garamond({
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
+  weight: ["600", "700"],
   display: "swap",
   variable: "--font-cormorant",
   fallback: ["Georgia", "serif"],
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
     template: "%s | MehndiDesignPics",
   },
   description:
-    "Explore 1000+ mehndi designs — bridal, Arabic, Pakistani, Eid, minimal and more. Your daily dose of mehndi inspiration.",
+    "Explore 1,600+ mehndi designs — bridal, Arabic, Pakistani, Eid, minimal and more. Your daily dose of mehndi inspiration.",
   keywords: [
     "mehndi designs", "bridal mehndi", "arabic mehndi", "eid mehndi 2026",
     "pakistani mehndi", "simple mehndi", "mehndi designs 2026",
@@ -56,17 +56,15 @@ export const metadata: Metadata = {
     url:         "https://mehndidesignpics.com",
     siteName:    "MehndiDesignPics",
     title:       "MehndiDesignPics — Beautiful Mehndi Designs",
-    description: "Explore 1000+ mehndi designs for every occasion — free download.",
+    description: "Explore 1,600+ mehndi designs for every occasion — free download.",
     images:      [{ url: "/images/og-image.jpg", width: 1200, height: 630, alt: "MehndiDesignPics — Mehndi Designs" }],
   },
 
   // ── Twitter Card ─────────────────────────────────────
   twitter: {
     card:        "summary_large_image",
-    site:        "@MehndiDesignPics",
-    creator:     "@MehndiDesignPics",
     title:       "MehndiDesignPics — Beautiful Mehndi Designs",
-    description: "Explore 1000+ mehndi designs for every occasion — free download.",
+    description: "Explore 1,600+ mehndi designs for every occasion — free download.",
   },
 
   // ── Robots ───────────────────────────────────────────

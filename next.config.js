@@ -1,4 +1,4 @@
-﻿/** @type {import('next').NextConfig} */
+/** @type {import('next').NextConfig} */
 const nextConfig = {
   // ── Image optimization ────────────────────────────────
   images: {
@@ -8,8 +8,8 @@ const nextConfig = {
     ],
     formats: ["image/avif", "image/webp"],   // Serve WebP/AVIF automatically
     minimumCacheTTL: 60 * 60 * 24 * 30,     // Cache images 30 days
-    deviceSizes: [640, 750, 828, 1080, 1200, 1920],
-    imageSizes:  [16, 32, 48, 64, 96, 128, 256, 384],
+    deviceSizes: [384, 512, 640, 750, 828, 1080, 1200],
+    imageSizes:  [128, 256, 384],
   },
 
   // ── Compression ───────────────────────────────────────
@@ -39,11 +39,12 @@ const nextConfig = {
             key: "Content-Security-Policy-Report-Only",
             value: [
               "default-src 'self'",
-              "img-src 'self' https://images.unsplash.com https://res.cloudinary.com data:",
-              "script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com",
-              "connect-src 'self' https://www.google-analytics.com https://api.indexnow.org",
+              "img-src 'self' https://images.unsplash.com https://res.cloudinary.com https://pagead2.googlesyndication.com https://*.googleads.g.doubleclick.net data:",
+              "script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://pagead2.googlesyndication.com https://*.googleads.g.doubleclick.net",
+              "connect-src 'self' https://www.google-analytics.com https://api.indexnow.org https://pagead2.googlesyndication.com",
               "style-src 'self' 'unsafe-inline'",
               "font-src 'self' data:",
+              "frame-src https://googleads.g.doubleclick.net https://*.googlesyndication.com",
               "frame-ancestors 'none'",
               "base-uri 'self'",
             ].join("; "),

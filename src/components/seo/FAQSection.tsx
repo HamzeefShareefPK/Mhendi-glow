@@ -13,9 +13,12 @@ interface FAQ {
 interface Props {
   faqs: FAQ[];
   title?: string;
+  /** Emit FAQPage JSON-LD. Off on design pages, where the same category
+   *  FAQs repeat across ~20 pages (duplicate schema bloat). */
+  schema?: boolean;
 }
 
-export default function FAQSection({ faqs, title = "Frequently Asked Questions" }: Props) {
+export default function FAQSection({ faqs, title = "Frequently Asked Questions", schema = true }: Props) {
   const [open, setOpen] = useState<number | null>(0);
 
   return (
@@ -24,7 +27,7 @@ export default function FAQSection({ faqs, title = "Frequently Asked Questions" 
       aria-labelledby="faq-heading"
     >
       {/* JSON-LD only — no microdata to avoid duplicate FAQPage schema */}
-      <JsonLd data={faqSchema(faqs)} />
+      {schema && <JsonLd data={faqSchema(faqs)} />}
 
       <h2
         id="faq-heading"

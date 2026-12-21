@@ -323,6 +323,12 @@ const CATEGORY_START: Record<string, number> = {
   "punjabi-mehndi-design": 0,
   "bengali-mehndi-design": 0,
   "south-indian-mehndi-design": 0,
+  "gujarati-mehndi-design": 0,
+  "marwari-mehndi-design": 0,
+  "kashmiri-mehndi-design": 0,
+  "turkish-mehndi-design": 0,
+  "yemeni-mehndi-design": 0,
+  "malaysian-mehndi-design": 0,
 };
 
 // ── Titles per category (20 unique titles) ───────────────────────────────────
@@ -1166,6 +1172,78 @@ const CATEGORY_TITLES: Record<string, string[]> = {
     "South Indian Finger Mehndi","South Indian Wrist Mehndi",
     "South Indian Paisley Mehndi","Traditional South Indian Mehndi",
   ],
+  "gujarati-mehndi-design": [
+    "Gujarati Bridal Mehndi","Gujarati Peacock Mehndi",
+    "Gujarati Bandhej Mehndi Design","Gujarati Back Hand Mehndi",
+    "Gujarati Front Hand Mehndi","Gujarati Full Hand Mehndi",
+    "Gujarati Mango Paisley Mehndi","Gujarati Navratri Mehndi",
+    "Gujarati Garba Mehndi Design","Gujarati Half Hand Mehndi",
+    "Gujarati Floral Mehndi","Gujarati Mandala Mehndi",
+    "Gujarati Vine Mehndi","Gujarati Tikki Mehndi Design",
+    "Gujarati Wedding Mehndi","Gujarati Guest Mehndi Design",
+    "Gujarati Finger Mehndi","Gujarati Wrist Mehndi",
+    "Gujarati Feet Mehndi","Traditional Gujarati Mehndi",
+  ],
+  "marwari-mehndi-design": [
+    "Marwari Bridal Mehndi","Marwari Full Hand Mehndi",
+    "Marwari Back Hand Mehndi","Marwari Front Hand Mehndi",
+    "Marwari Peacock Mehndi","Marwari Dulhan Mehndi",
+    "Marwari Jaal Mehndi Design","Marwari Portrait Mehndi",
+    "Marwari Mandala Mehndi","Marwari Floral Mehndi",
+    "Marwari Feet Mehndi","Marwari Half Hand Mehndi",
+    "Marwari Vine Mehndi","Marwari Tikki Mehndi Design",
+    "Marwari Wedding Mehndi","Marwari Guest Mehndi Design",
+    "Marwari Finger Mehndi","Marwari Wrist Mehndi",
+    "Marwari Paisley Mehndi","Traditional Marwari Mehndi",
+  ],
+  "kashmiri-mehndi-design": [
+    "Kashmiri Bridal Mehndi","Kashmiri Chinar Leaf Mehndi",
+    "Kashmiri Back Hand Mehndi","Kashmiri Front Hand Mehndi",
+    "Kashmiri Paisley Mehndi","Kashmiri Full Hand Mehndi",
+    "Kashmiri Floral Mehndi","Kashmiri Almond Blossom Mehndi",
+    "Kashmiri Half Hand Mehndi","Kashmiri Vine Mehndi",
+    "Kashmiri Feet Mehndi","Kashmiri Mandala Mehndi",
+    "Kashmiri Wedding Mehndi","Kashmiri Guest Mehndi Design",
+    "Kashmiri Finger Mehndi","Kashmiri Wrist Mehndi",
+    "Kashmiri Lotus Mehndi","Kashmiri Arabic Mehndi",
+    "Kashmiri Minimal Mehndi","Traditional Kashmiri Mehndi",
+  ],
+  "turkish-mehndi-design": [
+    "Turkish Bridal Henna Design","Turkish Palm Circle Mehndi",
+    "Turkish Tulip Mehndi Design","Turkish Back Hand Mehndi",
+    "Turkish Front Hand Mehndi","Turkish Floral Mehndi",
+    "Turkish Vine Mehndi","Turkish Half Hand Mehndi",
+    "Turkish Full Hand Mehndi","Turkish Wrist Band Mehndi",
+    "Turkish Finger Mehndi","Turkish Mandala Mehndi",
+    "Turkish Wedding Mehndi","Turkish Guest Mehndi Design",
+    "Turkish Minimal Mehndi","Turkish Rose Mehndi",
+    "Turkish Feet Mehndi","Turkish Dotwork Mehndi",
+    "Turkish Arabic Mehndi","Traditional Turkish Kina Design",
+  ],
+  "yemeni-mehndi-design": [
+    "Yemeni Bridal Henna Design","Yemeni Naqsh Mehndi",
+    "Yemeni Full Hand Mehndi","Yemeni Back Hand Mehndi",
+    "Yemeni Front Hand Mehndi","Yemeni Geometric Mehndi",
+    "Yemeni Diamond Lattice Mehndi","Yemeni Half Hand Mehndi",
+    "Yemeni Floral Mehndi","Yemeni Feet Mehndi",
+    "Yemeni Mandala Mehndi","Yemeni Dotwork Mehndi",
+    "Yemeni Wedding Mehndi","Yemeni Guest Mehndi Design",
+    "Yemeni Finger Band Mehndi","Yemeni Wrist Mehndi",
+    "Yemeni Arabic Mehndi","Yemeni Vine Mehndi",
+    "Yemeni Traditional Henna","Hadhrami Yemeni Mehndi Design",
+  ],
+  "malaysian-mehndi-design": [
+    "Malaysian Bridal Inai Design","Malaysian Back Hand Mehndi",
+    "Malaysian Front Hand Mehndi","Malaysian Floral Vine Mehndi",
+    "Malaysian Full Hand Mehndi","Malaysian Half Hand Mehndi",
+    "Malaysian Finger Mehndi","Malaysian Wrist Mehndi",
+    "Malaysian Mandala Mehndi","Malaysian Feet Mehndi",
+    "Malaysian Wedding Mehndi","Malaysian Guest Mehndi Design",
+    "Malaysian Hibiscus Mehndi","Malaysian Arabic Mehndi",
+    "Malaysian Minimal Mehndi","Malaysian Lotus Mehndi",
+    "Malaysian Eid Mehndi","Malaysian Songket Mehndi Design",
+    "Malaysian Traditional Inai","Malay Berinai Mehndi Design",
+  ],
 };
 
 const TAGS: Record<string, string[]> = {
@@ -1254,6 +1332,12 @@ const TAGS: Record<string, string[]> = {
   "punjabi-mehndi-design": ["punjabi", "bridal", "traditional", "heavy"],
   "bengali-mehndi-design": ["bengali", "alpana", "durga puja", "lotus"],
   "south-indian-mehndi-design": ["south indian", "marudhani", "temple", "lotus"],
+  "gujarati-mehndi-design": ["gujarati", "bandhej", "peacock", "navratri"],
+  "marwari-mehndi-design": ["marwari", "bridal", "jaal", "fine line"],
+  "kashmiri-mehndi-design": ["kashmiri", "chinar", "paisley", "maenziraat"],
+  "turkish-mehndi-design": ["turkish", "kina", "tulip", "henna night"],
+  "yemeni-mehndi-design": ["yemeni", "naqsh", "geometric", "bridal"],
+  "malaysian-mehndi-design": ["malaysian", "inai", "berinai", "floral"],
 };
 
 // ── Human-readable category display names ────────────────────────────────────
@@ -1326,6 +1410,12 @@ const CATEGORY_DISPLAY: Record<string, string> = {
   "punjabi-mehndi-design": "Punjabi",
   "bengali-mehndi-design": "Bengali",
   "south-indian-mehndi-design": "South Indian",
+  "gujarati-mehndi-design": "Gujarati",
+  "marwari-mehndi-design": "Marwari",
+  "kashmiri-mehndi-design": "Kashmiri",
+  "turkish-mehndi-design": "Turkish",
+  "yemeni-mehndi-design": "Yemeni",
+  "malaysian-mehndi-design": "Malaysian",
 };
 
 // ── Phrase banks for UNIQUE descriptions ─────────────────────────────────────
@@ -1500,6 +1590,12 @@ const COMMONS_CATEGORIES = [
   "punjabi-mehndi-design",
   "bengali-mehndi-design",
   "south-indian-mehndi-design",
+  "gujarati-mehndi-design",
+  "marwari-mehndi-design",
+  "kashmiri-mehndi-design",
+  "turkish-mehndi-design",
+  "yemeni-mehndi-design",
+  "malaysian-mehndi-design",
 ];
 const COMMONS_CREDITS = commonsCredits as { file: string; author: string; license: string; licenseUrl: string; sourceUrl: string }[];
 

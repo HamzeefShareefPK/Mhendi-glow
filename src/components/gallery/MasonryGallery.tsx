@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect } from "react";
+import { useState } from "react";
 import Masonry from "react-masonry-css";
 import { LayoutGrid, Loader2 } from "lucide-react";
 import DesignCard from "./DesignCard";
@@ -32,9 +32,6 @@ export default function MasonryGallery({ designs, title, showFilter = false, ini
   const [active, setActive]       = useState("All");
   const [visible, setVisible]     = useState(initialVisible);
   const [loading, setLoading]     = useState(false);
-  const [isMounted, setIsMounted] = useState(false);
-
-  useEffect(() => { setIsMounted(true); }, []);
 
   const filtered = active === "All"
     ? designs
@@ -93,28 +90,19 @@ export default function MasonryGallery({ designs, title, showFilter = false, ini
         </p>
       )}
 
-      {/* Masonry grid */}
-      {isMounted ? (
-        <Masonry
-          breakpointCols={breakpoints}
-          className="masonry-grid"
-          columnClassName="masonry-col"
-        >
-          {shown.map((design) => (
-            <div key={design.id}>
-              <DesignCard design={design} />
-            </div>
-          ))}
-        </Masonry>
-      ) : (
-        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-4">
-          {shown.map((design) => (
-            <div key={design.id}>
-              <DesignCard design={design} />
-            </div>
-          ))}
-        </div>
-      )}
+      {/* Masonry grid — same layout SSR and client (no post-hydration
+          re-layout / CLS from swapping grid -> masonry after mount) */}
+      <Masonry
+        breakpointCols={breakpoints}
+        className="masonry-grid"
+        columnClassName="masonry-col"
+      >
+        {shown.map((design) => (
+          <div key={design.id}>
+            <DesignCard design={design} />
+          </div>
+        ))}
+      </Masonry>
 
       {/* Empty state */}
       {filtered.length === 0 && (

@@ -362,4 +362,40 @@ export const CATEGORY_FAQS: Record<string, { question: string; answer: string }[
     { question: "When is South Indian bridal mehndi applied?", answer: "Typically during the haldi/manjal ceremony one to two days before the wedding, alongside turmeric rituals, so the stain deepens by the wedding morning." },
     { question: "Do South Indian brides wear alta too?", answer: "Many do — alta on the feet with mehndi on the hands is a classic combination, especially in Tamil and Kerala traditions." },
   ],
+  "gujarati-mehndi-design": [
+    { question: "What makes mehndi look Gujarati?", answer: "Textile motifs: peacocks with dotted tails, mango paisleys, bandhej tie-dye dot fields and mirror-work dots, arranged in repeating borders like bandhani and patola cloth." },
+    { question: "When is Gujarati bridal mehndi applied?", answer: "One to two days before the wedding, after the pithi turmeric ceremony, so the stain peaks on the wedding day." },
+    { question: "What mehndi suits Navratri garba?", answer: "A back-hand peacock, mandala or mango with a wrist band and bold palm, applied two days before the first night so it lasts the nine nights of dancing." },
+    { question: "Do Gujarati brides wear feet mehndi?", answer: "Yes \u2014 the saptapadi seven steps put the bride's feet at the centre of the ritual, so toe caps and ankle bands are planned as carefully as the hands." },
+  ],
+  "marwari-mehndi-design": [
+    { question: "How is Marwari mehndi different from Rajasthani?", answer: "Marwari is the fine-line, figurative end of the Rajasthani family: hair-thin lines, dulha-dulhan portrait panels, lace-fine jaal filling and a ceremonial mehndi function." },
+    { question: "How long does a Marwari bridal set take?", answer: "Four to six hours for hands, forearms and feet, with breaks. Guest designs take fifteen to forty-five minutes." },
+    { question: "What motifs appear in Marwari mehndi?", answer: "Peacocks, paisleys, elephants, parrots, lotus and figurative panels \u2014 baraat processions and palanquins \u2014 filled with fine jaal netting and dotwork." },
+    { question: "Is the groom's name hidden in Marwari bridal mehndi?", answer: "Yes, commonly \u2014 worked into a panel or border for him to find, a playful tradition within the formal design." },
+  ],
+  "kashmiri-mehndi-design": [
+    { question: "What motifs make mehndi look Kashmiri?", answer: "The chinar leaf above all, plus shawl paisleys, almond blossom, saffron crocus and crewel-embroidery florals, spaced like a shawl border." },
+    { question: "What is maenziraat?", answer: "The Kashmiri henna night before the nikah or wedding, when the bride's hands and feet are decorated amid wanwun wedding songs and female relatives." },
+    { question: "How is Kashmiri bridal mehndi different?", answer: "It favours spaced botanical motifs and negative space over wall-to-wall filling, echoing shawl borders and embroidery." },
+    { question: "Does cold weather affect the stain?", answer: "Yes \u2014 apply indoors with warmth nearby, keep paste on longer or overnight, and moisturise with mustard or coconut oil. Colour builds over forty-eight hours." },
+  ],
+  "turkish-mehndi-design": [
+    { question: "What is k\u0131na gecesi?", answer: "The Turkish henna night before the wedding: the bride in a red veil is circled by friends with candles singing Y\u00fcksek Y\u00fcksek Tepelere, then henna is pressed into her palm, often with a gold coin." },
+    { question: "What is the traditional Turkish bridal henna mark?", answer: "A central palm circle with stained fingertips, sometimes with a back-hand circle or wrist band. Modern brides build tulip vines around the circle." },
+    { question: "What motifs read as Turkish?", answer: "Ottoman tulips, carnations, saz leaves and pomegranates from \u0130znik tilework, kilim geometric borders and the nazar evil-eye dot." },
+    { question: "When else is henna applied in Turkey?", answer: "At boys' s\u00fcnnet celebrations, for young men leaving for military service, and before Ramadan and Kurban Bayram\u0131." },
+  ],
+  "yemeni-mehndi-design": [
+    { question: "What is Yemeni naqsh henna?", answer: "Naqsh, meaning engraving, is dense, symmetrical geometric-floral henna built from diamonds, bands, tiny florals and dotwork, matched across both hands and feet like lace jewellery." },
+    { question: "How is Yemeni henna different from Arabic henna?", answer: "Gulf Arabic henna favours flowing floral trails and open space; Yemeni naqsh is denser, more geometric and strictly symmetrical." },
+    { question: "Why is Yemeni henna so dark?", answer: "Quality henna, thick application, long wrapped contact and warmth give deep brown approaching black on palms over forty-eight hours. Instant-black products may contain PPD and must be refused." },
+    { question: "How long does a Yemeni bridal set take?", answer: "Many hours for full matched hands and feet, planned as a ceremony sitting. Guest designs take twenty to forty minutes." },
+  ],
+  "malaysian-mehndi-design": [
+    { question: "What is inai and malam berinai?", answer: "Inai is henna in Malay. Malam berinai is the henna night before a Malay wedding, when the bride's hands and feet are decorated amid family, friends and celebration." },
+    { question: "What motifs read as Malay inai?", answer: "Fine floral vines, solid-stained fingertips, palm medallions, songket diamond lattices and local flowers \u2014 hibiscus, frangipani and jasmine \u2014 in lace-like spacing." },
+    { question: "When else is inai worn in Malaysia?", answer: "Before Hari Raya Aidilfitri and Aidiladha, especially by girls and young women, and at Deepavali in Indian Malaysian families." },
+    { question: "How does tropical heat affect inai?", answer: "Warm skin stains fast but sweat can blur fine lines. Apply in the evening in a cool room, keep hands still, wrap to deepen colour, and avoid water for the first day." },
+  ],
 };

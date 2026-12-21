@@ -4,7 +4,7 @@ import type { Metadata } from "next";
 // index while still allowing crawlers to follow the links on them.
 export const metadata: Metadata = {
   title: "Search Mehndi Designs",
-  description: "Search 1000+ mehndi and henna designs on MehndiDesignPics.",
+  description: "Search 1,600+ mehndi and henna designs on MehndiDesignPics.",
   alternates: { canonical: "https://mehndidesignpics.com/search" },
   robots: { index: false, follow: true },
 };

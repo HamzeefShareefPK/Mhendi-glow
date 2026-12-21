@@ -6,8 +6,8 @@ import { motion } from "framer-motion";
 import { Sparkles, ChevronRight, Star, ArrowDown } from "lucide-react";
 
 const STATS = [
-  { value: "1000+", label: "Designs" },
-  { value: "50+",   label: "Categories" },
+  { value: "1,600+", label: "Designs" },
+  { value: "80+",   label: "Categories" },
   { value: "Free",  label: "Download" },
 ];
 
@@ -26,7 +26,7 @@ export default function HeroSection() {
     >
       {/* Background image */}
       <Image
-        src="https://images.unsplash.com/photo-1674884060571-96a46a9a7a72?w=1600&q=85&fit=crop&crop=entropy"
+        src="https://images.unsplash.com/photo-1674884060571-96a46a9a7a72?w=1200&q=75&fm=webp&fit=crop&crop=entropy"
         alt="Beautiful bridal mehndi design — MehndiDesignPics"
         fill
         priority
@@ -67,13 +67,13 @@ export default function HeroSection() {
             >
               <Sparkles size={11} className="text-henna-400" />
               <span className="text-henna-300 text-[10px] sm:text-[11px] font-bold tracking-[0.12em] uppercase">
-                1000+ Designs · Updated 2026
+                1,600+ Designs · Updated 2026
               </span>
             </motion.div>
 
             {/* Heading */}
             <motion.h1
-              initial={{ opacity: 0, y: 22 }}
+              initial={false}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.1, duration: 0.6 }}
               className="font-serif font-semibold text-white leading-[1.07] mb-4 sm:mb-5 tracking-tight"
@@ -92,7 +92,7 @@ export default function HeroSection() {
 
             {/* Subtext */}
             <motion.p
-              initial={{ opacity: 0 }}
+              initial={false}
               animate={{ opacity: 1 }}
               transition={{ delay: 0.22, duration: 0.55 }}
               className="text-henna-200/70 text-sm sm:text-base lg:text-lg mb-7 sm:mb-9 leading-relaxed"
@@ -178,8 +178,8 @@ export default function HeroSection() {
                   style={{ width: "clamp(120px, 11vw, 160px)", height: "clamp(156px, 14vw, 208px)" }}
                 >
                   <Image
-                    src={`https://images.unsplash.com/photo-${photo}?w=300&q=85&fit=crop&crop=entropy`}
-                    alt="mehndi design preview"
+                    src={`https://images.unsplash.com/photo-${photo}?w=320&q=75&fm=webp&fit=crop&crop=entropy`}
+                    alt={`Mehndi design example ${i + 1} — henna pattern on hands`}
                     fill
                     unoptimized
                     className="object-cover hover:scale-105 transition-transform duration-700"

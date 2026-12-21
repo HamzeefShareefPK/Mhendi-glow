@@ -2,8 +2,8 @@
 
 import Link from "next/link";
 import Image from "next/image";
-import { Instagram, Mail, Heart, ArrowRight } from "lucide-react";
-import { categories } from "@/data";
+import { Mail, Heart, ArrowRight } from "lucide-react";
+import { categories } from "@/data/catalog";
 
 const QUICK_LINKS = [
   { href: "/blog",           label: "Blog" },
@@ -45,14 +45,14 @@ export default function Footer() {
             </Link>
 
             <p className="text-xs sm:text-sm text-henna-500 mb-4 sm:mb-6 leading-relaxed max-w-[240px]">
-              Your daily dose of mehndi inspiration. 1000+ beautiful designs for every occasion — completely free.
+              Your daily dose of mehndi inspiration. 1,600+ beautiful designs for every occasion — completely free.
             </p>
 
             {/* Social icons */}
             <div className="flex items-center gap-2">
               {[
                 {
-                  href: "https://pinterest.com",
+                  href: "https://www.pinterest.com/mehndidesignpics/",
                   label: "Pinterest",
                   icon: (
                     <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor">
@@ -60,7 +60,6 @@ export default function Footer() {
                     </svg>
                   ),
                 },
-                { href: "https://instagram.com",                   label: "Instagram", icon: <Instagram size={13} /> },
                 { href: "mailto:hello@mehndidesignpics.com",        label: "Email",     icon: <Mail size={13} /> },
               ].map((s) => (
                 <a

@@ -20,9 +20,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // submitted in a sitemap. Legal/utility pages use the stable date: they do
   // not change on every deploy, so a fresh lastmod would be a false signal.
   const staticPages: MetadataRoute.Sitemap = [
-    { url: base,                        lastModified: stable, changeFrequency: "daily",   priority: 1.0 },
+    { url: base,                        lastModified: new Date("2026-12-21"), changeFrequency: "daily",   priority: 1.0 },
     { url: `${base}/blog`,              lastModified: latestPostDate, changeFrequency: "daily",   priority: 0.9 },
-    { url: `${base}/categories`,        lastModified: stable, changeFrequency: "weekly",  priority: 0.85 },
+    { url: `${base}/categories`,        lastModified: new Date("2026-12-21"), changeFrequency: "weekly",  priority: 0.85 },
     { url: `${base}/ai-generator`,      lastModified: stable, changeFrequency: "weekly",  priority: 0.8 },
     { url: `${base}/keywords`,          lastModified: stable, changeFrequency: "monthly", priority: 0.65 },
     { url: `${base}/sitemap-page`,      lastModified: stable, changeFrequency: "weekly",  priority: 0.4 },
@@ -37,7 +37,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // ── 2. Category pages (slugs already include -design suffix) ──
   const categoryPages: MetadataRoute.Sitemap = categories.map((c) => ({
     url:             `${base}/${c.slug}`,
-    lastModified:    c.updatedAt ? new Date(c.updatedAt) : stable,
+    lastModified:    c.updatedAt ? new Date(c.updatedAt) : new Date("2026-12-20"), // articles added 2026-12-20
     changeFrequency: "weekly" as const,
     priority:        0.85,
   }));

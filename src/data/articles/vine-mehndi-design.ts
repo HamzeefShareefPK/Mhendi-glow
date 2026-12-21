@@ -138,23 +138,23 @@ export const article: CategoryArticle = {
     },
     {
       label: "Rajasthani Mehndi Design",
-      href: "/designs/rajasthani-mehndi-design",
+      href: "/rajasthani-mehndi-design",
     },
     {
       label: "Arabic Mehndi Style Guide",
-      href: "/designs/arabic-mehndi-design",
+      href: "/arabic-mehndi-design",
     },
     {
       label: "Khafif Mehndi Design",
-      href: "/designs/khafif-mehndi-design",
+      href: "/khafif-mehndi-design",
     },
     {
       label: "Wrist Mehndi Design",
-      href: "/designs/wrist-mehndi-design",
+      href: "/wrist-mehndi-design",
     },
     {
       label: "Floral Mehndi Designs",
-      href: "/designs/floral-mehndi-design",
+      href: "/floral-mehndi-design",
     },
   ],
 };

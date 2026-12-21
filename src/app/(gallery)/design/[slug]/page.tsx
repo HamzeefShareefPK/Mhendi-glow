@@ -7,7 +7,7 @@ import ShareButton from "@/components/gallery/ShareButton";
 import DesignCard      from "@/components/gallery/DesignCard";
 import Breadcrumb      from "@/components/seo/Breadcrumb";
 import JsonLd          from "@/components/seo/JsonLd";
-import { imageObjectSchema, breadcrumbSchema } from "@/lib/seo";
+import { imageObjectSchema } from "@/lib/seo";
 import { designs, categories } from "@/data";
 import { getAllDesigns } from "@/data/generator";
 import RelatedCategories from "@/components/seo/RelatedCategories";
@@ -114,11 +114,14 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const d = allDesigns.find((x) => x.slug === params.slug);
   if (!d) return {};
-  const catDisplay = d.category.replace(/-mehndi$/, "").replace(/-/g, " ");
+  const catDisplay = (categories.find((c) => c.slug === d.category)?.name ?? d.category.replace(/-mehndi-design$/, "").replace(/-/g, " ")).toLowerCase();
+  const metaDesc = d.description.length > 150
+    ? `${d.description.slice(0, 147).replace(/\s+\S*$/, "")}…`
+    : d.description;
   const pageTitle = displayTitleBySlug.get(d.slug) ?? `${d.title} — Free Download`;
   return {
     title: pageTitle,
-    description: `${d.description} Download this beautiful ${catDisplay} mehndi design for free. Part of our ${catDisplay} mehndi collection 2026.`,
+    description: `${metaDesc} Free ${catDisplay} mehndi design download.`,
     keywords: [
       ...d.tags,
       d.category.replace(/-/g, " "),
@@ -129,14 +132,17 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     alternates: { canonical: `https://mehndidesignpics.com/design/${d.slug}` },
     openGraph: {
       title: d.title,
-      description: d.description,
+      description: metaDesc,
+      url: `https://mehndidesignpics.com/design/${d.slug}`,
+      siteName: "MehndiDesignPics",
+      locale: "en_US",
       images: [{ url: d.image, alt: d.alt }],
       type: "article",
     },
     twitter: {
       card: "summary_large_image",
       title: d.title,
-      description: d.description,
+      description: metaDesc,
       images: [d.image],
     },
   };
@@ -156,7 +162,7 @@ export default function DesignPage({ params }: Props) {
     .filter((d) => d.id !== design.id && d.tags.some((t) => design.tags.includes(t)))
     .slice(0, 4);
 
-  const catName = design.category.replace("-mehndi", "").replace(/-/g, " ");
+  const catName = categories.find((c) => c.slug === design.category)?.name ?? design.category.replace(/-mehndi-design$/, "").replace(/-/g, " ");
 
   // Curated designs (hand-written entries, numeric ids) carry real dates.
   // Generated designs only have a batch constant — asserting it as a
@@ -199,7 +205,7 @@ export default function DesignPage({ params }: Props) {
 
   return (
     <>
-      {/* Structured Data — ImageObject + BreadcrumbList */}
+      {/* Structured Data — ImageObject (breadcrumb schema comes from Breadcrumb component) */}
       <JsonLd data={[
         imageObjectSchema({
           name:        design.title,
@@ -209,12 +215,8 @@ export default function DesignPage({ params }: Props) {
           category:    design.category,
           tags:        design.tags,
           publishedAt: isCurated ? design.createdAt : undefined,
+          credit: design.imageCredit,
         }),
-        breadcrumbSchema([
-          { name: "Home", url: "/" },
-          { name: `${catName.split(" ").map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(" ")} Mehndi`, url: `/${design.category}` },
-          { name: design.title, url: `/design/${design.slug}` },
-        ]),
       ]} />
 
       <div className="max-w-5xl mx-auto px-4 sm:px-6 py-6 sm:py-8">
@@ -234,11 +236,11 @@ export default function DesignPage({ params }: Props) {
               alt={design.alt}   // Keyword-rich alt text
               width={600}
               height={750}
+              sizes="(max-width: 1024px) 100vw, 600px"
               className="w-full h-auto object-cover"
               priority
               itemProp="image"
             />
-            <figcaption className="sr-only">{design.alt}</figcaption>
           </figure>
 
           {/* Info — semantic article */}
@@ -457,6 +459,7 @@ export default function DesignPage({ params }: Props) {
       {/* Category FAQs — this design's style, answered (real category content) */}
       {catFaqs.length > 0 && (
         <FAQSection
+          schema={false}
           faqs={catFaqs}
           title={`${category?.name ?? catName} Mehndi FAQs`}
         />

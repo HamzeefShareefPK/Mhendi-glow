@@ -5,13 +5,14 @@ import MasonryGallery  from "@/components/gallery/MasonryGallery";
 import FAQSection      from "@/components/seo/FAQSection";
 import Breadcrumb      from "@/components/seo/Breadcrumb";
 import JsonLd          from "@/components/seo/JsonLd";
-import { collectionPageSchema, breadcrumbSchema } from "@/lib/seo";
+import { collectionPageSchema } from "@/lib/seo";
 import { categories } from "@/data";
 import { generateCategoryDesigns } from "@/data/generator";
 import { getCategoryArticle } from "@/data/categoryContent";
 import { CATEGORY_FAQS } from "@/data/categoryFaqs";
 import CategoryArticle from "@/components/category/CategoryArticle";
 import RelatedCategories from "@/components/seo/RelatedCategories";
+import RelatedArticles from "@/components/seo/RelatedArticles";
 
 interface Props {
   params: { category: string };
@@ -25,7 +26,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const cat = categories.find((c) => c.slug === params.category);
   if (!cat) return {};
   return {
-    title: `${cat.name} Mehndi Designs 2026 — ${cat.count}+ Beautiful Patterns`,
+    title: `${cat.name} Mehndi Designs 2026 — Beautiful Patterns`,
     description: `Discover ${cat.count}+ beautiful ${cat.name} mehndi designs for 2026. ${cat.description}. Free download available.`,
     keywords: [
       cat.keyword,
@@ -81,10 +82,6 @@ export default function CategoryPage({ params }: Props) {
           imageUrl: cat.image,
           count: cat.count,
         }),
-        breadcrumbSchema([
-          { name: "Home", url: "/" },
-          { name: `${cat.name} Mehndi Designs`, url: `/${params.category}` },
-        ]),
       ]} />
 
       <div>
@@ -94,6 +91,7 @@ export default function CategoryPage({ params }: Props) {
             src={cat.image}
             alt={`${cat.name} mehndi designs 2026 collection`}
             fill
+            sizes="100vw"
             className="object-cover"
             priority
           />
@@ -161,6 +159,7 @@ export default function CategoryPage({ params }: Props) {
 
         {/* Gallery */}
         <MasonryGallery
+          title={`${cat.name} Mehndi Design Gallery`}
           designs={catDesigns}
           showFilter={false}
           initialVisible={designCount}
@@ -174,7 +173,8 @@ export default function CategoryPage({ params }: Props) {
           />
         )}
 
-        {/* Related styles — internal linking */}
+        {/* Related guides + styles — internal linking */}
+        <RelatedArticles category={params.category} />
         <RelatedCategories currentSlug={params.category} />
       </div>
     </>

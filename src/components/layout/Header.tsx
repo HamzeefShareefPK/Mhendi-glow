@@ -4,8 +4,8 @@ import { useState, useEffect, useRef } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { useTheme } from "next-themes";
-import { Search, Sun, Moon, Menu, X, Sparkles, ChevronDown, Instagram } from "lucide-react";
-import { categories } from "@/data";
+import { Search, Sun, Moon, Menu, X, Sparkles, ChevronDown } from "lucide-react";
+import { categories } from "@/data/catalog";
 
 /* ── Mega-menu groups (like a grouped categories mega-menu) ── */
 const CATEGORY_GROUPS: { title: string; slugs: string[] }[] = [
@@ -133,7 +133,6 @@ export default function Header() {
                 height={100}
                 style={{ height: "clamp(44px, 6.5vw, 76px)", width: "auto" }}
                 className="object-contain transition-opacity duration-300 group-hover:opacity-80"
-                priority
                 unoptimized
               />
             </Link>
@@ -315,15 +314,11 @@ export default function Header() {
 
               {/* Social links — large desktop only */}
               <div className="hidden lg:flex items-center gap-0.5 ml-1 pl-2.5 border-l border-henna-200/70 dark:border-henna-700/70">
-                <a href="https://pinterest.com" target="_blank" rel="noopener noreferrer" aria-label="Pinterest"
+                <a href="https://www.pinterest.com/mehndidesignpics/" target="_blank" rel="noopener noreferrer" aria-label="Pinterest"
                   className="p-2 rounded-full text-henna-500 dark:text-henna-400 hover:text-henna-600 hover:bg-henna-100 dark:hover:bg-henna-800 transition-all">
                   <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor">
                     <path d="M12 0C5.373 0 0 5.373 0 12c0 5.084 3.163 9.426 7.627 11.174-.105-.949-.2-2.405.042-3.441.218-.937 1.407-5.965 1.407-5.965s-.359-.719-.359-1.782c0-1.668.967-2.914 2.171-2.914 1.023 0 1.518.769 1.518 1.69 0 1.029-.655 2.568-.994 3.995-.283 1.194.599 2.169 1.777 2.169 2.133 0 3.772-2.249 3.772-5.495 0-2.873-2.064-4.882-5.012-4.882-3.414 0-5.418 2.561-5.418 5.207 0 1.031.397 2.138.893 2.738a.36.36 0 0 1 .083.345l-.333 1.36c-.053.22-.174.267-.402.161-1.499-.698-2.436-2.889-2.436-4.649 0-3.785 2.75-7.262 7.929-7.262 4.163 0 7.398 2.967 7.398 6.931 0 4.136-2.607 7.464-6.227 7.464-1.216 0-2.359-.632-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146C9.57 23.812 10.763 24 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0z"/>
                   </svg>
-                </a>
-                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"
-                  className="p-2 rounded-full text-henna-500 dark:text-henna-400 hover:text-henna-600 hover:bg-henna-100 dark:hover:bg-henna-800 transition-all">
-                  <Instagram size={13} />
                 </a>
               </div>
 
@@ -447,7 +442,7 @@ export default function Header() {
           <div className="pt-3 pb-4">
             <div className="flex items-center gap-2 px-1">
               <a
-                href="https://pinterest.com"
+                href="https://www.pinterest.com/mehndidesignpics/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex-1 flex items-center justify-center gap-1.5 py-2.5 rounded-xl border border-henna-200 dark:border-henna-700/60 text-henna-500 text-xs font-semibold hover:bg-henna-50 dark:hover:bg-henna-800/40 transition-all"
@@ -456,15 +451,6 @@ export default function Header() {
                   <path d="M12 0C5.373 0 0 5.373 0 12c0 5.084 3.163 9.426 7.627 11.174-.105-.949-.2-2.405.042-3.441.218-.937 1.407-5.965 1.407-5.965s-.359-.719-.359-1.782c0-1.668.967-2.914 2.171-2.914 1.023 0 1.518.769 1.518 1.69 0 1.029-.655 2.568-.994 3.995-.283 1.194.599 2.169 1.777 2.169 2.133 0 3.772-2.249 3.772-5.495 0-2.873-2.064-4.882-5.012-4.882-3.414 0-5.418 2.561-5.418 5.207 0 1.031.397 2.138.893 2.738a.36.36 0 0 1 .083.345l-.333 1.36c-.053.22-.174.267-.402.161-1.499-.698-2.436-2.889-2.436-4.649 0-3.785 2.75-7.262 7.929-7.262 4.163 0 7.398 2.967 7.398 6.931 0 4.136-2.607 7.464-6.227 7.464-1.216 0-2.359-.632-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146C9.57 23.812 10.763 24 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0z"/>
                 </svg>
                 Pinterest
-              </a>
-              <a
-                href="https://instagram.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex-1 flex items-center justify-center gap-1.5 py-2.5 rounded-xl border border-henna-200 dark:border-henna-700/60 text-henna-500 text-xs font-semibold hover:bg-henna-50 dark:hover:bg-henna-800/40 transition-all"
-              >
-                <Instagram size={11} />
-                Instagram
               </a>
             </div>
           </div>

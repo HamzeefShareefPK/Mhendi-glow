@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
-import { categories } from "@/data";
+import { categories } from "@/data/catalog";
 import { CATEGORY_RELATIONS } from "@/data/categoryContent";
 
 // Internal-linking module: surfaces sibling mehndi styles as crawlable links.
