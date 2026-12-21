@@ -9,11 +9,13 @@ import type { BlogPost } from "@/types";
 export default function RelatedArticles({
   post,
   category,
+  seed,
   heading = "Related Mehndi Guides & Articles",
   limit = 3,
 }: {
   post?: BlogPost;
   category?: string;
+  seed?: string;
   heading?: string;
   limit?: number;
 }) {
@@ -23,13 +25,30 @@ export default function RelatedArticles({
     picks = getRelatedPosts(post, blogPosts, limit);
   } else if (category) {
     const stem = category.toLowerCase().replace(/-mehndi-design$/, "").replace(/-/g, " ");
-    const matches = blogPosts.filter(
-      (p) =>
-        p.category.toLowerCase().includes(stem) ||
-        stem.includes(p.category.toLowerCase()) ||
-        (p.tags ?? []).some((t) => t.toLowerCase().includes(stem) || stem.includes(t.toLowerCase())),
+    const words = stem.split(" ").filter((w) => w.length > 2);
+    const scored = blogPosts
+      .map((p) => {
+        const hay = `${p.title} ${p.excerpt} ${p.category} ${(p.tags ?? []).join(" ")}`.toLowerCase();
+        let score = 0;
+        if (hay.includes(stem)) score += 10;
+        for (const w of words) if (hay.includes(w)) score += 3;
+        return { p, score };
+      })
+      .filter((s) => s.score > 0)
+      .sort((a, b) => b.score - a.score)
+      .map((s) => s.p);
+    const evergreen = blogPosts.filter((p) =>
+      /tips|safety|guide|how to|aftercare|darker/i.test(`${p.category} ${p.title}`),
     );
-    picks = (matches.length ? matches : blogPosts).slice(0, limit);
+    const ranked = [...scored, ...evergreen.filter((p) => !scored.some((s) => s.id === p.id))];
+    if (ranked.length) {
+      const pool = ranked.slice(0, Math.max(limit, 9));
+      const key = seed ?? category;
+      let h = 0;
+      for (let i = 0; i < key.length; i++) h = (h * 31 + key.charCodeAt(i)) >>> 0;
+      const off = pool.length > limit ? h % pool.length : 0;
+      picks = Array.from({ length: Math.min(limit, pool.length) }, (_, i) => pool[(off + i) % pool.length]);
+    }
   } else {
     picks = blogPosts.slice(0, limit);
   }

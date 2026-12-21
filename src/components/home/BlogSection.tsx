@@ -4,7 +4,7 @@ import BlogCard from "@/components/blog/BlogCard";
 import { blogPosts } from "@/data";
 
 export default function BlogSection() {
-  const latest = blogPosts.slice(0, 3);
+  const latest = [...blogPosts].sort((a, b) => b.publishedAt.localeCompare(a.publishedAt)).slice(0, 3);
 
   return (
     <section className="py-12 sm:py-16 px-4 sm:px-6 max-w-7xl mx-auto">

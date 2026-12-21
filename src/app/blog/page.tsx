@@ -39,7 +39,7 @@ export default function BlogPage() {
           Rendering all 111 cards made this page ~976 KB of HTML. */}
       <h2 className="sr-only">Latest mehndi articles</h2>
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-        {blogPosts.slice(0, 24).map((post) => (
+        {[...blogPosts].sort((a, b) => b.publishedAt.localeCompare(a.publishedAt)).slice(0, 24).map((post) => (
           <BlogCard key={post.id} post={post} />
         ))}
       </div>

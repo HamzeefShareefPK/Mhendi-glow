@@ -14,7 +14,6 @@ import RelatedCategories from "@/components/seo/RelatedCategories";
 import RelatedArticles from "@/components/seo/RelatedArticles";
 import FAQSection from "@/components/seo/FAQSection";
 import { getCategoryArticle } from "@/data/categoryContent";
-import { CATEGORY_FAQS } from "@/data/categoryFaqs";
 
 // Map a design tag to the most relevant category page (crawlable internal link),
 // falling back to search when no category matches.
@@ -198,7 +197,7 @@ export default function DesignPage({ params }: Props) {
   // This category's own FAQs (in-depth article FAQs where they exist, else
   // the hand-written category set) — real content shared with the category
   // page, shown on its design pages as supporting information.
-  const catFaqs = (getCategoryArticle(design.category)?.faqs ?? CATEGORY_FAQS[design.category] ?? []).slice(0, 3);
+  const catFaqs = (getCategoryArticle(design.category)?.faqs ?? []).slice(0, 3);
 
   return (
     <>
@@ -457,7 +456,7 @@ export default function DesignPage({ params }: Props) {
       )}
 
       {/* Related guides + sibling styles — internal linking */}
-      <RelatedArticles category={design.category} />
+      <RelatedArticles category={design.category} seed={design.slug} />
       <RelatedCategories currentSlug={design.category} />
     </>
   );

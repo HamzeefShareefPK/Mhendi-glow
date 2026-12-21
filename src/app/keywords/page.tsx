@@ -14,7 +14,7 @@ export const metadata: Metadata = buildMetadata({
 const KEYWORDS = [
   // Bridal
   { label: "Bridal Mehndi Designs",       href: "/bridal-mehndi-design",      color: "bg-rose-100 text-rose-700 border-rose-200 hover:bg-rose-200",      group: "Bridal" },
-  { label: "Dulhan Mehndi",               href: "/bridal-mehndi-design",      color: "bg-rose-100 text-rose-700 border-rose-200 hover:bg-rose-200",      group: "Bridal" },
+  { label: "Dulhan Mehndi",               href: "/dulhan-mehndi-design",      color: "bg-rose-100 text-rose-700 border-rose-200 hover:bg-rose-200",      group: "Bridal" },
   { label: "Wedding Mehndi",              href: "/bridal-mehndi-design",      color: "bg-rose-100 text-rose-700 border-rose-200 hover:bg-rose-200",      group: "Bridal" },
   { label: "Heavy Bridal Mehndi",         href: "/bridal-mehndi-design",      color: "bg-rose-100 text-rose-700 border-rose-200 hover:bg-rose-200",      group: "Bridal" },
   { label: "Full Hand Bridal Mehndi",     href: "/bridal-mehndi-design",      color: "bg-rose-100 text-rose-700 border-rose-200 hover:bg-rose-200",      group: "Bridal" },
@@ -37,16 +37,16 @@ const KEYWORDS = [
   { label: "Single Finger Mehndi",        href: "/finger-mehndi-design",      color: "bg-purple-100 text-purple-700 border-purple-200 hover:bg-purple-200", group: "Finger" },
   // Feet
   { label: "Feet Mehndi Designs",         href: "/feet-mehndi-design",        color: "bg-pink-100 text-pink-700 border-pink-200 hover:bg-pink-200",       group: "Feet" },
-  { label: "Ankle Mehndi Design",         href: "/feet-mehndi-design",        color: "bg-pink-100 text-pink-700 border-pink-200 hover:bg-pink-200",       group: "Feet" },
+  { label: "Ankle Mehndi Design",         href: "/ankle-mehndi-design",        color: "bg-pink-100 text-pink-700 border-pink-200 hover:bg-pink-200",       group: "Feet" },
   { label: "Bridal Feet Mehndi",          href: "/feet-mehndi-design",        color: "bg-pink-100 text-pink-700 border-pink-200 hover:bg-pink-200",       group: "Feet" },
   // Minimal
-  { label: "Simple Mehndi Designs",       href: "/minimal-mehndi-design",     color: "bg-sky-100 text-sky-700 border-sky-200 hover:bg-sky-200",           group: "Minimal" },
+  { label: "Simple Mehndi Designs",       href: "/simple-mehndi-design",     color: "bg-sky-100 text-sky-700 border-sky-200 hover:bg-sky-200",           group: "Minimal" },
   { label: "Minimal Mehndi",              href: "/minimal-mehndi-design",     color: "bg-sky-100 text-sky-700 border-sky-200 hover:bg-sky-200",           group: "Minimal" },
-  { label: "Easy Mehndi Designs",         href: "/minimal-mehndi-design",     color: "bg-sky-100 text-sky-700 border-sky-200 hover:bg-sky-200",           group: "Minimal" },
+  { label: "Easy Mehndi Designs",         href: "/easy-mehndi-design",     color: "bg-sky-100 text-sky-700 border-sky-200 hover:bg-sky-200",           group: "Minimal" },
   { label: "Office Mehndi Design",        href: "/minimal-mehndi-design",     color: "bg-sky-100 text-sky-700 border-sky-200 hover:bg-sky-200",           group: "Minimal" },
   // Indian
   { label: "Indian Mehndi Designs",       href: "/indian-mehndi-design",      color: "bg-orange-100 text-orange-700 border-orange-200 hover:bg-orange-200", group: "Indian" },
-  { label: "Rajasthani Mehndi",           href: "/indian-mehndi-design",      color: "bg-orange-100 text-orange-700 border-orange-200 hover:bg-orange-200", group: "Indian" },
+  { label: "Rajasthani Mehndi",           href: "/rajasthani-mehndi-design",      color: "bg-orange-100 text-orange-700 border-orange-200 hover:bg-orange-200", group: "Indian" },
   { label: "Traditional Indian Henna",    href: "/indian-mehndi-design",      color: "bg-orange-100 text-orange-700 border-orange-200 hover:bg-orange-200", group: "Indian" },
   // Back Hand
   { label: "Back Hand Mehndi",            href: "/back-hand-mehndi-design",   color: "bg-teal-100 text-teal-700 border-teal-200 hover:bg-teal-200",       group: "Back Hand" },

@@ -9,7 +9,6 @@ import { buildMetadata, collectionPageSchema } from "@/lib/seo";
 import { categories } from "@/data";
 import { generateCategoryDesigns } from "@/data/generator";
 import { getCategoryArticle } from "@/data/categoryContent";
-import { CATEGORY_FAQS } from "@/data/categoryFaqs";
 import CategoryArticle from "@/components/category/CategoryArticle";
 import RelatedCategories from "@/components/seo/RelatedCategories";
 import RelatedArticles from "@/components/seo/RelatedArticles";
@@ -63,7 +62,7 @@ export default function CategoryPage({ params }: Props) {
   const catDesigns = generateCategoryDesigns(params.category, designCount);
   const article = getCategoryArticle(params.category);
   // Prefer the in-depth article's FAQs; fall back to the legacy per-category set.
-  const faqs = article?.faqs ?? CATEGORY_FAQS[params.category] ?? [];
+  const faqs = article?.faqs ?? [];
 
   return (
     <>
