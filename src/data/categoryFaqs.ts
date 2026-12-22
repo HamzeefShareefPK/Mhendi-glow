@@ -434,4 +434,40 @@ export const CATEGORY_FAQS: Record<string, { question: string; answer: string }[
     { question: "What motifs suit Egyptian mehndi?", answer: "Lotus and papyrus flowers, geometric bands, dots and floral vines, from pharaonic art to modern Cairo bridal fashion." },
     { question: "How long does Egyptian bridal henna take?", answer: "Two to four hours for a full bridal set; guest designs at the henna night take fifteen to thirty minutes." },
   ],
+  "bangladeshi-mehndi-design": [
+    { question: "What is Gaye Holud mehndi?", answer: "Gaye Holud is the turmeric ceremony before a Bangladeshi wedding; mehndi is often applied around it or at a mehndi evening, with floral and alpana-inspired patterns." },
+    { question: "What motifs suit Bangladeshi mehndi?", answer: "Shapla water-lily, lotus, alpana curves, nakshi kantha running stitches and floral vines." },
+    { question: "When else is mehndi worn in Bangladesh?", answer: "Before Eid, on Chand Raat, and around Pahela Baishakh celebrations, usually in smaller floral designs." },
+    { question: "How long does a Bangladeshi bridal set take?", answer: "Two to four hours for full hands and feet; guest designs take fifteen to thirty minutes." },
+  ],
+  "sri-lankan-mehndi-design": [
+    { question: "What is maruthani in Sri Lanka?", answer: "Maruthani is henna, applied at a henna night before Tamil Hindu and Muslim weddings in Sri Lanka, decorating the bride's hands and feet." },
+    { question: "Is henna part of a Kandyan wedding?", answer: "Henna is not a central part of the traditional Kandyan Sinhala Buddhist poruwa ceremony; some modern brides borrow it, but it comes from Tamil and Muslim traditions." },
+    { question: "What motifs suit Sri Lankan mehndi?", answer: "Lotus, peacock, mango, jasmine and floral vines." },
+    { question: "When else is maruthani worn?", answer: "Around Pongal, Deepavali and Eid in the communities that celebrate them, usually in smaller designs." },
+  ],
+  "maharashtrian-mehndi-design": [
+    { question: "When is mehndi applied in a Marathi wedding?", answer: "Usually around the halad ceremony a day or two before the wedding, so the stain deepens for the main day." },
+    { question: "What motifs read as Maharashtrian?", answer: "Kairi mango, lotus, peacock and Paithani sari border patterns." },
+    { question: "When else is mehndi worn in Maharashtra?", answer: "For Mangala Gaur, Vat Purnima and Ganesh Chaturthi, in lighter floral designs." },
+    { question: "Do grooms wear mehndi in Maharashtra?", answer: "Some families apply a small design or palm mark for the groom; practice varies by family." },
+  ],
+  "tamil-mehndi-design": [
+    { question: "What is marudhani?", answer: "Marudhani is henna in Tamil tradition, historically applied as ground leaf paste to fingertips and palms, and today also as cone-drawn mehndi designs." },
+    { question: "What motifs suit Tamil mehndi?", answer: "Kolam dot-grid geometry, temple-step borders, mango paisley and lotus." },
+    { question: "When is marudhani worn besides weddings?", answer: "Around Pongal and during Aadi month observances, often as fingertip and palm staining." },
+    { question: "How long does a Tamil bridal set take?", answer: "Two to four hours for full hands and feet; simple marudhani fingertip staining is much quicker." },
+  ],
+  "afghan-mehndi-design": [
+    { question: "What is shab-e henna?", answer: "The henna night before the nikah, when the bride's hands and feet are decorated among women relatives and friends with music and celebration." },
+    { question: "What does Afghan henna look like?", answer: "Dense floral and geometric patterning, often covering both sides of the hands and the feet for brides." },
+    { question: "Does Afghan henna vary by region?", answer: "Yes \u2014 Pashtun, Tajik, Hazara, Uzbek and other communities have their own emphases, and family practice varies." },
+    { question: "When else is henna worn in Afghanistan?", answer: "Before Eid and around Nowruz, usually in smaller designs than the bridal set." },
+  ],
+  "iranian-mehndi-design": [
+    { question: "What is hanabandan?", answer: "The Iranian henna ceremony before a wedding, when the bride's hands and feet are decorated amid family celebration." },
+    { question: "Where is henna strongest in Iran?", answer: "In the south \u2014 Hormozgan, Bushehr and Khuzestan \u2014 where bandari henna traditions are especially rich; it is not uniform nationwide." },
+    { question: "What motifs suit Iranian henna?", answer: "Boteh paisley, Persian floral vines, bandari geometric bands and medallions." },
+    { question: "When else is henna worn in Iran?", answer: "Around Nowruz and Eid, particularly in southern provinces, in smaller designs." },
+  ],
 };

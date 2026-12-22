@@ -96,7 +96,7 @@ export default function HeroSection() {
               transition={{ delay: 0.22, duration: 0.55 }}
               className="text-henna-200/70 text-sm sm:text-base lg:text-lg mb-7 sm:mb-9 leading-relaxed"
             >
-              Bridal · Arabic · Pakistani · Eid · Minimal
+              Bridal · Arabic · Simple · Front Hand · Back Hand · Eid
               <span className="block mt-0.5 text-henna-300/50 text-xs sm:text-sm">Free to download — updated daily</span>
             </motion.p>
 

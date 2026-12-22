@@ -335,6 +335,12 @@ const CATEGORY_START: Record<string, number> = {
   "nepali-mehndi-design": 0,
   "indonesian-mehndi-design": 0,
   "egyptian-mehndi-design": 0,
+  "bangladeshi-mehndi-design": 0,
+  "sri-lankan-mehndi-design": 0,
+  "maharashtrian-mehndi-design": 0,
+  "tamil-mehndi-design": 0,
+  "afghan-mehndi-design": 0,
+  "iranian-mehndi-design": 0,
 };
 
 // ── Titles per category (20 unique titles) ───────────────────────────────────
@@ -1322,6 +1328,78 @@ const CATEGORY_TITLES: Record<string, string[]> = {
     "Egyptian Eid Mehndi","Egyptian Vine Mehndi",
     "Egyptian Mandala Mehndi","Traditional Egyptian Henna",
   ],
+  "bangladeshi-mehndi-design": [
+    "Bangladeshi Bridal Mehndi","Bangladeshi Back Hand Mehndi",
+    "Bangladeshi Front Hand Mehndi","Bangladeshi Gaye Holud Mehndi",
+    "Bangladeshi Alpana Mehndi Design","Bangladeshi Shapla Lotus Mehndi",
+    "Bangladeshi Nakshi Kantha Mehndi","Bangladeshi Full Hand Mehndi",
+    "Bangladeshi Half Hand Mehndi","Bangladeshi Finger Mehndi",
+    "Bangladeshi Wrist Mehndi","Bangladeshi Feet Mehndi",
+    "Bangladeshi Floral Mehndi","Bangladeshi Vine Mehndi",
+    "Bangladeshi Mandala Mehndi","Bangladeshi Wedding Mehndi",
+    "Bangladeshi Guest Mehndi Design","Bangladeshi Eid Mehndi",
+    "Bangladeshi Arabic Mehndi","Traditional Bangladeshi Mehndi",
+  ],
+  "sri-lankan-mehndi-design": [
+    "Sri Lankan Bridal Mehndi","Sri Lankan Maruthani Mehndi Design",
+    "Sri Lankan Back Hand Mehndi","Sri Lankan Front Hand Mehndi",
+    "Sri Lankan Lotus Mehndi","Sri Lankan Peacock Mehndi",
+    "Sri Lankan Mango Motif Mehndi","Sri Lankan Full Hand Mehndi",
+    "Sri Lankan Half Hand Mehndi","Sri Lankan Finger Mehndi",
+    "Sri Lankan Wrist Mehndi","Sri Lankan Feet Mehndi",
+    "Sri Lankan Floral Mehndi","Sri Lankan Vine Mehndi",
+    "Sri Lankan Mandala Mehndi","Sri Lankan Wedding Mehndi",
+    "Sri Lankan Guest Mehndi Design","Sri Lankan Eid Mehndi",
+    "Sri Lankan Jasmine Mehndi","Traditional Sri Lankan Mehndi",
+  ],
+  "maharashtrian-mehndi-design": [
+    "Maharashtrian Bridal Mehndi","Maharashtrian Back Hand Mehndi",
+    "Maharashtrian Front Hand Mehndi","Maharashtrian Halad Mehndi Design",
+    "Maharashtrian Kairi Mango Mehndi","Maharashtrian Lotus Mehndi",
+    "Maharashtrian Paithani Border Mehndi","Maharashtrian Peacock Mehndi",
+    "Maharashtrian Full Hand Mehndi","Maharashtrian Half Hand Mehndi",
+    "Maharashtrian Finger Mehndi","Maharashtrian Wrist Mehndi",
+    "Maharashtrian Feet Mehndi","Maharashtrian Floral Mehndi",
+    "Maharashtrian Vine Mehndi","Maharashtrian Mandala Mehndi",
+    "Maharashtrian Wedding Mehndi","Maharashtrian Guest Mehndi Design",
+    "Maharashtrian Ganesh Chaturthi Mehndi","Traditional Maharashtrian Mehndi",
+  ],
+  "tamil-mehndi-design": [
+    "Tamil Bridal Mehndi","Tamil Marudhani Mehndi Design",
+    "Tamil Back Hand Mehndi","Tamil Front Hand Mehndi",
+    "Tamil Kolam Mehndi Design","Tamil Temple Border Mehndi",
+    "Tamil Mango Paisley Mehndi","Tamil Full Hand Mehndi",
+    "Tamil Half Hand Mehndi","Tamil Finger Mehndi",
+    "Tamil Wrist Mehndi","Tamil Feet Mehndi",
+    "Tamil Floral Mehndi","Tamil Vine Mehndi",
+    "Tamil Mandala Mehndi","Tamil Wedding Mehndi",
+    "Tamil Guest Mehndi Design","Tamil Pongal Mehndi",
+    "Tamil Lotus Mehndi","Traditional Tamil Mehndi",
+  ],
+  "afghan-mehndi-design": [
+    "Afghan Bridal Henna Design","Afghan Shab-e Henna Mehndi",
+    "Afghan Back Hand Mehndi","Afghan Front Hand Mehndi",
+    "Afghan Geometric Mehndi","Afghan Floral Mehndi",
+    "Afghan Full Hand Mehndi","Afghan Half Hand Mehndi",
+    "Afghan Finger Mehndi","Afghan Wrist Mehndi",
+    "Afghan Feet Mehndi","Afghan Vine Mehndi",
+    "Afghan Mandala Mehndi","Afghan Wedding Mehndi",
+    "Afghan Guest Mehndi Design","Afghan Eid Mehndi",
+    "Afghan Nowruz Mehndi","Afghan Arabic Mehndi",
+    "Afghan Nikah Mehndi Design","Traditional Afghan Henna",
+  ],
+  "iranian-mehndi-design": [
+    "Iranian Bridal Henna Design","Iranian Hanabandan Mehndi",
+    "Iranian Back Hand Mehndi","Iranian Front Hand Mehndi",
+    "Iranian Bandari Henna Design","Iranian Boteh Paisley Mehndi",
+    "Iranian Floral Mehndi","Iranian Full Hand Mehndi",
+    "Iranian Half Hand Mehndi","Iranian Finger Mehndi",
+    "Iranian Wrist Mehndi","Iranian Feet Mehndi",
+    "Iranian Vine Mehndi","Iranian Mandala Mehndi",
+    "Iranian Wedding Mehndi","Iranian Guest Mehndi Design",
+    "Iranian Eid Mehndi","Iranian Nowruz Mehndi",
+    "Persian Mehndi Design","Traditional Iranian Henna",
+  ],
 };
 
 const TAGS: Record<string, string[]> = {
@@ -1422,6 +1500,12 @@ const TAGS: Record<string, string[]> = {
   "nepali-mehndi-design": ["nepali", "shrawan", "teej", "bridal"],
   "indonesian-mehndi-design": ["indonesian", "inai", "batik", "berinai"],
   "egyptian-mehndi-design": ["egyptian", "henna night", "nubian", "lotus"],
+  "bangladeshi-mehndi-design": ["bangladeshi", "gaye holud", "alpana", "eid"],
+  "sri-lankan-mehndi-design": ["sri lankan", "maruthani", "lotus", "bridal"],
+  "maharashtrian-mehndi-design": ["maharashtrian", "marathi", "halad", "bridal"],
+  "tamil-mehndi-design": ["tamil", "marudhani", "kolam", "bridal"],
+  "afghan-mehndi-design": ["afghan", "henna night", "geometric", "bridal"],
+  "iranian-mehndi-design": ["iranian", "hanabandan", "bandari", "paisley"],
 };
 
 // ── Human-readable category display names ────────────────────────────────────
@@ -1506,6 +1590,12 @@ const CATEGORY_DISPLAY: Record<string, string> = {
   "nepali-mehndi-design": "Nepali",
   "indonesian-mehndi-design": "Indonesian",
   "egyptian-mehndi-design": "Egyptian",
+  "bangladeshi-mehndi-design": "Bangladeshi",
+  "sri-lankan-mehndi-design": "Sri Lankan",
+  "maharashtrian-mehndi-design": "Maharashtrian",
+  "tamil-mehndi-design": "Tamil",
+  "afghan-mehndi-design": "Afghan",
+  "iranian-mehndi-design": "Iranian",
 };
 
 // ── Phrase banks for UNIQUE descriptions ─────────────────────────────────────
@@ -1692,6 +1782,12 @@ const COMMONS_CATEGORIES = [
   "nepali-mehndi-design",
   "indonesian-mehndi-design",
   "egyptian-mehndi-design",
+  "bangladeshi-mehndi-design",
+  "sri-lankan-mehndi-design",
+  "maharashtrian-mehndi-design",
+  "tamil-mehndi-design",
+  "afghan-mehndi-design",
+  "iranian-mehndi-design",
 ];
 const COMMONS_CREDITS = commonsCredits as { file: string; author: string; license: string; licenseUrl: string; sourceUrl: string }[];
 

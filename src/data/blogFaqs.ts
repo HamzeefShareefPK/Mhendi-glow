@@ -1697,4 +1697,26 @@ export const blogFaqs: Record<string, BlogFaq[]> = {
     { "question": "Should men choose henna or jagua?", "answer": "Natural henna gives the warm red-brown stain fitting weddings and festivals, while jagua develops blue-black and closely resembles a healed tattoo, making it ideal for tattoo trials and contemporary graphic looks. Both last roughly one to two weeks and need patch tests, and so-called black henna should always be refused." },
     { "question": "How long does men's mehndi last with gym and manual work?", "answer": "A developed stain fades gradually over roughly one to two weeks as skin renews. Grip sports, tools, frequent handwashing and chlorinated pools fade palm and finger designs fastest, while forearm and upper arm placements survive far better. Oil or balm before washing and patting dry instead of rubbing helps protect the stain." },
   ],
+  "mehndi-lagana-kaise-sikhe": [
+    {
+      "question": "Mehndi seekhne ke liye kya kya chahiye?",
+      "answer": "Shuru karne ke liye boht zyada samaan nahi chahiye: ek fresh mehndi cone, practice ke liye kagaz, aur thoda sa sabr. Purana cone ya to band hota hai ya us ka rang pheeka aata hai, is liye fresh cone lein."
+    },
+    {
+      "question": "Cone sahi tareeqay se kaise pakrein?",
+      "answer": "Cone ko pen ki tarah zor se na dabayein, warna mehndi zyada nikalti hai aur line moti ho jati hai. Cone ko anguthay aur shahadat ki ungli ke darmiyan halka sa pakrein aur musalsal halka pressure rakhein."
+    },
+    {
+      "question": "Beginners ke liye sab se asaan designs kaun se hain?",
+      "answer": "Woh designs jin mein khaali jagah zyada ho: Arabic mehndi ki badi pattiyan aur phool, simple front hand design, finger mehndi ke chhote dots aur bail, aur simple back hand diagonal bail. Galti chhup jati hai aur design phir bhi khoobsurat lagta hai."
+    },
+    {
+      "question": "Mehndi ka rang gehra kaise karein?",
+      "answer": "Mehndi kam az kam 4 se 6 ghantay lagi rehne dein, ho sakay to raat bhar — ye sab se bara farq hai. Paste khushk honay ke baad paani se na dhoyein, aur rang ko 24 se 48 ghantay mein gehra honay dein."
+    },
+    {
+      "question": "30 din ka practice plan kya hai?",
+      "answer": "Pehla hafta roz 15 minute kagaz par lines, dots, pattiyan aur phool; dusra hafta apne haath par simple tikki, bail aur finger designs; phir ahista ahista mukammal designs ki taraf barhein."
+    },
+  ],
 };

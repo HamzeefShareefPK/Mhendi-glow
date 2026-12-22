@@ -22,5 +22,6 @@ import { post as p17 } from "./posts/office-friendly-mehndi-designs";
 import { post as p18 } from "./posts/henna-vs-jagua-vs-white-henna";
 import { post as p19 } from "./posts/mehndi-photography-tips";
 import { post as p20 } from "./posts/mehndi-designs-for-men-guide";
+import { post as p21 } from "./posts/mehndi-lagana-kaise-sikhe";
 
-export const extraBlogPosts: BlogPost[] = [p1, p2, p3, p4, p5, p6, p7, p8, p9, p10, p11, p12, p13, p14, p15, p16, p17, p18, p19, p20];
+export const extraBlogPosts: BlogPost[] = [p1, p2, p3, p4, p5, p6, p7, p8, p9, p10, p11, p12, p13, p14, p15, p16, p17, p18, p19, p20, p21];

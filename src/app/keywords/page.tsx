@@ -4,8 +4,8 @@ import Link from "next/link";
 import { Tag, TrendingUp, Search, Sparkles } from "lucide-react";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Mehndi Design Keywords — 50 Popular Mehndi Searches",
-  description: "Explore 50 most popular mehndi design keywords — bridal mehndi, arabic mehndi, eid mehndi, pakistani mehndi, finger mehndi, feet mehndi and more. Find your perfect henna design.",
+  title: "Mehndi Design Keywords — Popular Mehndi Searches 2026",
+  description: "Explore the most popular mehndi design searches — simple mehndi, aesthetic mehndi, bridal, Arabic, Eid, tikki, front hand, back hand and mehndi designs for girls. Find your perfect henna design.",
   keywords: ["mehndi design keywords", "popular mehndi searches", "mehndi tags", "mehndi design topics", "henna keywords", "mehndi design categories", "bridal mehndi designs", "arabic mehndi designs"],
   url: "/keywords",
 });
@@ -69,7 +69,7 @@ const KEYWORDS = [
   { label: "Free Mehndi Design Download", href: "/categories",         color: "bg-henna-100 text-henna-700 border-henna-200 hover:bg-henna-200",   group: "General" },
   { label: "Mehndi Design Photos",        href: "/categories",         color: "bg-henna-100 text-henna-700 border-henna-200 hover:bg-henna-200",   group: "General" },
   { label: "Latest Mehndi Designs",       href: "/categories",         color: "bg-henna-100 text-henna-700 border-henna-200 hover:bg-henna-200",   group: "General" },
-  { label: "Mehndi Design for Girls",     href: "/categories",         color: "bg-henna-100 text-henna-700 border-henna-200 hover:bg-henna-200",   group: "General" },
+  { label: "Mehndi Designs for Girls",    href: "/girls-mehndi-design",         color: "bg-henna-100 text-henna-700 border-henna-200 hover:bg-henna-200",   group: "General" },
   { label: "Mehndi Ka Design",            href: "/categories",         color: "bg-henna-100 text-henna-700 border-henna-200 hover:bg-henna-200",   group: "General" },
   { label: "Mehndi Design for Bride",     href: "/bridal-mehndi-design",      color: "bg-rose-100 text-rose-700 border-rose-200 hover:bg-rose-200",      group: "Bridal" },
   // Tattoo
@@ -79,6 +79,16 @@ const KEYWORDS = [
   // AI
   { label: "Mehndi Design Finder",         href: "/ai-generator",       color: "bg-violet-100 text-violet-700 border-violet-200 hover:bg-violet-200", group: "Tools" },
   { label: "Mehndi Design Generator",     href: "/ai-generator",       color: "bg-violet-100 text-violet-700 border-violet-200 hover:bg-violet-200", group: "Tools" },
+  // Trending searches (Google autocomplete PK/IN, Dec 2026)
+  { label: "Aesthetic Mehndi Designs",    href: "/aesthetic-mehndi-design",  color: "bg-teal-100 text-teal-700 border-teal-200 hover:bg-teal-200",       group: "Stylish" },
+  { label: "Tikki Mehndi Designs",        href: "/gol-tikki-mehndi-design",  color: "bg-orange-100 text-orange-700 border-orange-200 hover:bg-orange-200", group: "General" },
+  { label: "Simple Tikki Mehndi",         href: "/gol-tikki-mehndi-design",  color: "bg-orange-100 text-orange-700 border-orange-200 hover:bg-orange-200", group: "General" },
+  { label: "Chand Raat Mehndi Design",    href: "/chand-raat-mehndi-design", color: "bg-yellow-100 text-yellow-700 border-yellow-200 hover:bg-yellow-200", group: "Eid" },
+  { label: "Jewellery Mehndi Design",     href: "/jewellery-mehndi-design",  color: "bg-amber-100 text-amber-700 border-amber-200 hover:bg-amber-200",   group: "Bridal" },
+  { label: "Henna Tattoo Designs",        href: "/mehndi-tattoo-design",      color: "bg-gray-100 text-gray-700 border-gray-200 hover:bg-gray-200",         group: "Tattoo" },
+  { label: "Front Hand Mehndi Simple",    href: "/front-hand-mehndi-design", color: "bg-henna-100 text-henna-700 border-henna-200 hover:bg-henna-200",   group: "General" },
+  { label: "Back Hand Mehndi Simple",     href: "/back-hand-mehndi-design",  color: "bg-henna-100 text-henna-700 border-henna-200 hover:bg-henna-200",   group: "General" },
+  { label: "Mehndi Lagana Kaise Sikhe",   href: "/blog/mehndi-lagana-kaise-sikhe", color: "bg-green-100 text-green-700 border-green-200 hover:bg-green-200", group: "General" },
 ];
 
 // Group names and their badge colors
