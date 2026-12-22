@@ -122,6 +122,8 @@ import { article as maharashtrian } from "./articles/maharashtrian-mehndi-design
 import { article as tamil } from "./articles/tamil-mehndi-design";
 import { article as afghan } from "./articles/afghan-mehndi-design";
 import { article as iranian } from "./articles/iranian-mehndi-design";
+import { article as aesthetic } from "./articles/aesthetic-mehndi-design";
+import { article as girls } from "./articles/girls-mehndi-design";
 
 // Sibling-style relationships used by the RelatedCategories module.
 export const CATEGORY_RELATIONS: Record<string, string[]> = {
@@ -213,6 +215,8 @@ export const CATEGORY_RELATIONS: Record<string, string[]> = {
   "tamil-mehndi-design": ["south-indian-mehndi-design", "sri-lankan-mehndi-design", "lotus-mehndi-design", "bridal-mehndi-design"],
   "afghan-mehndi-design": ["pakistani-mehndi-design", "bridal-mehndi-design", "eid-mehndi-design", "geometric-mehndi-design"],
   "iranian-mehndi-design": ["arabic-mehndi-design", "paisley-mehndi-design", "bridal-mehndi-design", "turkish-mehndi-design"],
+  "aesthetic-mehndi-design": ["minimal-mehndi-design", "simple-mehndi-design", "finger-mehndi-design", "arabic-mehndi-design"],
+  "girls-mehndi-design": ["simple-mehndi-design", "easy-mehndi-design", "eid-mehndi-design", "kids-mehndi-design"],
 };
 
 const ALL: CategoryArticle[] = [
@@ -240,6 +244,7 @@ const ALL: CategoryArticle[] = [
   hyderabadi, assamese, odia, nepali, indonesian, egyptian,
   // Daily batch 2026-12-22
   bangladeshi, sriLankan, maharashtrian, tamil, afghan, iranian,
+  aesthetic, girls,
 ];
 
 export const categoryArticles: Record<string, CategoryArticle> = Object.fromEntries(

@@ -470,4 +470,20 @@ export const CATEGORY_FAQS: Record<string, { question: string; answer: string }[
     { question: "What motifs suit Iranian henna?", answer: "Boteh paisley, Persian floral vines, bandari geometric bands and medallions." },
     { question: "When else is henna worn in Iran?", answer: "Around Nowruz and Eid, particularly in southern provinces, in smaller designs." },
   ],
+  "aesthetic-mehndi-design": [
+    { question: "What are aesthetic mehndi designs?", answer: "Fine-line henna designs built on negative space: delicate floral sprigs, dotted chains, small mandalas and finger bands with plenty of bare skin between elements, closer to fine jewellery than to dense bridal mehndi." },
+    { question: "Aesthetic vs minimal mehndi?", answer: "Minimal mehndi is defined by very low coverage, sometimes a single band. Aesthetic mehndi allows a little more ornament, such as tiny flowers or hanging charms, but keeps lines thin and spacing generous." },
+    { question: "Easy aesthetic mehndi for beginners?", answer: "A single vine from wrist to middle finger with five small leaves, or a dotted arc across the back hand with one tiny flower hanging from it. Both need only a curve, a petal shape and even dots." },
+    { question: "Front hand or back hand for aesthetic mehndi?", answer: "The back hand suits fine lines best because the skin is smooth and lines stay crisp. Palm skin stains darker and spreads detail, so front-hand versions should use larger, simpler motifs." },
+    { question: "How long does aesthetic mehndi last?", answer: "Natural henna lasts one to two weeks. Fine back-hand lines often look best for about a week before softening, as thin lines hold less paste and back-hand skin renews faster." },
+    { question: "How to get a dark stain with thin lines?", answer: "Fresh natural henna on clean, dry, warm skin, paste left on six to eight hours or overnight, removed by scraping, then natural oil. Avoid black henna, which can contain harmful chemicals." },
+  ],
+  "girls-mehndi-design": [
+    { question: "Best simple mehndi designs for girls?", answer: "A palm gol tikki with finger bands, a diagonal floral trail on the back hand, an Arabic vine, or a dotted finger set: pretty, quick, and right for Eid, weddings, birthdays and college celebrations." },
+    { question: "Easy mehndi design for beginner girls?", answer: "Start with finger bands and dots, then a back-hand trail of three flowers on a curved stem, then a palm tikki built in rings of petals and dots." },
+    { question: "Front hand or back hand mehndi for girls?", answer: "Front hand (palm) designs stain darkest and suit tikki layouts. Back hand trails are easier to draw neatly and show in everyday photographs. Many girls wear both: tikki on the palm, trail on the back." },
+    { question: "When should girls apply mehndi before Eid?", answer: "One to two days before. Natural henna starts orange and darkens over 24-48 hours, so applying on chand raat gives the deepest brown colour on Eid morning." },
+    { question: "How long does girls' mehndi last?", answer: "One to two weeks with natural henna. Palms hold colour longest, back-hand trails look best for about a week, and finger designs fade fastest." },
+    { question: "Is mehndi safe for young girls?", answer: "Natural brown henna is generally safe with a patch test and adult supervision for young children. Avoid black henna completely; it may contain para-phenylenediamine, which can cause serious skin reactions." },
+  ],
 };

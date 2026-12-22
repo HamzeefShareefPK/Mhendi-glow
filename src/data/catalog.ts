@@ -133,6 +133,8 @@ export const categories: Category[] = [
   { slug: "tamil-mehndi-design", name: "Tamil", description: "Tamil marudhani mehndi with kolam geometry, temple borders and mango motifs", image: "/images/commons/mehandi-1-29-23-661.jpg", count: 20, keyword: "tamil mehndi designs", updatedAt: "2026-12-22" },
   { slug: "afghan-mehndi-design", name: "Afghan", description: "Afghan henna for shab-e henna with dense floral and geometric bridal patterning", image: "/images/commons/tatouage-henn-3-681.jpg", count: 20, keyword: "afghan mehndi designs", updatedAt: "2026-12-22" },
   { slug: "iranian-mehndi-design", name: "Iranian", description: "Iranian hanabandan henna with bandari, boteh paisley and Persian floral motifs", image: "/images/commons/henn-foudeun-s-n-gal-wiki-loves-africa-2026-701.jpg", count: 20, keyword: "iranian mehndi designs", updatedAt: "2026-12-22" },
+  { slug: "aesthetic-mehndi-design", name: "Aesthetic", description: "Fine-line aesthetic mehndi with delicate florals, dotwork chains and negative space for a modern, jewellery-like look", image: "/images/commons/henna-77-721.jpg", count: 20, keyword: "aesthetic mehndi designs", updatedAt: "2026-12-22" },
+  { slug: "girls-mehndi-design", name: "Girls", description: "Simple, easy and pretty mehndi designs for girls: front hand tikki, back hand floral trails, finger bands and festive Eid styles", image: "/images/commons/getting-henna-design-just-before-eid-day-741.jpg", count: 20, keyword: "mehndi designs for girls", updatedAt: "2026-12-22" },
 
 ];
 

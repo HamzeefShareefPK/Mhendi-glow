@@ -341,6 +341,8 @@ const CATEGORY_START: Record<string, number> = {
   "tamil-mehndi-design": 0,
   "afghan-mehndi-design": 0,
   "iranian-mehndi-design": 0,
+  "aesthetic-mehndi-design": 0,
+  "girls-mehndi-design": 0,
 };
 
 // ── Titles per category (20 unique titles) ───────────────────────────────────
@@ -1400,6 +1402,30 @@ const CATEGORY_TITLES: Record<string, string[]> = {
     "Iranian Eid Mehndi","Iranian Nowruz Mehndi",
     "Persian Mehndi Design","Traditional Iranian Henna",
   ],
+  "aesthetic-mehndi-design": [
+    "Aesthetic Mandala Back Hand Mehndi","Aesthetic Floral Mehndi Design",
+    "Simple Aesthetic Mehndi Design","Aesthetic Back Hand Mehndi",
+    "Aesthetic Dotwork Finger Mehndi","Aesthetic Palm Mehndi Design",
+    "Aesthetic Minimal Mehndi Design","Aesthetic Simple Palm Mehndi",
+    "Aesthetic Vine Mehndi Design","Aesthetic Tikki Mehndi Design",
+    "Aesthetic Arabic Mehndi Design","Aesthetic Full Hand Mehndi",
+    "Aesthetic Mandala Palm Mehndi","Aesthetic Floral Mehndi Designs",
+    "Aesthetic Bridal Guest Mehndi","Aesthetic Festive Mehndi Design",
+    "Aesthetic Finger Trail Mehndi","Aesthetic Simple Hand Mehndi",
+    "Aesthetic Floral Arm Mehndi","Aesthetic Moroccan Mehndi Design",
+  ],
+  "girls-mehndi-design": [
+    "Eid Mehndi Design for Girls","Simple Mehndi Design for Girls",
+    "Easy Mehndi Designs for Girls","Front Hand Mehndi for Girls",
+    "Cute Mehndi Design for Girls","Festive Mehndi Design for Girls",
+    "Simple Back Hand Mehndi for Girls","Easy Back Hand Mehndi for Girls",
+    "Pakistani Mehndi Design for Girls","Wedding Guest Mehndi for Girls",
+    "Eid Back Hand Mehndi for Girls","Simple Eid Mehndi for Girls",
+    "Festive Front Hand Mehndi for Girls","Holi Mehndi Design for Girls",
+    "Feet Mehndi Design for Girls","Full Arm Mehndi for Girls",
+    "Full Hand Mehndi for Girls","Front Hand Mehndi Design for Girls",
+    "Simple Feet Mehndi for Girls","Traditional Mehndi Design for Girls",
+  ],
 };
 
 const TAGS: Record<string, string[]> = {
@@ -1506,6 +1532,8 @@ const TAGS: Record<string, string[]> = {
   "tamil-mehndi-design": ["tamil", "marudhani", "kolam", "bridal"],
   "afghan-mehndi-design": ["afghan", "henna night", "geometric", "bridal"],
   "iranian-mehndi-design": ["iranian", "hanabandan", "bandari", "paisley"],
+  "aesthetic-mehndi-design": ["aesthetic", "minimal", "fine line", "back hand"],
+  "girls-mehndi-design": ["girls", "simple", "easy", "eid"],
 };
 
 // ── Human-readable category display names ────────────────────────────────────
@@ -1596,6 +1624,8 @@ const CATEGORY_DISPLAY: Record<string, string> = {
   "tamil-mehndi-design": "Tamil",
   "afghan-mehndi-design": "Afghan",
   "iranian-mehndi-design": "Iranian",
+  "aesthetic-mehndi-design": "Aesthetic",
+  "girls-mehndi-design": "Girls",
 };
 
 // ── Phrase banks for UNIQUE descriptions ─────────────────────────────────────
@@ -1788,6 +1818,8 @@ const COMMONS_CATEGORIES = [
   "tamil-mehndi-design",
   "afghan-mehndi-design",
   "iranian-mehndi-design",
+  "aesthetic-mehndi-design",
+  "girls-mehndi-design",
 ];
 const COMMONS_CREDITS = commonsCredits as { file: string; author: string; license: string; licenseUrl: string; sourceUrl: string }[];
 
