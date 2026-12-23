@@ -11,7 +11,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // the blog hub now truthfully carries the newest post's date instead.
   const stable = new Date("2026-05-20");
   const latestPostDate = new Date(
-    Math.max(...blogPosts.map((p) => new Date(p.publishedAt).getTime())),
+    Math.max(...blogPosts.map((p) => new Date(p.updatedAt ?? p.publishedAt).getTime())),
   );
   const latestCategoryDate = new Date(
     Math.max(...categories.map((c) => new Date(c.updatedAt ?? "2026-12-20").getTime())),
@@ -83,7 +83,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // ── 4. Blog post pages ─────────────────────────────
   const blogPages: MetadataRoute.Sitemap = blogPosts.map((p) => ({
     url:             `${base}/blog/${p.slug}`,
-    lastModified:    new Date(p.publishedAt),
+    lastModified:    new Date(p.updatedAt ?? p.publishedAt),
     changeFrequency: "monthly" as const,
     priority:        0.75,
   }));

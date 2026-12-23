@@ -28,6 +28,8 @@ export interface BlogPost {
   readTime: number;
   views: number;
   publishedAt: string;
+  /** Set only when a post is genuinely expanded/revised after publishing. */
+  updatedAt?: string;
   tags?: string[];
 }
 

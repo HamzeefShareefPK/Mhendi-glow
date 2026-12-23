@@ -1719,4 +1719,40 @@ export const blogFaqs: Record<string, BlogFaq[]> = {
       "answer": "Pehla hafta roz 15 minute kagaz par lines, dots, pattiyan aur phool; dusra hafta apne haath par simple tikki, bail aur finger designs; phir ahista ahista mukammal designs ki taraf barhein."
     },
   ],
+  "karva-chauth-mehndi-guide": [
+    {
+      "question": "When should Karva Chauth mehndi be applied — the day before or the same day?",
+      "answer": "For most women, apply it the day before Karva Chauth, ideally in the afternoon or evening. Natural henna needs time: the paste should stay on for hours and the stain deepens over the next 24 to 48 hours, so day-before application gives the darkest colour by moonrise and keeps the fasting day free."
+    },
+    {
+      "question": "Which mehndi design styles suit Karva Chauth?",
+      "answer": "Karva Chauth designs sit between everyday festive mehndi and full bridal mehndi — fuller than a simple Eid or Diwali design, but lighter than bridal. Front and back hand florals, couple motifs, and moon or thali details all work especially well."
+    },
+    {
+      "question": "How long does a heavy Karva Chauth mehndi design take to apply?",
+      "answer": "A heavy both-hands design can take two hours or more to apply, plus drying time when your hands are out of use. A simple design takes twenty to forty minutes, so choose by the time you actually have before the fast."
+    },
+    {
+      "question": "How can I get the darkest Karva Chauth mehndi stain by moonrise?",
+      "answer": "Apply the day before, keep the paste on for several hours, scrape it off instead of washing, avoid water afterwards, and protect the stain with a little oil on the fasting-day morning. Fresh stain looks orange and deepens over a day or two."
+    },
+  ],
+  "godh-bharai-baby-shower-mehndi-guide": [
+    {
+      "question": "When is godh bharai traditionally held?",
+      "answer": "Godh bharai, also called godh bharna, is traditionally held in the seventh month of pregnancy, though families today choose whatever timing suits the mother."
+    },
+    {
+      "question": "Is mehndi safe to apply during pregnancy at a godh bharai?",
+      "answer": "Only natural henna should be used, and even then with care: do a patch test first, avoid black henna and PPD products, keep the session short and comfortable, and check with your doctor if you have any concern."
+    },
+    {
+      "question": "What baby motifs work well in godh bharai mehndi?",
+      "answer": "Baby footprints, a cradle, a small sleeping baby, milk bottle or rattle details, and mom-to-be lettering are the motifs families ask for again and again, usually paired with simple florals so the design stays comfortable."
+    },
+    {
+      "question": "Should godh bharai mehndi be applied before the function or during it?",
+      "answer": "Applying the day before usually works best: natural henna colour deepens over 24 to 48 hours, so the stain looks richest during the celebration and the function day stays free for the mother-to-be."
+    },
+  ],
 };

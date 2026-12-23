@@ -41,7 +41,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     url: `/blog/${post.slug}`,
     type: "article",
     publishedAt: post.publishedAt,
-    modifiedAt: post.publishedAt,
+    modifiedAt: post.updatedAt ?? post.publishedAt,
     author: post.author,
     section: post.category,
   });
@@ -75,7 +75,7 @@ export default function BlogPostPage({ params }: Props) {
       slug:        post.slug,
       author:      post.author,
       publishedAt: post.publishedAt,
-      modifiedAt:  post.publishedAt,
+      modifiedAt:  post.updatedAt ?? post.publishedAt,
       keywords:    [post.category, "mehndi", "henna"],
     }),
     ...(howToSteps.length >= 2 ? [howToSchema({

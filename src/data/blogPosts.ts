@@ -1,4 +1,4 @@
-﻿import { BlogPost } from "@/types";
+import { BlogPost } from "@/types";
 
 export const allBlogPosts: BlogPost[] = [
   // ── EXISTING 6 POSTS ────────────────────────────────────────────────────────
@@ -1742,6 +1742,19 @@ export const allBlogPosts: BlogPost[] = [
       </ul>
       <blockquote><p>"Heavy Arabic mehndi is where bold artistry meets bridal dreams — every stroke tells a love story."</p></blockquote>
       <p>Explore our complete collection in the <a href="/bridal-mehndi-design">Bridal Mehndi Gallery</a>.</p>
+
+      <h2>Building Density Without Losing the Arabic Flow</h2>
+      <p>Heavy Arabic bridal work succeeds or fails on spacing. Start with three to five large anchor flowers per hand, spaced so their petals nearly touch but never overlap, and connect them with one continuous trailing stem or leafy vine. That skeleton is the design; everything added afterwards is support. Fill the gaps in layers: first medium leaves and buds, then small five-petal flowers, and only at the end dot clusters and fine shading lines inside petals.</p>
+      <p>Shading is what separates heavy Arabic from simply crowded Arabic. Drag short parallel lines from the base of each large petal towards its tip, leaving the outer edge of the petal clear, so the flower looks rounded rather than flat. Keep at least a few narrow channels of bare skin running through the composition, especially along the stem line and between finger motifs. Those channels are what the eye follows, and they stop dense coverage turning into a solid dark glove once the stain deepens. The lighter layouts in our <a href="/arabic-mehndi-design">Arabic mehndi gallery</a> are a useful starting skeleton before adding bridal density.</p>
+      <h2>Pairing the Front and Back of the Hand</h2>
+      <p>Treat the two sides as related but not identical. The palm suits the densest coverage because it stains darkest and is shown when hands are held together, so place the largest flowers and the fullest shading there. The back of the hand photographs more, against jewellery and the outfit, so give it the clearest silhouettes: bold flower outlines, a defined wrist band, and finger trails that line up with rings.</p>
+      <p>Carry one element across both sides to tie them together, such as the same leaf shape, the same dot-cluster filler, or a wrist border that wraps continuously around. Fingers need their own plan: a flower or leaf cluster at each base, then a trail of dots or small leaves running to a filled fingertip, keeps heavy coverage from stopping abruptly at the knuckles. For the forearm, taper the density as the design climbs, with larger spacing between motifs near the top edge, so the sleeve effect fades out gracefully instead of ending in a hard line. Compare coverage levels in our <a href="/heavy-mehndi-design">heavy mehndi collection</a> to judge how far up the arm your outfit allows.</p>
+      <h2>Planning the Sitting and Application Order</h2>
+      <p>Heavy coverage takes patience, so plan the sitting like an appointment rather than squeezing it between other preparations. Sit with both forearms supported on cushions at a comfortable height, wear sleeves that can be pushed well above the design line, and finish eating, phone calls, and outfit fittings beforehand.</p>
+      <p>Draw all the anchor flowers and connecting stems on one hand first, then its leaves and buds, then shading and dots, and only then move to the other hand. Completing one hand fully before starting the second keeps the density consistent, because you can compare directly while the first hand is still visible. Leave fingertips and any solid-filled areas until last on each hand, since thick paste there is the most likely to crack or transfer. If both hands and forearms are being done, build in a short break between hands to stretch shoulders and check symmetry in a mirror. Brides working backwards from the wedding day can use our <a href="/blog/bridal-mehndi-timeline-30-days">30-day bridal mehndi timeline</a> to place the application day so the stain peaks at the right event.</p>
+      <h2>Aftercare for Dense Coverage and Mistakes to Avoid</h2>
+      <p>Dense designs hold more paste, so drying takes longer than a light Arabic trail. Keep the hands still and slightly raised until the surface looks matte and the edges begin to lift on their own, and resist testing thickness with a fingertip, which leaves a pale fingerprint in the stain. When removing, flake the paste off over a tray or newspaper, working from the forearm towards the fingers so loosened pieces do not drag across fresh stain.</p>
+      <p>After removal, avoid water, soap, and hand cream for as long as practical, and use gloves for washing up and hair washing during the first day or two. Common mistakes include overlapping petals until individual flowers disappear, shading every petal the same darkness so nothing stands out, and extending the design higher than the sleeve allows so the top edge rubs against fabric all evening. A heavy design should still read as flowers and vines from across the room. For the full routine, follow our <a href="/blog/mehndi-aftercare-guide">mehndi aftercare guide</a> from removal through the first week.</p>
     `,
     category: "Bridal",
     coverImage: "https://images.unsplash.com/photo-1565368114375-ba1a4db7099f?w=800&q=85",
@@ -1750,6 +1763,7 @@ export const allBlogPosts: BlogPost[] = [
     readTime: 5,
     views: 776,
     publishedAt: "2026-01-25",
+    updatedAt: "2026-12-23",
   },
   {
     id: "36",
@@ -2442,6 +2456,19 @@ export const allBlogPosts: BlogPost[] = [
       </ul>
       <blockquote><p>"Arabic henna flows like poetry — each line an expression of grace, each curve a testament to elegance."</p></blockquote>
       <p>Explore our full collection in the <a href="/arabic-mehndi-design">Arabic Mehndi Gallery</a> for more royal-inspired looks.</p>
+
+      <h2>Building the Palm Composition: Diagonal Flow or Central Bouquet</h2>
+      <p>A royal Arabic palm design usually follows one of two layouts, and choosing between them before you start prevents the crowded, directionless result that happens when motifs are added one by one. In the diagonal layout, a main vine enters from the wrist on the thumb side, sweeps across the palm, and ends in a large flower or cluster of buds near the base of the index and middle fingers. In the central bouquet layout, one large layered flower sits in the middle of the palm, with curved stems and leaves radiating toward the wrist and finger bases. The bouquet suits a wide palm and photographs symmetrically, while the diagonal flatters a narrower hand and leaves an elegant sweep of bare skin along one edge.</p>
+      <p>Whichever layout you choose, reserve the bare areas deliberately. The gaps between the vine and the edge of the palm are what make bold petals look luxurious rather than heavy; if every corner is filled, the design reads as dense coverage and loses its Arabic character. Look through the <a href="/palm-mehndi-design">palm mehndi designs</a> to compare how much empty skin each style leaves.</p>
+      <h2>Application Order: Large Petals First, Detail Last</h2>
+      <p>Work from the largest shapes to the smallest. Outline the main flower and thickest leaves first, then shade them while the outlines are fresh in your mind. Petal shading here uses closely spaced fine lines following the curve of the petal, heavier near the base and lighter toward the tip. Keep the shading direction consistent across every petal, because mixed directions make the flower look untidy even when each petal is neat alone. Only after the large forms are complete should you add the connecting vine, then small buds, then the dot work and tiny leaf veins that finish the piece.</p>
+      <p>This order also protects you from smudging. Rest the hand palm-up on a cushion so the fingers stay relaxed, and work from wrist toward fingers so your drawing hand never crosses wet paste. Lift mistakes with a cotton bud while wet. For a fuller look beyond the palm, the <a href="/front-hand-mehndi-design">front hand mehndi designs</a> show how finger extensions continue the vine without overwhelming it, and the <a href="/arabic-mehndi-design">Arabic mehndi designs</a> are a good reference for petal shapes.</p>
+      <h2>Pairing With the Back of the Hand and Choosing the Occasion</h2>
+      <p>Because the palm design is already bold, the back of the hand usually works best a step lighter. A single trailing vine from wrist to one finger, or a medium flower using the same petal shape as the palm bouquet, echoes the front without competing with it. Matching petal and leaf shapes on both sides is what makes the pair look designed rather than two unrelated patterns. For a wedding where you are close family, a bridal shower, a walima, or an Eid gathering where your hands will be photographed holding a clutch or cup, this style gives a formal, dressed-up impression without the hours full bridal coverage takes to apply and dry.</p>
+      <p>Consider your sleeves when deciding how far the design should travel. With short or three-quarter sleeves, extending the vine a few centimetres past the wrist looks graceful. With long fitted sleeves and heavy bangles, stop at the wrist and leave a small gap where the bangles sit, so fabric and jewellery do not rub the paste while it sets. Against dark sleeves, bolder outlines carry better than fine detail.</p>
+      <h2>Palm-Specific Aftercare and Mistakes to Avoid</h2>
+      <p>Palms stain darker than the back of the hand but fade faster, because they sweat, grip, and wash more often. After removing the paste, avoid gripping rough surfaces, carrying heavy bags by their handles in the decorated hand, and washing with hot water during the first day. Wear gloves for cooking or cleaning, since steam and detergent dull a palm design quickly. Keeping hands warm after application helps the stain develop, and the methods in our guide on <a href="/blog/how-to-make-mehndi-darker">how to make mehndi darker</a> matter most for large filled petals, where an uneven stain shows clearly across the broad surface.</p>
+      <p>The most common mistake is overfilling. It is tempting to add another leaf into every gap, but those gaps are the design, and filling them turns a royal Arabic palm into a solid block that cracks as it dries and flakes unevenly. The second mistake is attempting identical mirror-image hands, which usually leaves one hand noticeably weaker; matching motifs in slightly different arrangements look intentional and are far more forgiving. Finally, avoid thick mounds of paste inside large petals to chase darker colour. Thick paste smears and stains unevenly; a smooth layer left on longer works better.</p>
     `,
     category: "Arabic",
     coverImage: "https://images.unsplash.com/photo-1674884060571-96a46a9a7a72?w=800&q=85",
@@ -2450,6 +2477,7 @@ export const allBlogPosts: BlogPost[] = [
     readTime: 5,
     views: 640,
     publishedAt: "2026-02-04",
+    updatedAt: "2026-12-23",
   },
   {
     id: "61",
@@ -2470,6 +2498,19 @@ export const allBlogPosts: BlogPost[] = [
       </ul>
       <blockquote><p>"Minimal mehndi whispers where others shout — and sometimes a whisper is the most powerful statement of all."</p></blockquote>
       <p>Find your perfect understated look in our <a href="/minimal-mehndi-design">Minimal Mehndi Gallery</a>.</p>
+
+      <h2>Choosing Placement That Suits Your Hand Shape</h2>
+      <p>Placement matters more in a minimal design than the motif itself, because there is nowhere for an awkward position to hide. On a long, narrow hand, a short vertical element works best: a small sprig running from the base of the middle finger toward the wrist, or three tiny dots descending along the centre line of the back of the hand. On a broader hand, avoid a single tiny motif stranded in the middle of the palm, which can look lost. Instead, stretch the design sideways with a fine arc of leaves across the knuckles, or place two related elements, such as a small flower near the thumb side and a matching bud near the little finger, so the width of the hand becomes part of the composition.</p>
+      <p>Think about jewellery before you begin. If you wear a statement ring, keep henna off that finger and let the ring stay the focal point, placing your motif on the neighbouring finger or the wrist instead. Browse the <a href="/aesthetic-mehndi-design">aesthetic mehndi designs</a> for examples of how one small element sits against bare skin, then copy the spacing rather than the exact drawing.</p>
+      <h2>Motif Combinations That Stay Balanced</h2>
+      <p>A good minimal combination follows a simple rule: one main motif, one supporting detail, and then stop. A half-lotus at the wrist pairs well with a short row of dots fading up the forearm. A single leafy stem along the index finger needs nothing more than a tiny circle at its base. A small <a href="/gol-tikki-mehndi-design">gol tikki</a> in the palm can be echoed by one dot on each fingertip, tying the hand together without adding a second pattern. What breaks the balance is mixing three unrelated ideas, such as a mandala, a paisley, and a geometric band, each at the same size. If you want variety, vary the scale instead: one motif clearly larger, the rest noticeably smaller, so the eye knows where to land first.</p>
+      <p>Line weight is the other balancing tool. Keep every line close to the same thickness, because one heavy outline beside hair-thin details makes the fine work look like a mistake. The cone tip should barely touch the skin, with paste laid down like a thread rather than squeezed out in a ridge. Thick ridges dry unevenly and crack, leaving a patchy stain.</p>
+      <h2>Pairing the Front and Back of the Hand, and Occasions</h2>
+      <p>Minimal designs do not need matching front and back; a deliberate contrast often looks more considered. A common pairing is a small central motif on the palm, which shows when you hold a cup or gesture, with a fine chain or single stem on the back of the hand for photographs. Another option is to decorate only the back and leave the palm bare, which suits anyone who washes their hands often or works at a keyboard all day, since palm henna fades fastest from friction and moisture. For office days, engagement parties as a guest, Eid visits, or a college function, this lighter approach reads as neat rather than unfinished, and our guide to <a href="/blog/office-friendly-mehndi-designs">office-friendly mehndi designs</a> shows how much coverage stays appropriate at work.</p>
+      <p>Apply the back of the hand first while your hand is fresh and steady, resting it flat with fingers relaxed and slightly spread. Do the palm last, because you must keep it open and still while the paste sets. If decorating both hands yourself, plan a simpler version for your dominant hand in advance.</p>
+      <h2>Aftercare for Fine Lines and Common Mistakes</h2>
+      <p>Thin lines fade sooner than bold filled areas, because less dye sits on the skin, so aftercare decides whether a minimal design lasts three days or a week. Leave the paste on for several hours if you can, and let it flake off on its own rather than washing it away. In the first day, avoid soap on the design, pat hands dry instead of rubbing, and wear gloves for washing up. The full routine in our <a href="/blog/mehndi-aftercare-guide">mehndi aftercare guide</a> applies here, but for fine work the key habit is avoiding scrubs and harsh detergents on the decorated area.</p>
+      <p>The mistakes that spoil minimal mehndi are mostly about restraint and spacing. Adding one more dot, leaf, and border is how a clean design turns muddled. Uneven spacing is the second problem: dots that drift closer together look accidental, so mark faint guide points first. Finally, do not judge the colour in the first hours after removing the paste, when the stain looks pale orange. It deepens over the next day or two, and adding a second layer too early usually thickens the lines you worked to keep fine.</p>
     `,
     category: "Minimal",
     coverImage: "https://images.unsplash.com/photo-1676134138844-9a52b5210cf9?w=800&q=85",
@@ -2478,6 +2519,7 @@ export const allBlogPosts: BlogPost[] = [
     readTime: 4,
     views: 510,
     publishedAt: "2026-02-07",
+    updatedAt: "2026-12-23",
   },
   {
     id: "62",
@@ -2498,6 +2540,25 @@ export const allBlogPosts: BlogPost[] = [
       </ul>
       <blockquote><p>"Every finger tells a different story — together they compose a poem of celebration and beauty."</p></blockquote>
       <p>Browse our full range of patterns in the <a href="/finger-mehndi-design">Finger Mehndi Gallery</a>.</p>
+
+      <h2>Designing Each Finger as Part of a Set</h2>
+      <p>Stylish wedding finger mehndi looks polished when the five fingers are planned together instead of decorated one by one from random references. Give each finger a role. The middle finger, being longest, can carry the most detailed pattern, such as a stacked lace band or a small central motif with dot chains toward the tip. Index and ring fingers usually suit medium detail, the little finger stays simplest, and the thumb gets a short, bold element — a half flower, leaf spray, or band near the base — because its width and angle make long vertical patterns look awkward.</p>
+      <p>Decide the rhythm before the cone touches skin. Alternating a fuller finger with a lighter one gives contrast instead of five equally busy columns. Or repeat one shared element on every finger, such as the same tiny bud at the base knuckle, with different patterns above it; that single repeat ties varied designs together. Leave a clean break at each knuckle crease: patterns drawn straight across the joint crack when the finger bends, so end one segment above the crease and start the next below it. Judge <a href="/finger-mehndi-design">finger mehndi designs</a> as complete sets, not single-finger close-ups.</p>
+      <h2>Motifs That Suit Narrow Finger Space</h2>
+      <p>Fingers reward motifs that stay legible at small width. Ring-style bands are the safest wedding choice: two parallel lines with dots, tiny scallops, or miniature leaves between them imitate stacked jewellery and sit neatly on any segment. A spiralling vine with alternating leaves gives movement without much width, and a vertical dot chain ending in a teardrop near the nail elongates the finger. Small flowers belong at a finger base; squeezed onto the top segment they read as a dark patch.</p>
+      <p>Fine net or jaali patterns look delicate in reference photos yet are the riskiest choice on fingers, because closely spaced lines can merge as the stain spreads slightly in the first day. If you love that lacy effect, keep the net on one segment of one or two fingers and pair it with plainer bands elsewhere. Pairing finger bands with a <a href="/jewellery-mehndi-design">jewellery-style mehndi design</a> on the back of the hand extends the ornament idea across the whole hand.</p>
+      <h2>Pairing Finger Work With the Palm, Back Hand and Rings</h2>
+      <p>Finger mehndi rarely stands alone at a wedding, so plan how it meets the rest of the hand. If the palm carries a large central motif, keep the finger bases relatively open so the design does not feel top-heavy; a small bud or band at each base is enough to connect the areas. If the back of the hand is mostly bare, fingers can take fuller coverage plus a short leaf trail toward the wrist.</p>
+      <p>Think about the actual jewellery early. A wide wedding band or large engagement ring covers the ring finger base, so detail hidden under the ring is wasted and paste trapped under metal can smudge. Either leave that base segment plain with the pattern starting above the ring, or frame a deliberate gap with two thin lines so the ring sits inside the design like part of it. Brides can borrow balance ideas from <a href="/bridal-mehndi-design">bridal mehndi designs</a> without copying the density. For guests, the same set with lighter bands reads festive without competing with the bride.</p>
+      <h2>Application Order and Wedding-Day Aftercare</h2>
+      <p>Apply finger mehndi after palm or back-of-hand work, since finished fingers smudge easily while the hand is turned. Start with the little finger and move toward the thumb so your wrist never drags across wet paste. Support each finger from underneath; an unsupported finger trembles and turns straight bands wavy. Keep lines a fraction bolder than in reference photos, since fine finger lines fade first.</p>
+      <ul>
+      <li><strong>Crowding every segment:</strong> full patterns on all three segments of all five fingers look heavy and hide the rings. Vary the coverage.</li>
+      <li><strong>Drawing over creases:</strong> paste pooled in a knuckle crease cracks, flakes early, and leaves a pale gap mid-pattern.</li>
+      <li><strong>Testing grip too soon:</strong> picking up a phone, clutch, or glass with tacky paste flattens raised lines. Wait until the surface is dry and matte.</li>
+      <li><strong>Uneven pairs:</strong> check both hands together before final dots, so one hand does not end up noticeably denser.</li>
+      </ul>
+      <p>Fingers lose stain faster than the palm because they bend, wash, and rub against everything. Time application two days before the main event when possible, since colour deepens over the first day or two. Keep paste on as long as comfortable, flake it off without water, and avoid soap that day. Afterwards, plain balm before washing up reduces friction, and gloves for wet chores protect fingertip bands. Our guide on <a href="/blog/how-to-make-mehndi-darker">how to make mehndi darker</a> covers the colour-deepening steps in detail.</p>
     `,
     category: "Finger",
     coverImage: "https://images.unsplash.com/photo-1568566240146-a5e26db3b29b?w=800&q=85",
@@ -2506,6 +2567,7 @@ export const allBlogPosts: BlogPost[] = [
     readTime: 5,
     views: 580,
     publishedAt: "2026-02-10",
+    updatedAt: "2026-12-23",
   },
   {
     id: "63",
@@ -2554,6 +2616,25 @@ export const allBlogPosts: BlogPost[] = [
       </ul>
       <blockquote><p>"Flowers painted in henna do not wilt — they bloom deeper with every passing day."</p></blockquote>
       <p>Discover more botanical inspiration in our <a href="/arabic-mehndi-design">Arabic Mehndi Gallery</a>.</p>
+
+      <h2>Planning Placement From Wrist to Fingertips</h2>
+      <p>A floral full hand design reads best when each part of the hand has a clear job. Treat the wrist as the border: a narrow cuff of repeated buds, a scalloped leaf band, or a double line with dot work gives the garden a finished edge instead of letting the pattern simply run out of space. From that cuff, let one main stem travel diagonally toward the base of the index or middle finger. A diagonal route follows the natural length of the palm and stops the centre becoming a heavy block of filled petals.</p>
+      <p>Give the thumb its own small composition: a half-bloom at its base with two leaves toward the nail. On the fingers, narrow the design as you go — a leaf pair at the base knuckle, a bud at the middle joint, only dots or a tiny teardrop near the fingertip. Full-width flowers on every finger segment crowd the hand and shorten the fingers visually, while a gradual taper keeps coverage full but the silhouette long. See <a href="/floral-mehndi-design">floral mehndi designs</a> for this wrist-to-fingertip flow.</p>
+      <h2>Flower and Leaf Combinations That Work Together</h2>
+      <p>Not every flower pairs well at full-hand scale. Roses carry a lot of internal detail, so they work as one or two hero blooms with simpler companions around them; a hand covered entirely in detailed roses turns muddy once the stain darkens. Pair a <a href="/rose-mehndi-design">rose mehndi motif</a> with open five-petal flowers, plain round buds, and pointed leaves, and the rose stays readable. Lotuses suit the palm centre, where symmetrical petals anchor a layout.</p>
+      <p>Leaves are what separate a garden from a pile of stickers. Use at least two shapes: long curved leaves to guide the eye along the stems, and small round leaves or fern-like sprigs to soften cluster edges. Keep leaf veins to a centre line with two or three side strokes; dense hatching on every leaf competes with the petals. If a motif cannot be recognised at thumbnail size, simplify it before it goes on skin.</p>
+      <h2>Pairing the Front and Back of the Hand</h2>
+      <p>The front and back should feel related without being copies. One reliable balance is a denser front, with the largest bloom and fuller leaf work on the palm, and a lighter back built around one central flower, a trailing stem, and open space around the knuckles. The reverse — showy back, simpler palm — suits anyone serving food or washing hands often, since palm designs fade fastest.</p>
+      <p>Match density to the occasion instead of copying a bridal reference for every event. For a mehndi night or close family wedding, full coverage on both sides with a wrist cuff and detailed fingers suits the celebration and the photographs. For Eid visits or a guest appearance at a wedding, the same floral idea at lower density — bigger open petals, fewer filler buds, bare skin showing between clusters — looks fresh instead of heavy and is quicker to apply. Compare <a href="/full-hand-mehndi-design">full hand mehndi designs</a> at different densities before choosing.</p>
+      <h2>Application Order, Common Mistakes and Aftercare</h2>
+      <p>Outline the wrist cuff and main stem first, then the largest blooms, then secondary flowers, leaving buds, dots, and leaf veins for last; early filler gets smudged when you reach across it. Do the back of the hand before the palm, and fingers last on each side, since they are easiest to bump.</p>
+      <ul>
+      <li><strong>Filling every gap:</strong> bare skin is part of the design. With no skin showing between clusters, petals merge into one dark mass as colour develops.</li>
+      <li><strong>Outlines that are too thin:</strong> hairline petal edges disappear within days. Keep main outlines bold and reserve fine lines for veins and centres.</li>
+      <li><strong>Ignoring hand movement:</strong> check the design with fingers spread and relaxed. Flowers placed across a crease crack every time the hand bends.</li>
+      <li><strong>Rushing the second hand:</strong> mirror the placement of the main bloom and cuff, even if small details differ, so the pair looks intentional.</li>
+      </ul>
+      <p>Dense floral work needs patient aftercare because thick filled petals hold more paste and take longer to dry through. Let the paste dry fully before moving around, keep it on for several hours or overnight if comfortable, and flake it off rather than washing it off. Avoid soap and scrubbing on the first day, then moisturise with a plain oil or balm once the paste is removed. The steps in our <a href="/blog/mehndi-aftercare-guide">mehndi aftercare guide</a> matter especially here, since a full hand has more stained surface to lose to friction, dishwashing, and frequent handwashing.</p>
     `,
     category: "Arabic",
     coverImage: "https://images.unsplash.com/photo-1764640848891-9b23d3632ccf?w=800&q=85",
@@ -2562,6 +2643,7 @@ export const allBlogPosts: BlogPost[] = [
     readTime: 5,
     views: 630,
     publishedAt: "2026-02-16",
+    updatedAt: "2026-12-23",
   },
   {
     id: "65",
@@ -2582,6 +2664,19 @@ export const allBlogPosts: BlogPost[] = [
       </ul>
       <blockquote><p>"Pakistani mehndi is an heirloom drawn on skin — intricate, timeless, and impossible to replicate carelessly."</p></blockquote>
       <p>See more stunning examples in our <a href="/pakistani-mehndi-design">Pakistani Mehndi Gallery</a>.</p>
+
+      <h2>Where Each Element Belongs on the Hand</h2>
+      <p>Elegant Pakistani work reads best when every part of the hand has a clear job. Keep the palm centre for one strong focal motif, such as a round floral medallion or a pair of facing paisleys, because the palm is flat, takes stain well, and is what people notice when the hand opens. Let the jaal run across the back of the hand and into the wrist instead, where the flatter, less creased skin shows the repeated diamond units without distortion. Fingers should carry the pattern in bands rather than solid fill: a small motif at the base, a narrow ring or chevron at the middle joint, and a filled or heavily dotted fingertip.</p>
+      <p>Finish the wrist with a defined border, such as a double line with hanging teardrops or a row of tiny arches, so the design ends deliberately before bangles begin. Browse <a href="/pakistani-mehndi-design">Pakistani mehndi designs</a> with your sleeve length in mind, because a layout that suits a short sleeve can look crowded under a full cuff.</p>
+      <h2>Motif Combinations That Stay Balanced</h2>
+      <p>The combinations that work are built on contrast of scale. A large paisley needs fine jaal or tiny dot fill around it, not another large paisley pressed against its edge. Peacock motifs pair well with a trail of small leaves and a jaal panel on the opposite side of the hand, so the bird has space for its crest and tail feathers to read clearly. Lotus and rose centrepieces suit a ring of petal shapes or scalloped arches, while geometric diamond jaal looks sharpest beside plain bold outlines and a few solid dots.</p>
+      <p>A practical rule is to choose one hero motif, one supporting pattern, and one filler. For example, hero paisleys on the palm, diamond jaal across the back, and dot clusters only where gaps remain. Or a floral medallion as the hero, leafy bel vines as support, and fine cross-hatching inside a few petals as filler. If you want the net effect to dominate, the examples in our <a href="/jaal-mehndi-design">jaal mehndi gallery</a> show how the lattice can carry a design with very little else added.</p>
+      <h2>Choosing the Right Level for the Occasion</h2>
+      <p>For a bride, full front-and-back coverage with dense jaal, detailed fingers, and a forearm border suits the nikah and baraat, when the hands are photographed constantly and jewellery is at its heaviest. For walima, many brides prefer the same motifs at slightly lighter density, because the look is usually softer and the stain from the main application is already at its darkest. Guests and close family members can borrow the style without copying the bride: jaal on the back of the hand only, a simple palm motif, and banded fingers give the Pakistani character in a fraction of the sitting time.</p>
+      <p>For Eid, mehndi nights, and smaller family functions, a single-hand accent or a wrist-to-middle-finger trail is enough, and it fades evenly without leaving a heavy outline during the working week. Brides planning full coverage can compare density levels in our <a href="/dulhan-mehndi-design">dulhan mehndi collection</a> before committing to a sitting.</p>
+      <h2>Application Order, Aftercare, and Common Mistakes</h2>
+      <p>Apply the hero motifs first while the hand is fresh and steady, then the jaal panels, then finger bands, and leave borders and dot filler for last. This order matters because jaal is repetitive and forgiving of small pauses, whereas a paisley outline drawn with a tired hand shows every hesitation. Let thick areas, especially filled fingertips and solid paisley cores, dry fully before moving the hand; Pakistani designs crack along thick lines when fingers bend too early, and cracked paste leaves pale breaks in the stain.</p>
+      <p>Once the paste is dry and flaking, scrape it off rather than washing, then keep water, soap, and washing-up away from the hands for as long as practical that day. A light layer of plain coconut or mustard oil after removal helps protect the fresh stain while it darkens over the next day or two. Avoid lemon-sugar dabbing over fine jaal, because the liquid can blur thin lines and make the lattice look smudged. The most common mistakes are jaal units that grow larger as the artist crosses the hand, borders that do not meet at the wrist edge, and overfilling every gap so no skin shows through. Elegance in this style comes from precision and breathing room, not from covering every millimetre. If you are deciding between regional styles, our comparison of <a href="/blog/arabic-vs-indian-vs-pakistani-mehndi">Arabic, Indian, and Pakistani mehndi</a> explains where Pakistani work sits.</p>
     `,
     category: "Pakistani",
     coverImage: "https://images.unsplash.com/photo-1525135927526-a01d9e5e9484?w=800&q=85",
@@ -2590,6 +2685,7 @@ export const allBlogPosts: BlogPost[] = [
     readTime: 6,
     views: 760,
     publishedAt: "2026-02-19",
+    updatedAt: "2026-12-23",
   },
   {
     id: "66",
