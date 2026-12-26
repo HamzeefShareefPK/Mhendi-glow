@@ -1755,4 +1755,50 @@ export const blogFaqs: Record<string, BlogFaq[]> = {
       "answer": "Applying the day before usually works best: natural henna colour deepens over 24 to 48 hours, so the stain looks richest during the celebration and the function day stays free for the mother-to-be."
     },
   ],
+  "raksha-bandhan-mehndi-guide": [
+    {
+      "question": "When should Raksha Bandhan mehndi be applied?",
+      "answer": "Applying the evening before Raksha Bandhan is best for most sisters: paste stays on for hours and the stain deepens over 24 to 48 hours, so colour is darkest at the ceremony and there is no smudge risk while tying the rakhi."
+    },
+    {
+      "question": "Which mehndi designs suit Rakhi best?",
+      "answer": "Back-hand florals with finger detailing photograph best while tying the rakhi, front-hand mandalas show when holding the thali, and small rakhi-thread or brother-initial motifs add a personal touch without needing bridal density."
+    },
+    {
+      "question": "Can brothers wear mehndi on Raksha Bandhan?",
+      "answer": "Yes — in many families brothers join in with a small palm motif, wrist band or rakhi design, and a family mehndi sitting the evening before has become a celebration in itself."
+    },
+    {
+      "question": "How do I get the darkest Rakhi mehndi stain?",
+      "answer": "Keep paste on for at least four to six hours, scrape it off instead of washing, oil the hands afterwards and before water, and apply a day ahead so the stain matures before the ceremony."
+    },
+  ],
+  "teej-mehndi-guide": [
+    {
+      "question": "When should Teej mehndi be applied?",
+      "answer": "Apply the day before Teej, ideally afternoon or evening, so the stain reaches its darkest colour for the festival and the fasting day stays free — especially important for Hartalika Teej."
+    },
+    {
+      "question": "What are traditional Teej mehndi motifs?",
+      "answer": "Peacocks for the monsoon, the swing or jhula, Shiva-Parvati and couple motifs, and lotus, mango leaves and creepers are the classic Teej symbols; one or two motifs say Teej more clearly than a crowded hand."
+    },
+    {
+      "question": "How does monsoon weather affect Teej mehndi?",
+      "answer": "Humidity slows paste drying, so allow extra drying time, use a slightly thicker mix, protect fresh designs from rain, and reapply oil before water to protect the developing stain."
+    },
+    {
+      "question": "What mehndi suits a first Teej after marriage?",
+      "answer": "Newly married women often choose fuller front-and-back designs with couple or peacock motifs approaching bridal density, so book an artist early because Teej week appointments fill quickly."
+    },
+  ],
+  "mehndi-tattoo-guide": [
+    { "question": "How long does a mehndi tattoo last?", "answer": "Natural henna develops over 24 to 48 hours and fades gradually over roughly one to three weeks, depending on placement, skin type and aftercare; frequently washed hands fade sooner." },
+    { "question": "Is black henna safe for a tattoo look?", "answer": "No. Black henna often contains PPD, which can cause blistering, scarring and lifelong chemical sensitivity. Natural henna stains reddish-brown to maroon and never jet black." },
+    { "question": "Where is the best place for a first mehndi tattoo?", "answer": "The inner wrist, forearm or ankle is forgiving for a first design: easy to apply, easy to photograph, and easy to cover if your workplace is formal." },
+  ],
+  "indian-wedding-mehndi-guide": [
+    { "question": "When should Indian bridal mehndi be applied?", "answer": "Usually two days before the main ceremony, because natural henna peaks 24 to 48 hours after application, giving the deepest colour for the wedding day." },
+    { "question": "What is the difference between Rajasthani and South Indian mehndi?", "answer": "Rajasthani mehndi is dense storytelling work with peacocks, elephants and figures; South Indian mehndi uses temple-inspired lotus and mango motifs with strong palm medallions." },
+    { "question": "How much mehndi should a wedding guest wear?", "answer": "Guests do best with elegant lighter work such as back-hand vines, finger detailing or a half-hand design, leaving the fullest coverage to the bride." },
+  ],
 };

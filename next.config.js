@@ -2,6 +2,12 @@
 const nextConfig = {
   // ── Image optimization ────────────────────────────────
   images: {
+    // Serve images directly from their CDNs (Unsplash/Commons URLs are
+    // already sized). Running the Next image optimizer inside the
+    // Cloudflare Worker burned the free-plan CPU budget (Cloudflare
+    // reported 1,000+ CPU-limit exceedances on 2026-12-23) and can
+    // return 4xx to crawlers under load.
+    unoptimized: true,
     remotePatterns: [
       { protocol: "https", hostname: "images.unsplash.com" },
       { protocol: "https", hostname: "res.cloudinary.com" },
@@ -49,6 +55,18 @@ const nextConfig = {
               "base-uri 'self'",
             ].join("; "),
           },
+        ],
+      },
+      // Public static HTML: allow shared/edge caching so repeat and
+      // crawler hits do not re-run the Worker (free CPU budget).
+      {
+        source: "/((?!api/|_next/static/|images/).*)",
+        headers: [
+          {
+            key: "Cache-Control",
+            value: "public, max-age=0, s-maxage=86400, stale-while-revalidate=604800",
+          },
+          { key: "CDN-Cache-Control", value: "public, s-maxage=86400" },
         ],
       },
       // Cache static assets aggressively

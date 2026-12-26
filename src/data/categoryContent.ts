@@ -127,6 +127,24 @@ import { article as girls } from "./articles/girls-mehndi-design";
 
 // Sibling-style relationships used by the RelatedCategories module.
 export const CATEGORY_RELATIONS: Record<string, string[]> = {
+  // ── Core categories (added 2026-12-26 heavy SEO pass) ───────────────────
+  "bridal-mehndi-design": ["dulhan-mehndi-design", "pakistani-mehndi-design", "indian-mehndi-design", "full-hand-mehndi-design", "heavy-mehndi-design", "mehndi-night-mehndi-design"],
+  "arabic-mehndi-design": ["indo-arabic-mehndi-design", "half-hand-mehndi-design", "khafif-mehndi-design", "floral-mehndi-design", "back-hand-mehndi-design", "eid-mehndi-design"],
+  "pakistani-mehndi-design": ["bridal-mehndi-design", "jaal-mehndi-design", "dulhan-mehndi-design", "punjabi-mehndi-design", "afghan-mehndi-design", "eid-mehndi-design"],
+  "eid-mehndi-design": ["chand-raat-mehndi-design", "arabic-mehndi-design", "simple-mehndi-design", "girls-mehndi-design", "ramadan-mehndi-design", "floral-mehndi-design"],
+  "finger-mehndi-design": ["nail-mehndi-design", "minimal-mehndi-design", "jewellery-mehndi-design", "wrist-mehndi-design", "easy-mehndi-design", "aesthetic-mehndi-design"],
+  "feet-mehndi-design": ["ankle-mehndi-design", "leg-mehndi-design", "bridal-mehndi-design", "vine-mehndi-design", "arabic-mehndi-design", "jewellery-mehndi-design"],
+  "minimal-mehndi-design": ["simple-mehndi-design", "aesthetic-mehndi-design", "finger-mehndi-design", "wrist-mehndi-design", "khafif-mehndi-design", "easy-mehndi-design"],
+  "kids-mehndi-design": ["girls-mehndi-design", "easy-mehndi-design", "simple-mehndi-design", "birthday-mehndi-design", "eid-mehndi-design", "butterfly-mehndi-design"],
+  "back-hand-mehndi-design": ["front-hand-mehndi-design", "arabic-mehndi-design", "half-hand-mehndi-design", "jaal-mehndi-design", "floral-mehndi-design", "full-hand-mehndi-design"],
+  "indian-mehndi-design": ["rajasthani-mehndi-design", "bridal-mehndi-design", "indo-arabic-mehndi-design", "south-indian-mehndi-design", "peacock-mehndi-design", "dulhan-mehndi-design"],
+  "stylish-mehndi-design": ["aesthetic-mehndi-design", "minimal-mehndi-design", "arabic-mehndi-design", "girls-mehndi-design", "finger-mehndi-design", "wedding-guest-mehndi-design"],
+  "front-hand-mehndi-design": ["back-hand-mehndi-design", "palm-mehndi-design", "half-hand-mehndi-design", "arabic-mehndi-design", "mandala-mehndi-design", "full-hand-mehndi-design"],
+  "mehndi-tattoo-design": ["moroccan-mehndi-design", "sudani-mehndi-design", "geometric-mehndi-design", "dotwork-mehndi-design", "shoulder-mehndi-design", "minimal-mehndi-design"],
+  "floral-mehndi-design": ["rose-mehndi-design", "lotus-mehndi-design", "vine-mehndi-design", "arabic-mehndi-design", "sunflower-mehndi-design", "bridal-mehndi-design"],
+  "circle-mehndi-design": ["mandala-mehndi-design", "gol-tikki-mehndi-design", "palm-mehndi-design", "dotwork-mehndi-design", "back-hand-mehndi-design", "geometric-mehndi-design"],
+  "gol-tikki-mehndi-design": ["circle-mehndi-design", "mandala-mehndi-design", "palm-mehndi-design", "front-hand-mehndi-design", "bridal-mehndi-design"],
+  "easy-mehndi-design": ["simple-mehndi-design", "girls-mehndi-design", "kids-mehndi-design", "finger-mehndi-design", "arabic-mehndi-design", "minimal-mehndi-design"],
   // ── Batch 1 ──────────────────────────────────────────────────────────────
   "engagement-mehndi-design": ["dulhan-mehndi-design", "bridal-mehndi-design", "minimal-mehndi-design", "jewellery-mehndi-design"],
   "peacock-mehndi-design":    ["bridal-mehndi-design", "rajasthani-mehndi-design", "mandala-mehndi-design", "indian-mehndi-design"],
